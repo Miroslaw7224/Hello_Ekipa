@@ -1,0 +1,339 @@
+{
+  "id": "bajka-podworko",
+  "tytul": "Podwórko z Mumbo",
+  "sceny": {
+    "podworko": {
+      "tlo": "/tla/podworko.jpg",
+      "postac": "mumbo",
+      "postacX": 25,
+      "postacWys": 62,
+      "snieg": true
+    }
+  },
+  "przedmioty": {
+    "bombka-red": {
+      "scena": "podworko",
+      "obraz": "/przedmioty/bombka-red.png",
+      "podpis": "czerwona bombka",
+      "x": 50,
+      "y": 80,
+      "szer": 7,
+      "cien": true
+    },
+    "bombka-green": {
+      "scena": "podworko",
+      "obraz": "/przedmioty/bombka-green.png",
+      "podpis": "zielona bombka",
+      "x": 61,
+      "y": 87,
+      "szer": 5.7,
+      "cien": true
+    },
+    "bombka-yellow": {
+      "scena": "podworko",
+      "obraz": "/przedmioty/bombka-yellow.png",
+      "podpis": "żółta bombka",
+      "x": 71,
+      "y": 79,
+      "szer": 7,
+      "cien": true
+    },
+    "bombka-blue": {
+      "scena": "podworko",
+      "obraz": "/przedmioty/bombka-blue.png",
+      "podpis": "niebieska bombka",
+      "x": 83,
+      "y": 86,
+      "szer": 7,
+      "cien": true
+    },
+    "wiewiorka": {
+      "scena": "podworko",
+      "obraz": "/przedmioty/wiewiorka.png",
+      "podpis": "wiewiórka",
+      "x": 89,
+      "y": 71,
+      "szer": 13,
+      "poczatkowo": false,
+      "dotykalny": true,
+      "cien": true
+    },
+    "snieg-ziemia": {
+      "scena": "podworko",
+      "podpis": "śnieg na ziemi",
+      "x": 50,
+      "y": 78,
+      "szer": 100,
+      "wys": 44,
+      "strefa": true
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "podworko",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cześć! Jestem Mumbo! Zobacz, małe ślady na śniegu!"
+        }
+      ],
+      "poza": "wave",
+      "ustaw": {
+        "pokaz": [
+          "wiewiorka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    },
+    {
+      "typ": "kwestia",
+      "scena": "podworko",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Och! Psotna wiewiórka bawiła się naszymi bombkami i porozrzucała je po śniegu. Pomóż mi je zebrać!"
+        }
+      ],
+      "poza": "surprised"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "podworko",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Zimno! Pokaż, gdzie jest śnieg!"
+        }
+      ],
+      "cel": "snieg-ziemia",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest śnieg."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "snow"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "snow!"
+        }
+      ],
+      "efekt": "snieg",
+      "dowolnyDotyk": true
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "podworko",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż czerwoną bombkę!"
+        }
+      ],
+      "cel": "bombka-red",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest kolor czerwony."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "red"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "red!"
+        }
+      ],
+      "efekt": "zbierz"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "podworko",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż zieloną bombkę!"
+        }
+      ],
+      "cel": "bombka-green",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest kolor zielony."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "green"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "green!"
+        }
+      ],
+      "efekt": "zbierz"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "podworko",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż żółtą bombkę!"
+        }
+      ],
+      "cel": "bombka-yellow",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest kolor żółty."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "yellow"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "yellow!"
+        }
+      ],
+      "efekt": "zbierz"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "podworko",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż niebieską bombkę!"
+        }
+      ],
+      "cel": "bombka-blue",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest kolor niebieski."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "blue"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "blue!"
+        }
+      ],
+      "efekt": "zbierz"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "podworko",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Hurra! Wszystkie bombki wróciły! Wiewiórka macha nam ogonkiem. Oto Twoja naklejka!"
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-bombki.png"
+    }
+  ]
+}

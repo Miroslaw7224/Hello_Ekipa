@@ -1,0 +1,212 @@
+import { sciezkaGlosuZRoli, type Jezyk } from "./sciezka";
+import { stworzDetektor, type DetektorGlosu } from "./detektorGlosu";
+import { oknoSluchania, type WynikOkna } from "./oknoSluchania";
+import { wczytajProg } from "./prog";
+
+type Rola = "pip" | "mumbo";
+type AC = typeof AudioContext;
+
+export interface OpcjeDzwieku {
+  /** Tryb testów: kwestie kończą się od razu, okna słuchania są krótkie. */
+  szybko?: boolean;
+}
+
+/**
+ * Cały dźwięk gry: jeden AudioContext (tworzony w dotyku ▶), głos postaci (mp3 albo speechSynthesis)
+ * i mikrofon tylko do pomiaru głośności. Nic nie jest nagrywane ani wysyłane.
+ */
+export class Dzwiek {
+  private ctx: AudioContext | null = null;
+  private analyser: AnalyserNode | null = null;
+  private bufor: Float32Array<ArrayBuffer> | null = null;
+  private strumien: MediaStream | null = null;
+  private zrodlo: AudioBufferSourceNode | null = null;
+  readonly detektor: DetektorGlosu;
+  mikrofonDziala = false;
+
+  constructor(private readonly opcje: OpcjeDzwieku = {}) {
+    this.detektor = stworzDetektor({ prog: wczytajProg(typeof localStorage === "undefined" ? null : localStorage) });
+  }
+
+  /** Wołać synchronicznie z dotyku ▶ (Safari): dźwięk i mikrofon w jednym geście. */
+  start(): Promise<void> {
+    if (!this.ctx) {
+      const Konstruktor: AC = window.AudioContext ?? (window as unknown as { webkitAudioContext: AC }).webkitAudioContext;
+      this.ctx = new Konstruktor();
+      this.odblokujDzwiek(this.ctx);
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") void this.wznow();
+      });
+    }
+    void this.ctx.resume();
+    return this.uruchomMikrofon();
+  }
+
+  private odblokujDzwiek(ctx: AudioContext) {
+    const zrodlo = ctx.createBufferSource();
+    zrodlo.buffer = ctx.createBuffer(1, 1, 22050);
+    zrodlo.connect(ctx.destination);
+    zrodlo.start(0);
+    if ("speechSynthesis" in window) {
+      const pusta = new SpeechSynthesisUtterance("");
+      pusta.lang = "en-US";
+      window.speechSynthesis.speak(pusta);
+    }
+  }
+
+  private async uruchomMikrofon(): Promise<void> {
+    if (this.mikrofonDziala || !this.ctx) return;
+    if (!navigator.mediaDevices?.getUserMedia) return;
+    try {
+      this.strumien = await navigator.mediaDevices.getUserMedia({
+        audio: { autoGainControl: false, echoCancellation: true, noiseSuppression: true },
+      });
+      const zrodlo = this.ctx.createMediaStreamSource(this.strumien);
+      this.analyser = this.ctx.createAnalyser();
+      this.analyser.fftSize = 1024;
+      this.bufor = new Float32Array(this.analyser.fftSize);
+      zrodlo.connect(this.analyser); // nie łączymy z głośnikiem: mikrofon nie jest odsłuchiwany
+      this.mikrofonDziala = true;
+    } catch {
+      this.mikrofonDziala = false;
+    }
+  }
+
+  /** Po powrocie do Safari: wznawia dźwięk i sprawdza mikrofon; gdy się nie da, gra działa jak bez mikrofonu. */
+  async wznow(): Promise<void> {
+    await this.ctx?.resume().catch(() => undefined);
+    const sciezka = this.strumien?.getAudioTracks()[0];
+    if (this.mikrofonDziala && (!sciezka || sciezka.readyState !== "live")) {
+      this.mikrofonDziala = false;
+      this.strumien = null;
+      await this.uruchomMikrofon();
+    }
+  }
+
+  /** Bieżąca głośność 0..1 (RMS), 0 bez mikrofonu. */
+  poziom = (): number => {
+    if (!this.analyser || !this.bufor) return 0;
+    this.analyser.getFloatTimeDomainData(this.bufor);
+    let suma = 0;
+    for (const v of this.bufor) suma += v * v;
+    return Math.sqrt(suma / this.bufor.length);
+  };
+
+  dotyk(): void {
+    void this.ctx?.resume();
+    this.detektor.dotyk(performance.now());
+  }
+
+  sluchaj(ms: number): Promise<WynikOkna> {
+    return oknoSluchania(
+      {
+        prog: this.detektor.prog(),
+        detektor: this.detektor,
+        poziom: this.poziom,
+        teraz: () => performance.now(),
+        czekaj: (m) => new Promise((r) => setTimeout(r, m)),
+      },
+      this.opcje.szybko ? Math.min(ms, 120) : ms,
+    );
+  }
+
+  /** Krótkie dźwięki efektów syntezowane w locie (bez plików): pop przy dotyku, ding przy nagrodzie, magia przy czarach. */
+  efekt(nazwa: "pop" | "ding" | "magia"): void {
+    const ctx = this.ctx;
+    if (!ctx || this.opcje.szybko) return;
+    const ton = (od: number, do_: number, start: number, czas: number, typ: OscillatorType, glosnosc: number) => {
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      const t0 = ctx.currentTime + start;
+      o.type = typ;
+      o.frequency.setValueAtTime(od, t0);
+      o.frequency.exponentialRampToValueAtTime(do_, t0 + czas);
+      g.gain.setValueAtTime(glosnosc, t0);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + czas);
+      o.connect(g).connect(ctx.destination);
+      o.start(t0);
+      o.stop(t0 + czas + 0.05);
+    };
+    if (nazwa === "pop") ton(700, 300, 0, 0.09, "sine", 0.25);
+    if (nazwa === "ding") {
+      ton(880, 880, 0, 0.5, "sine", 0.22);
+      ton(1320, 1320, 0.12, 0.6, "sine", 0.18);
+      ton(1760, 1760, 0.24, 0.7, "sine", 0.12);
+    }
+    if (nazwa === "magia") ton(300, 1500, 0, 0.7, "triangle", 0.15);
+  }
+
+  zatrzymaj(): void {
+    try {
+      this.zrodlo?.stop();
+    } catch {
+      /* już zatrzymane */
+    }
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  }
+
+  /** Mówi wypowiedź segment po segmencie (polski i angielski mogą się przeplatać). */
+  async mow(rola: Rola, mowa: { jez: Jezyk; tekst: string }[]): Promise<void> {
+    if (this.opcje.szybko) return new Promise((r) => setTimeout(r, 30));
+    for (const seg of mowa) await this.mowSegment(rola, seg.jez, seg.tekst);
+  }
+
+  private mowSegment(rola: Rola, jez: Jezyk, tekst: string): Promise<void> {
+    return new Promise<void>((resolve) => {
+      let koniec = false;
+      let zegar: ReturnType<typeof setTimeout> | undefined;
+      const fin = () => {
+        if (koniec) return;
+        koniec = true;
+        clearTimeout(zegar);
+        resolve();
+      };
+      const ustawZegar = (ms: number) => {
+        clearTimeout(zegar);
+        zegar = setTimeout(fin, ms);
+      };
+      ustawZegar(2500 + tekst.length * 110);
+      this.graj(rola, jez, tekst, fin, ustawZegar).catch(fin);
+    });
+  }
+
+  private async graj(rola: Rola, jez: Jezyk, tekst: string, fin: () => void, ustawZegar: (ms: number) => void): Promise<void> {
+    const buf = await this.pobierzMp3(sciezkaGlosuZRoli(rola, tekst, jez));
+    if (buf && this.ctx) {
+      const zrodlo = this.ctx.createBufferSource();
+      zrodlo.buffer = buf;
+      zrodlo.connect(this.ctx.destination);
+      zrodlo.onended = fin;
+      this.zrodlo = zrodlo;
+      ustawZegar(buf.duration * 1000 + 800);
+      zrodlo.start(0);
+      return;
+    }
+    this.syntezator(rola, jez, tekst, fin);
+  }
+
+  private async pobierzMp3(url: string): Promise<AudioBuffer | null> {
+    if (!this.ctx) return null;
+    try {
+      const odp = await fetch(url);
+      if (!odp.ok || !(odp.headers.get("content-type") ?? "").includes("audio")) return null;
+      return await this.ctx.decodeAudioData(await odp.arrayBuffer());
+    } catch {
+      return null;
+    }
+  }
+
+  private syntezator(rola: Rola, jez: Jezyk, tekst: string, fin: () => void): void {
+    if (!("speechSynthesis" in window)) return;
+    const u = new SpeechSynthesisUtterance(tekst);
+    const jezyk = jez === "pl" ? "pl-PL" : "en-US";
+    u.lang = jezyk;
+    u.pitch = rola === "pip" ? 1.4 : 0.7;
+    u.rate = rola === "pip" ? 0.95 : 0.85;
+    const glos = window.speechSynthesis.getVoices().find((g) => g.lang.replace("_", "-").startsWith(jezyk));
+    if (glos) u.voice = glos;
+    u.onend = fin;
+    u.onerror = fin;
+    window.speechSynthesis.speak(u);
+  }
+}

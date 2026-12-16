@@ -1,0 +1,44 @@
+import { BladMisji, wczytajPlikMisji } from "./repositories";
+import type { MisjaZPliku } from "./models";
+import type { Misja } from "./schemas";
+
+/** Sprawdza spójność odwołań (sceny, przedmioty, cele), której nie widzi sam schemat. */
+export function sprawdzMisje(m: Misja): string[] {
+  const bledy: string[] = [];
+  const sprawdzId = (id: string, kontekst: string) => {
+    if (!m.przedmioty[id]) bledy.push(`${kontekst}: nie ma przedmiotu "${id}"`);
+  };
+  for (const [id, p] of Object.entries(m.przedmioty)) {
+    if (!m.sceny[p.scena]) bledy.push(`przedmiot "${id}": nie ma sceny "${p.scena}"`);
+  }
+  m.kroki.forEach((k, i) => {
+    const nr = `krok ${i + 1}`;
+    if (!m.sceny[k.scena]) bledy.push(`${nr}: nie ma sceny "${k.scena}"`);
+    else if (m.sceny[k.scena].postac !== k.postac) bledy.push(`${nr}: w scenie "${k.scena}" mówi inna postać`);
+    for (const id of [...(k.ustaw?.pokaz ?? []), ...(k.ustaw?.ukryj ?? []), ...(k.ustaw?.swieci ?? [])]) sprawdzId(id, nr);
+    if (k.typ === "znajdz_i_powiedz") {
+      sprawdzId(k.cel, nr);
+      const cel = m.przedmioty[k.cel];
+      if (cel && cel.scena !== k.scena) bledy.push(`${nr}: cel "${k.cel}" jest w innej scenie`);
+      if (cel && !cel.dotykalny) bledy.push(`${nr}: cel "${k.cel}" nie jest dotykalny`);
+      if (k.dokad) {
+        sprawdzId(k.dokad, nr);
+        if (m.przedmioty[k.dokad] && m.przedmioty[k.dokad].scena !== k.scena) bledy.push(`${nr}: "dokad" jest w innej scenie`);
+      }
+    }
+  });
+  return bledy;
+}
+
+export async function wczytajMisje(id: string): Promise<MisjaZPliku> {
+  const misja = await wczytajPlikMisji(id);
+  if (misja.tresc.id !== id) throw new BladMisji("Pole id nie zgadza się z nazwą pliku");
+  const bledy = sprawdzMisje(misja.tresc);
+  if (bledy.length) throw new BladMisji("Misja jest niespójna: " + bledy.join("; "));
+  return misja;
+}
+
+/** Ile razy dziecko ma coś powiedzieć w misji (miara z specu: co najmniej 15). */
+export function liczbaWypowiedzi(m: Misja): number {
+  return m.kroki.filter((k) => k.typ !== "kwestia").length;
+}

@@ -1,0 +1,376 @@
+{
+  "id": "bajka-pokoj",
+  "tytul": "Pokój z Pipem",
+  "sceny": {
+    "pokoj": {
+      "tlo": "/tla/latarnia.jpg",
+      "postac": "pip",
+      "postacX": 16,
+      "postacWys": 64,
+      "snieg": false
+    }
+  },
+  "przedmioty": {
+    "choinka": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/choinka.png",
+      "podpis": "choinka",
+      "x": 63,
+      "y": 52,
+      "szer": 26
+    },
+    "prezent": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/prezent.png",
+      "podpis": "prezent",
+      "x": 42,
+      "y": 80,
+      "szer": 14
+    },
+    "gwiazdka": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/gwiazdka.png",
+      "podpis": "gwiazdka",
+      "x": 42,
+      "y": 62,
+      "szer": 12,
+      "poczatkowo": false
+    },
+    "dzwonek": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek",
+      "x": 85,
+      "y": 80,
+      "szer": 12
+    },
+    "choinka-bombka-red": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/bombka-red.png",
+      "podpis": "czerwona bombka",
+      "x": 57,
+      "y": 47,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false
+    },
+    "choinka-bombka-green": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/bombka-green.png",
+      "podpis": "zielona bombka",
+      "x": 65,
+      "y": 53,
+      "szer": 4.9,
+      "poczatkowo": false,
+      "dotykalny": false
+    },
+    "choinka-bombka-yellow": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/bombka-yellow.png",
+      "podpis": "żółta bombka",
+      "x": 55,
+      "y": 60,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false
+    },
+    "choinka-bombka-blue": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/bombka-blue.png",
+      "podpis": "niebieska bombka",
+      "x": 63,
+      "y": 66,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false
+    },
+    "choinka-gwiazdka": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/gwiazdka.png",
+      "podpis": "gwiazdka na czubku",
+      "x": 60,
+      "y": 27,
+      "szer": 9,
+      "poczatkowo": false,
+      "dotykalny": false
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "pokoj",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cześć! Jestem Pip!"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "pokoj",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Jutro Wigilia, a nasza choinka jest jeszcze ciemna. Rozświetlimy ją czarami!"
+        }
+      ],
+      "poza": "idle"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "pokoj",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż, gdzie jest choinka!"
+        }
+      ],
+      "cel": "choinka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest choinka."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "tree"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "tree!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "pokoj",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż prezent!"
+        }
+      ],
+      "cel": "prezent",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest prezent."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "gift"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "gift!"
+        }
+      ],
+      "ustaw": {
+        "pokaz": [
+          "gwiazdka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "efekt": "skok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "pokoj",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Coś się błyszczy! Pokaż gwiazdkę!"
+        }
+      ],
+      "cel": "gwiazdka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest gwiazdka."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "star"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "star!"
+        }
+      ],
+      "efekt": "zbierz",
+      "dokad": "choinka-gwiazdka"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "pokoj",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Słyszę dzwoneczek! Pokaż dzwonek!"
+        }
+      ],
+      "cel": "dzwonek",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest dzwonek."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "bell"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "bell!"
+        }
+      ],
+      "ustaw": {
+        "pokaz": [
+          "choinka-gwiazdka"
+        ],
+        "ukryj": [],
+        "swieci": [
+          "choinka-gwiazdka"
+        ]
+      },
+      "efekt": "zbierz",
+      "dokad": "choinka"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "pokoj",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Wesołych Świąt po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "Merry Christmas!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Merry Christmas!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "pokoj",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Patrz, choinka świeci! Dziękuję za pomoc! Oto Twoja naklejka!"
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-choinka.png",
+      "ustaw": {
+        "pokaz": [
+          "choinka-bombka-red",
+          "choinka-bombka-green",
+          "choinka-bombka-yellow",
+          "choinka-bombka-blue"
+        ],
+        "ukryj": [],
+        "swieci": [
+          "choinka"
+        ]
+      }
+    }
+  ]
+}
