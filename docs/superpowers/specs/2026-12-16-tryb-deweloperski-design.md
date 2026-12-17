@@ -1,6 +1,6 @@
 # Tryb deweloperski (przewijanie scen bez odpowiadania dziecka)
 
-Data: 2026-12-16 · Status: plan do zatwierdzenia (nic jeszcze nie zrobione)
+Data: 2026-12-16 · Status: zrobione 2026-12-17 (silnik, panel, pasek u góry, menu główne); zrzut panelu do oceny wyglądu czeka na użytkownika
 
 ## Po co
 
@@ -40,7 +40,14 @@ To nie jest `?szybko=1`: tamten tryb skraca też głosy i pauzy (pod testy autom
 - Panel działa tylko z `?dev=1`. Na Vercelu (gdy będzie wdrożenie) trzeba zdecydować, czy tryb zostaje: tani wariant to zostawić (parametr jest nieznany dziecku), ostrożny to wyłączyć w produkcji zmienną środowiskową. **Decyzja do podjęcia przed wdrożeniem.**
 - Nic z głosu dziecka nie jest zapisywane (RODO): tryb dev tylko pomija mikrofon.
 
-## Otwarte pytania do użytkownika
+## Decyzje (2026-12-17)
+
+- Panel działa też na iPadzie (ten sam, do zwinięcia przyciskiem „DEV”). Skok do kroku i do sceny; bajkę wybiera się z menu.
+- **Pasek u góry** (zawsze poza menu głównym): przycisk 🏠 „do menu głównego”. W bajce trzeba go **przytrzymać 1 s** (dziecko nie wyjdzie przez pomyłkę), w wyborze bajek wystarcza stuknięcie. Lewy róg zostaje wolny dla bramki rodzica.
+- **Menu główne**: jeden kafelek „Świąteczne przygody” (cztery miniatury bajek); dopiero po wejściu widać 4 bajki. Dotknięcie naklejki-nagrody wraca do wyboru bajek, a nie do menu głównego.
+- Po wdrożeniu: decyzja o zostawieniu trybu odłożona (parametr `?dev=1` jest nieznany dziecku).
+
+## Otwarte pytania do użytkownika (rozstrzygnięte wyżej, poza trzecim)
 
 1. Czy panel ma być także na iPadzie (dotykowy, duże przyciski), czy tylko w Chrome na komputerze? Rekomendacja: ten sam panel, mały i do ukrycia kliknięciem.
 2. Czy w trybie dev wystarczy skok do **kroku**, czy też chcesz zmieniać **bajkę** bez wracania do menu? Rekomendacja: wystarczy krok i scena; bajkę wybiera się z menu jak zwykle.
