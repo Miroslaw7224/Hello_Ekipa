@@ -1,5 +1,5 @@
 // Przechodzi misję w trybie szybkim (atrapa mikrofonu) i zapisuje zrzuty ekranu scen do przeglądu wzrokowego.
-// Użycie: npm run zrzuty -- <katalog-wyjściowy> [--podworko|--kuchnia]   (serwer `npm run dev` musi działać na porcie 3200)
+// Użycie: npm run zrzuty -- <katalog-wyjściowy> [--podworko|--kuchnia|--sanie]   (serwer `npm run dev` musi działać na porcie 3200)
 // Zrzuty: 00-start, potem po jednym przy wejściu do każdej sceny i co 8 s w trakcie, na końcu zrzut z naklejką.
 // Viewport 1024x768 jak iPad mini w poziomie. Zrzut to jedna klatka: ruchu i animacji nie oceni.
 import { chromium } from "@playwright/test";
@@ -9,7 +9,7 @@ import path from "node:path";
 const BAZA = "http://127.0.0.1:3200";
 const args = process.argv.slice(2);
 const wyj = args.find((a) => !a.startsWith("--"));
-if (!wyj) { console.error("Użycie: npm run zrzuty -- <katalog-wyjściowy> [--podworko|--kuchnia]"); process.exit(1); }
+if (!wyj) { console.error("Użycie: npm run zrzuty -- <katalog-wyjściowy> [--podworko|--kuchnia|--sanie]"); process.exit(1); }
 const bajka = args.find((a) => a.startsWith("--"))?.slice(2); // np. --podworko, --kuchnia; bez flagi: pokój
 const start = bajka ? "start-" + bajka : "start";
 await mkdir(wyj, { recursive: true });
@@ -29,6 +29,8 @@ const zrzut = async (nazwa) => {
 try {
   await page.goto(BAZA + "/?szybko=1");
   await zrzut("start");
+  await page.getByTestId("graj").click(); // ekran główny → wybór tematyki → Święta → karty bajek
+  await page.getByTestId("temat-swieta").click();
   await page.getByTestId(start).click();
   const koniec = page.getByTestId("jeszcze-raz");
   const dokad = Date.now() + 200_000;

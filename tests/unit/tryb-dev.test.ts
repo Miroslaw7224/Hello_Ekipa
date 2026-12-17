@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
+import pokojJson from "@/content/missions/bajka-pokoj.json";
 import sanieJson from "@/content/missions/bajka-sanie.json";
 import { misjaSchema, tekstMowy, type Misja } from "@/contexts/bc_missions/schemas";
 import { stanOdKroku, stanPoczatkowy, uruchomMisje, type Io, type Stan } from "@/src/features/misja/runner";
 
 const sanie: Misja = misjaSchema.parse(sanieJson);
+const pokoj: Misja = misjaSchema.parse(pokojJson);
 
 /** Io, w którym dotyk i mikrofon są zakazane: tryb dev ma przejść bajkę bez dziecka. */
 function bezDziecka(m: Misja, pomijaj: () => boolean) {
@@ -62,5 +64,13 @@ describe("tryb deweloperski: pomijanie odpowiedzi dziecka", () => {
     await uruchomMisje(sanie, s.io, n);
     expect(s.kroki[0]).toBe(n);
     expect(stanOdKroku(sanie, n).scena).toBe(sanie.kroki[n].scena);
+  });
+
+  it("skok do kroku odtwarza skutki zaliczonych kroków: zebrana gwiazdka znika, jej kopia stoi na choince", () => {
+    const s = stanOdKroku(pokoj, 6);
+    expect(s.widoczne).not.toContain("gwiazdka");
+    expect(s.widoczne).toContain("choinka-gwiazdka");
+    expect(s.widoczne).not.toContain("dzwonek");
+    expect(s.zebrane.map((z) => z.id)).toEqual(["gwiazdka", "dzwonek"]);
   });
 });

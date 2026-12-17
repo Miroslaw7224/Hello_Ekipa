@@ -9,7 +9,7 @@ Uruchomienie lokalne: `npm run dev`, potem `http://127.0.0.1:3200/`. Tryb szybki
 
 | # | Tytuł | Postać | Słowa do nauki | Głosy mp3 |
 | --- | --- | --- | --- | --- |
-| 1 | Czarodziejska choinka Pipa | Pip | tree, gift, star, bell, Merry Christmas | są (OpenAI) |
+| 1 | Czarodziejska choinka Pipa | Pip | Christmas tree, gift, star, bell, Merry Christmas | są (OpenAI) |
 | 2 | Zaginione bombki Mumbo | Mumbo | snow, red, green, yellow, blue | są (OpenAI) |
 | 3 | Piernikowe pojazdy Mumbo | Mumbo | car, train, boat, plane, bus, cookie | brak, czekają na akceptację kwestii |
 | 4 | Latające sanie Mikołaja | Pip i Mumbo | Santa, moon, hat, up, star, gift | brak, czekają na akceptację kwestii |
@@ -24,7 +24,7 @@ Pip i ciemna choinka w pokoju: dziecko rozświetla ją czarami i dodaje ozdoby.
 
 - Plik misji: `content/missions/bajka-pokoj.json`
 - Scena(y): `pokoj` (tło `/tla/latarnia.jpg`)
-- Słowa do nauki: **tree**, **gift**, **star**, **bell**, **Merry Christmas**
+- Słowa do nauki: **Christmas tree**, **gift**, **star**, **bell**, **Merry Christmas**
 - Przedmioty: choinka, prezent, gwiazdka, dzwonek, czerwona bombka, zielona bombka, żółta bombka, niebieska bombka, gwiazdka na czubku
 
 ### Przebieg
@@ -33,7 +33,7 @@ Pip i ciemna choinka w pokoju: dziecko rozświetla ją czarami i dodaje ozdoby.
 2. **Pip** mówi: Jutro Wigilia, a nasza choinka jest jeszcze ciemna. Rozświetlimy ją czarami!
 3. **Pip** (polecenie): Pokaż, gdzie jest choinka!
    - dziecko dotyka: `choinka`
-   - **Pip** (pochwała): Brawo! To jest choinka. Po angielsku: **tree**. Raz, dwa, trzy, powiedz: **tree!**
+   - **Pip** (pochwała): Brawo! To jest choinka. Po angielsku: **Christmas tree**. Raz, dwa, trzy, powiedz: **Christmas tree!**
    - dziecko mówi słowo do mikrofonu
    - efekt: po słowie: przedmiot podskakuje
 4. **Pip** (polecenie): Pokaż prezent!

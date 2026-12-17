@@ -3,7 +3,8 @@ import { expect, test, type Page } from "@playwright/test";
 /** Dotykamy wszystkiego, co się da: złe dotyki są niegroźne, dobre popychają bajkę dalej. */
 async function przejdzDoKonca(page: Page, kartaStartu: string, zrzut: string) {
   await page.goto("/?szybko=1");
-  await page.getByTestId("kafelek-swiateczne").click();
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
   await page.getByTestId(kartaStartu).click();
   const koniec = page.getByTestId("jeszcze-raz");
   const dokad = Date.now() + 120_000;
@@ -44,9 +45,13 @@ test("bajka Sanie Mikołaja przechodzi do końca (atrapa mikrofonu, tryb szybki)
 
 test("ekran startu daje wybór przygody: pokój z Pipem albo podwórko z Mumbo", async ({ page }) => {
   await page.goto("/?szybko=1");
-  await expect(page.getByTestId("kafelek-swiateczne")).toBeVisible();
-  await expect(page.getByTestId("start")).toHaveCount(0); // bajek nie widać, dopóki nie wejdziemy w kafelek
-  await page.getByTestId("kafelek-swiateczne").click();
+  await expect(page.getByTestId("graj")).toBeVisible();
+  await expect(page.getByTestId("start")).toHaveCount(0); // bajek nie widać, dopóki nie wejdziemy w Święta
+  await page.getByTestId("graj").click();
+  await expect(page.getByTestId("wybor-tematyki")).toBeVisible();
+  await expect(page.getByTestId("temat-zablokowany-morze")).toBeDisabled(); // inne tematyki: „wkrótce”
+  await expect(page.getByTestId("temat-swieta")).toBeEnabled();
+  await page.getByTestId("temat-swieta").click();
   await expect(page.getByTestId("start")).toBeVisible();
   await expect(page.getByTestId("start-podworko")).toBeVisible();
   await page.getByTestId("start-podworko").click();
@@ -67,17 +72,22 @@ test("po 3 s przytrzymania w rogu otwiera się test mikrofonu", async ({ page })
   await expect(page.getByTestId("panel-mikrofonu")).toBeVisible();
 });
 
-test("pasek u góry: stuknięcie w wyborze bajek wraca do menu głównego", async ({ page }) => {
+test("pasek u góry: ← wraca do tematyk, a stuknięcie 🏠 w wyborze bajek na ekran główny", async ({ page }) => {
   await page.goto("/?szybko=1");
-  await page.getByTestId("kafelek-swiateczne").click();
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
   await expect(page.getByTestId("wybor-przygody")).toBeVisible();
+  await page.getByTestId("wstecz").dispatchEvent("pointerdown");
+  await expect(page.getByTestId("wybor-tematyki")).toBeVisible();
+  await page.getByTestId("temat-swieta").dispatchEvent("pointerdown");
   await page.getByTestId("do-menu").dispatchEvent("pointerdown");
-  await expect(page.getByTestId("menu-glowne")).toBeVisible();
+  await expect(page.getByTestId("ekran-glowny")).toBeVisible();
 });
 
 test("pasek u góry: w bajce samo stuknięcie nie wychodzi, przytrzymanie 1 s wraca do menu", async ({ page }) => {
   await page.goto("/?szybko=1");
-  await page.getByTestId("kafelek-swiateczne").click();
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
   await page.getByTestId("start").click();
   await expect(page.getByTestId("scena-pokoj")).toBeVisible();
   const b = (await page.getByTestId("do-menu").boundingBox())!;
@@ -88,7 +98,7 @@ test("pasek u góry: w bajce samo stuknięcie nie wychodzi, przytrzymanie 1 s wr
   await expect(page.getByTestId("scena-pokoj")).toBeVisible();
   await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2);
   await page.mouse.down();
-  await expect(page.getByTestId("menu-glowne")).toBeVisible({ timeout: 3000 });
+  await expect(page.getByTestId("ekran-glowny")).toBeVisible({ timeout: 3000 });
   await page.mouse.up();
 });
 
@@ -108,7 +118,8 @@ test("tryb dev: bez kodu nie ma panelu, a zły kod go nie włącza", async ({ pa
   await wlaczDev(page, "1234");
   await expect(page.getByTestId("panel-mikrofonu")).toBeVisible(); // zły kod: ekran rodzica zostaje
   await page.getByText("Zamknij").click();
-  await page.getByTestId("kafelek-swiateczne").click();
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
   await page.getByTestId("start-sanie").click();
   await expect(page.getByTestId("scena-niebo")).toBeVisible();
   await expect(page.getByTestId("panel-dev")).toHaveCount(0);
@@ -117,7 +128,8 @@ test("tryb dev: bez kodu nie ma panelu, a zły kod go nie włącza", async ({ pa
 test("tryb dev: po kodzie 7242 skok do ostatniego kroku Sań pokazuje naklejkę bez klikania przedmiotów", async ({ page }) => {
   await page.goto("/?szybko=1");
   await wlaczDev(page, "7242");
-  await page.getByTestId("kafelek-swiateczne").click();
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
   await page.getByTestId("start-sanie").click();
   await expect(page.getByTestId("panel-dev")).toBeVisible();
   await page.getByTestId("dev-koniec").dispatchEvent("pointerdown");
@@ -127,7 +139,25 @@ test("tryb dev: po kodzie 7242 skok do ostatniego kroku Sań pokazuje naklejkę 
 test("tryb dev: z włączonym „pomijaj” bajka sama dochodzi do końca", async ({ page }) => {
   await page.goto("/?szybko=1");
   await wlaczDev(page, "7242");
-  await page.getByTestId("kafelek-swiateczne").click();
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
   await page.getByTestId("start-sanie").click();
   await expect(page.getByTestId("naklejka")).toBeVisible({ timeout: 60_000 });
+});
+
+test("postęp: ukończona bajka zapala gwiazdkę na ekranie wyboru i licznik na ekranie głównym", async ({ page }) => {
+  await page.goto("/?szybko=1");
+  await wlaczDev(page, "7242");
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
+  await expect(page.getByTestId("postep-bajka-sanie")).toHaveAttribute("data-ukonczona", "false");
+  await page.getByTestId("start-sanie").click();
+  await page.getByTestId("dev-koniec").dispatchEvent("pointerdown");
+  await expect(page.getByTestId("naklejka")).toBeVisible({ timeout: 20_000 });
+  await page.waitForTimeout(1700);
+  await page.getByTestId("naklejka").click({ force: true });
+  await expect(page.getByTestId("postep-bajka-sanie")).toHaveAttribute("data-ukonczona", "true");
+  await expect(page.getByTestId("start-sanie-ukonczona")).toBeVisible();
+  await page.getByTestId("do-menu").dispatchEvent("pointerdown");
+  await expect(page.getByTestId("gwiazdka-postepu")).toContainText("1");
 });

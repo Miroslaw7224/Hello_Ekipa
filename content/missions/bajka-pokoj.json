@@ -44,53 +44,23 @@
       "y": 80,
       "szer": 12
     },
-    "choinka-bombka-red": {
-      "scena": "pokoj",
-      "obraz": "/przedmioty/bombka-red.png",
-      "podpis": "czerwona bombka",
-      "x": 54.7,
-      "y": 34.1,
-      "szer": 8.3,
-      "poczatkowo": false,
-      "dotykalny": false
-    },
-    "choinka-bombka-green": {
-      "scena": "pokoj",
-      "obraz": "/przedmioty/bombka-green.png",
-      "podpis": "zielona bombka",
-      "x": 65.7,
-      "y": 42.4,
-      "szer": 6.8,
-      "poczatkowo": false,
-      "dotykalny": false
-    },
-    "choinka-bombka-yellow": {
-      "scena": "pokoj",
-      "obraz": "/przedmioty/bombka-yellow.png",
-      "podpis": "żółta bombka",
-      "x": 51.9,
-      "y": 52.1,
-      "szer": 8.3,
-      "poczatkowo": false,
-      "dotykalny": false
-    },
-    "choinka-bombka-blue": {
-      "scena": "pokoj",
-      "obraz": "/przedmioty/bombka-blue.png",
-      "podpis": "niebieska bombka",
-      "x": 63,
-      "y": 60.4,
-      "szer": 8.3,
-      "poczatkowo": false,
-      "dotykalny": false
-    },
     "choinka-gwiazdka": {
       "scena": "pokoj",
       "obraz": "/przedmioty/gwiazdka.png",
       "podpis": "gwiazdka na czubku",
-      "x": 62.5,
-      "y": 11,
-      "szer": 12.4,
+      "x": 63.2,
+      "y": 9,
+      "szer": 6.5,
+      "poczatkowo": false,
+      "dotykalny": false
+    },
+    "choinka-ustrojona": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/choinka-ustrojona.png",
+      "podpis": "choinka",
+      "x": 63,
+      "y": 41,
+      "szer": 31.8,
       "poczatkowo": false,
       "dotykalny": false
     }
@@ -188,7 +158,7 @@
         },
         {
           "jez": "en",
-          "tekst": "tree"
+          "tekst": "Christmas tree"
         },
         {
           "jez": "pl",
@@ -196,7 +166,7 @@
         },
         {
           "jez": "en",
-          "tekst": "tree!"
+          "tekst": "Christmas tree!"
         }
       ],
       "efekt": "podskok"
@@ -361,14 +331,14 @@
       "naklejka": "/przedmioty/naklejka-choinka.png",
       "ustaw": {
         "pokaz": [
-          "choinka-bombka-red",
-          "choinka-bombka-green",
-          "choinka-bombka-yellow",
-          "choinka-bombka-blue"
+          "choinka-ustrojona"
         ],
-        "ukryj": [],
+        "ukryj": [
+          "choinka",
+          "choinka-gwiazdka"
+        ],
         "swieci": [
-          "choinka"
+          "choinka-ustrojona"
         ]
       }
     }

@@ -80,10 +80,23 @@ function zastosujUstaw(io: Io, k: Krok) {
   io.stan((s) => ustawNa(s, k));
 }
 
+/** Trwały skutek zaliczonego kroku „znajdź i powiedz”: zebrany przedmiot znika, przeniesiony staje na miejscu docelowym (to, co normalnie robi nagroda po animacji). */
+function skutekKroku(s: Stan, k: Krok): Partial<Stan> {
+  if (k.typ !== "znajdz_i_powiedz") return {};
+  const { cel, dokad } = k;
+  if (k.efekt === "zbierz") return { widoczne: s.widoczne.filter((id) => id !== cel), zebrane: [...s.zebrane, { id: cel, dokad }] };
+  const przenosi = dokad && (k.efekt === "leci" || k.efekt === "spada" || k.efekt === "wzlot" || k.efektOdDotyku);
+  if (przenosi) return { widoczne: [...s.widoczne.filter((id) => id !== cel && id !== dokad), dokad] };
+  return {};
+}
+
 /** Stan sceny tak, jakby kroki przed `od` już się odbyły (start od wybranej planszy). */
 export function stanOdKroku(m: Misja, od: number): Stan {
   let s = stanPoczatkowy(m);
-  for (let i = 0; i < od; i++) s = { ...s, ...ustawNa(s, m.kroki[i]) };
+  for (let i = 0; i < od; i++) {
+    const po = { ...s, ...ustawNa(s, m.kroki[i]) };
+    s = { ...po, ...skutekKroku(po, m.kroki[i]) };
+  }
   return { ...s, scena: m.kroki[od]?.scena ?? s.scena };
 }
 

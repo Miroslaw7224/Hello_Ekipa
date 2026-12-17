@@ -5,49 +5,22 @@ import { Dzwiek } from "@/lib/audio/dzwiek";
 import { PanelMikrofonu } from "./PanelMikrofonu";
 import { Scena } from "./Scena";
 import { Obraz } from "./Obraz";
+import { EkranGlowny, RzadPostepu, WyborTematyki } from "./Ekrany";
 import { PanelDev } from "./PanelDev";
 import { PasekGorny } from "./PasekGorny";
 import { stanOdKroku, uruchomMisje, type Io, type Stan } from "./runner";
-
-const BRAMKA_MS = 3000;
-
-function BramkaRodzica({ otworz }: { otworz: () => void }) {
-  const zegar = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const stop = () => {
-    if (zegar.current) clearTimeout(zegar.current);
-    zegar.current = null;
-  };
-  return (
-    <div
-      data-testid="bramka-rodzica"
-      style={{
-        position: "fixed",
-        top: 0,
-        left: 0,
-        width: 90,
-        height: 90,
-        zIndex: 120,
-      }}
-      onPointerDown={(e) => {
-        e.stopPropagation();
-        stop();
-        zegar.current = setTimeout(otworz, BRAMKA_MS);
-      }}
-      onPointerUp={stop}
-      onPointerLeave={stop}
-      onPointerCancel={stop}
-    />
-  );
-}
+import { usePostep } from "./usePostep";
 
 /** Karta wyboru przygody na ekranie startu: tło sceny, postać i znak ▶; bez tekstu potrzebnego do grania. */
 function KartaPrzygody({
   misja,
   testid,
+  ukonczona,
   onStart,
 }: {
   misja: Misja;
   testid: string;
+  ukonczona: boolean;
   onStart: () => void;
 }) {
   const scena = misja.kroki[0].scena;
@@ -88,6 +61,14 @@ function KartaPrzygody({
           className="karta-postac"
         />
       </div>
+      {ukonczona && (
+        <div
+          data-testid={testid + "-ukonczona"}
+          style={{ position: "absolute", top: "4%", left: "6%", fontSize: "6vmin", zIndex: 2 }}
+        >
+          ⭐
+        </div>
+      )}
       <div
         style={{
           position: "absolute",
@@ -133,23 +114,6 @@ function testidKarty(misja: Misja): string {
     : "start-" + misja.id.replace(/^bajka-/, "");
 }
 
-/** Kafelek menu głównego: bez ramki i bez własnego tła (tło menu jest jedno), stroik i napis na środku; dopiero po wejściu widać cztery bajki. */
-function KafelekSwiateczne({ onWejdz }: { onWejdz: () => void }) {
-  return (
-    <button
-      data-testid="kafelek-swiateczne"
-      aria-label="Świąteczne przygody"
-      onPointerDown={onWejdz}
-      style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "1vmin", background: "none", border: "none", padding: 0 }}
-    >
-      <div style={{ width: "min(52vmin, 30vw)", filter: "drop-shadow(0 0 3vmin rgba(255,213,74,0.55))" }}>
-        <Obraz src="/przedmioty/stroik-swiateczny.png" alt="stroik" className="karta-postac" />
-      </div>
-      <div style={{ color: "white", fontSize: "7vmin", fontWeight: 800, textShadow: "0 0 1.2vmin #000, 0 0.4vmin 1.2vmin #000, 0 0 3vmin rgba(0,0,0,0.8)" }}>Świąteczne przygody</div>
-    </button>
-  );
-}
-
 export function MisjaApp({
   misje,
   szybko = false,
@@ -168,7 +132,7 @@ export function MisjaApp({
   const dzwiek = useRef<Dzwiek | null>(null);
   const dotyk = useRef<((id: string | null) => void) | null>(null);
   const przerwano = useRef(false);
-  const [faza, setFaza] = useState<"menu" | "przygody" | "gra">("menu");
+  const [faza, setFaza] = useState<"glowna" | "tematy" | "przygody" | "gra">("glowna");
   const bieg = useRef(0); // numer biegu bajki: skok do kroku albo wyjście do menu unieważnia poprzedni bieg
   const pomijajRef = useRef(true);
   const [pomijaj, setPomijaj] = useState(true);
@@ -197,7 +161,20 @@ export function MisjaApp({
     return () => clearInterval(i);
   }, [faza]);
 
-  const dz = () => (dzwiek.current ??= new Dzwiek({ szybko }));
+  const { ukonczone, zapisz } = usePostep();
+  const [cisza, setCisza] = useState(false);
+  const dz = () => {
+    const d = (dzwiek.current ??= new Dzwiek({ szybko }));
+    d.cisza = cisza;
+    return d;
+  };
+  const przelaczCisze = () => {
+    setCisza(!cisza);
+    if (dzwiek.current) dzwiek.current.cisza = !cisza;
+  };
+  useEffect(() => {
+    if (faza === "gra" && stan.koniec) zapisz(misja.id);
+  }, [faza, stan.koniec, misja.id, zapisz]);
 
   /** Io jednego biegu bajki; po skoku lub wyjściu do menu stary bieg staje się „nieaktualny” i niczego już nie zmienia. */
   const zbudujIo = (d: Dzwiek, moj: number): Io => {
@@ -271,7 +248,7 @@ export function MisjaApp({
   const doMenu = () => {
     przerwijBieg();
     setStan(stanOdKroku(misje[0], 0));
-    setFaza("menu");
+    setFaza("glowna");
   };
 
   /** Tryb deweloperski: bajka startuje od wskazanego kroku, ze stanem sceny „jakby poprzednie już się odbyły”. */
@@ -298,9 +275,7 @@ export function MisjaApp({
     <>
       <div className="obrot" aria-hidden>
         📱↻
-      </div>
-      <BramkaRodzica otworz={() => setPanel(true)} />
-      {dev && faza !== "gra" && (
+      </div>{dev && faza !== "gra" && (
         <div
           data-testid="znacznik-dev"
           style={{ position: "fixed", top: 8, left: "50%", transform: "translateX(-50%)", zIndex: 106, background: "rgba(61,220,132,0.85)", color: "black", fontWeight: 700, padding: "0.4vmin 1.6vmin", borderRadius: 999, fontSize: "2.4vmin", pointerEvents: "none" }}
@@ -308,8 +283,13 @@ export function MisjaApp({
           DEV włączony
         </div>
       )}
-      {faza !== "menu" && (
-        <PasekGorny naMenu={doMenu} przytrzymaj={faza === "gra"} />
+      {(faza === "przygody" || faza === "gra") && (
+        <PasekGorny
+          naDom={doMenu}
+          przytrzymaj={faza === "gra"}
+          wstecz={faza === "przygody" ? () => setFaza("tematy") : undefined}
+          etykieta={faza === "przygody" ? "🎄 Święta" : undefined}
+        />
       )}
       {dev && faza === "gra" && (
         <PanelDev
@@ -326,15 +306,10 @@ export function MisjaApp({
       {panel && (
         <PanelMikrofonu dzwiek={dz()} zamknij={() => setPanel(false)} dev={dev} ustawDev={ustawDev} />
       )}
-      {faza === "menu" ? (
-        <div
-          className="ramka"
-          style={{ background: "url(/tla/wybor.jpg) center / cover" }}
-          data-testid="menu-glowne"
-        >
-          <KafelekSwiateczne onWejdz={() => setFaza("przygody")}
-          />
-        </div>
+      {faza === "glowna" ? (
+        <EkranGlowny naGraj={() => setFaza("tematy")} bajki={misje.map((m) => ({ id: m.id, tytul: m.tytul }))} ukonczone={ukonczone} cisza={cisza} przelaczCisze={przelaczCisze} otworzRodzica={() => setPanel(true)} />
+      ) : faza === "tematy" ? (
+        <WyborTematyki naSwieta={() => setFaza("przygody")} wstecz={() => setFaza("glowna")} liczbaBajek={misje.length} cisza={cisza} przelaczCisze={przelaczCisze} />
       ) : faza === "przygody" ? (
         <div
           className="ramka"
@@ -349,9 +324,11 @@ export function MisjaApp({
               key={m.id}
               misja={m}
               testid={testidKarty(m)}
+              ukonczona={ukonczone.includes(m.id)}
               onStart={() => start(m)}
             />
           ))}
+          <RzadPostepu idBajek={misje.map((m) => m.id)} ukonczone={ukonczone} />
         </div>
       ) : (
         <>

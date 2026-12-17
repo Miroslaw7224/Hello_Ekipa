@@ -23,6 +23,8 @@ export class Dzwiek {
   private zrodlo: AudioBufferSourceNode | null = null;
   readonly detektor: DetektorGlosu;
   mikrofonDziala = false;
+  /** Przycisk głośnika: bez dźwięku efektów i głosu (tekst bajki dalej płynie swoim tempem). */
+  cisza = false;
   /** Rośnie przy każdym zatrzymaniu: przerwana wypowiedź nie mówi dalszych segmentów. */
   private generacja = 0;
 
@@ -125,7 +127,7 @@ export class Dzwiek {
   /** Krótkie dźwięki efektów syntezowane w locie (bez plików): pop przy dotyku, ding przy nagrodzie, magia przy czarach. */
   efekt(nazwa: "pop" | "ding" | "magia"): void {
     const ctx = this.ctx;
-    if (!ctx || this.opcje.szybko) return;
+    if (!ctx || this.opcje.szybko || this.cisza) return;
     const ton = (
       od: number,
       do_: number,
@@ -168,6 +170,10 @@ export class Dzwiek {
   /** Mówi wypowiedź segment po segmencie (polski i angielski mogą się przeplatać). */
   async mow(rola: Rola, mowa: { jez: Jezyk; tekst: string }[]): Promise<void> {
     if (this.opcje.szybko) return new Promise((r) => setTimeout(r, 30));
+    if (this.cisza) {
+      const znaki = mowa.reduce((s, seg) => s + seg.tekst.length, 0);
+      return new Promise((r) => setTimeout(r, 600 + znaki * 45));
+    }
     const g = this.generacja;
     for (const seg of mowa) {
       if (g !== this.generacja) return;

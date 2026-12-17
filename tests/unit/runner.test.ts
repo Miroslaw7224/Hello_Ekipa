@@ -180,12 +180,14 @@ describe("Podwórko Mumbo: bombki", () => {
 });
 
 describe("Pokój Pipa: choinka", () => {
-  it("gwiazdka i dzwonek lecą na choinkę, a na końcu choinka świeci z bombkami", async () => {
+  it("gwiazdka i dzwonek lecą na choinkę, a na końcu goła choinka zamienia się w ustrojoną i świeci", async () => {
     const s = stworz(pokoj, { mikrofon: true, mowi: () => true });
     await uruchomMisje(pokoj, s.io);
     expect(s.stan().zebrane.map((z) => z.id)).toEqual(expect.arrayContaining(["gwiazdka", "dzwonek"]));
-    expect(s.stan().widoczne).toEqual(expect.arrayContaining(["choinka-gwiazdka", "choinka-bombka-red", "choinka-bombka-blue"]));
-    expect(s.stan().swieci).toContain("choinka");
+    expect(s.stan().widoczne).toContain("choinka-ustrojona");
+    expect(s.stan().widoczne).not.toContain("choinka");
+    expect(s.stan().widoczne).not.toContain("choinka-gwiazdka"); // ustrojona ma własną gwiazdkę
+    expect(s.stan().swieci).toContain("choinka-ustrojona");
   });
 
   it("Merry Christmas ma polskie znaczenie przed powtórzeniem", () => {
