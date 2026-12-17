@@ -37,6 +37,10 @@ export interface Io {
   dzwiek?(nazwa: "pop" | "ding" | "magia"): void;
   /** Zdarzenie diagnostyczne (np. do zliczania wypowiedzi); może być puste. */
   zdarzenie?(nazwa: string): void;
+  /** Tryb deweloperski: gdy zwraca true, cel jest zaliczany bez dotyku, a okno słuchania pomijane (nagroda od razu). */
+  pomijajDziecko?(): boolean;
+  /** Numer kroku, który właśnie startuje (panel deweloperski podświetla bieżący). */
+  krok?(i: number): void;
 }
 
 export function stanPoczatkowy(m: Misja): Stan {
@@ -129,6 +133,11 @@ async function nagroda(io: Io, m: Misja, k: Krok, uslyszano: boolean, licznik: {
 /** Okno słuchania po poleceniu: dwie próby, a po drugiej nagroda zawsze (bez kary). Bez mikrofonu: jedno krótkie okno i nagroda. */
 async function petlaMowy(io: Io, m: Misja, k: Krok, licznik: { n: number }) {
   ustawPoze(io, k.postac, "idle");
+  if (io.pomijajDziecko?.()) {
+    await io.pauza(PAUZA_PO_KWESTII_MS);
+    await nagroda(io, m, k, true, licznik);
+    return;
+  }
   if (!io.mikrofon()) {
     await io.pauza(PAUZA_PO_KWESTII_MS);
     io.stan({ slucha: true });
@@ -158,6 +167,10 @@ async function petlaMowy(io: Io, m: Misja, k: Krok, licznik: { n: number }) {
 async function znajdzCel(io: Io, k: Extract<Krok, { typ: "znajdz_i_powiedz" }>) {
   for (;;) {
     if (io.przerwano()) return;
+    if (io.pomijajDziecko?.()) {
+      io.stan({ mruga: null });
+      return;
+    }
     const t = await io.czekajNaDotyk(BEZCZYNNOSC_MS);
     if (t !== null && (t === k.cel || k.dowolnyDotyk)) {
       io.stan({ mruga: null });
@@ -200,6 +213,7 @@ export async function uruchomMisje(m: Misja, io: Io, od = 0): Promise<void> {
   const licznik = { n: 0 };
   for (let i = od; i < m.kroki.length; i++) {
     if (io.przerwano()) return;
+    io.krok?.(i);
     await wykonajKrok(m, m.kroki[i], io, licznik);
   }
   io.stan({ koniec: true });

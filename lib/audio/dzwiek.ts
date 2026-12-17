@@ -23,15 +23,23 @@ export class Dzwiek {
   private zrodlo: AudioBufferSourceNode | null = null;
   readonly detektor: DetektorGlosu;
   mikrofonDziala = false;
+  /** Rośnie przy każdym zatrzymaniu: przerwana wypowiedź nie mówi dalszych segmentów. */
+  private generacja = 0;
 
   constructor(private readonly opcje: OpcjeDzwieku = {}) {
-    this.detektor = stworzDetektor({ prog: wczytajProg(typeof localStorage === "undefined" ? null : localStorage) });
+    this.detektor = stworzDetektor({
+      prog: wczytajProg(
+        typeof localStorage === "undefined" ? null : localStorage,
+      ),
+    });
   }
 
   /** Wołać synchronicznie z dotyku ▶ (Safari): dźwięk i mikrofon w jednym geście. */
   start(): Promise<void> {
     if (!this.ctx) {
-      const Konstruktor: AC = window.AudioContext ?? (window as unknown as { webkitAudioContext: AC }).webkitAudioContext;
+      const Konstruktor: AC =
+        window.AudioContext ??
+        (window as unknown as { webkitAudioContext: AC }).webkitAudioContext;
       this.ctx = new Konstruktor();
       this.odblokujDzwiek(this.ctx);
       document.addEventListener("visibilitychange", () => {
@@ -59,7 +67,11 @@ export class Dzwiek {
     if (!navigator.mediaDevices?.getUserMedia) return;
     try {
       this.strumien = await navigator.mediaDevices.getUserMedia({
-        audio: { autoGainControl: false, echoCancellation: true, noiseSuppression: true },
+        audio: {
+          autoGainControl: false,
+          echoCancellation: true,
+          noiseSuppression: true,
+        },
       });
       const zrodlo = this.ctx.createMediaStreamSource(this.strumien);
       this.analyser = this.ctx.createAnalyser();
@@ -114,7 +126,14 @@ export class Dzwiek {
   efekt(nazwa: "pop" | "ding" | "magia"): void {
     const ctx = this.ctx;
     if (!ctx || this.opcje.szybko) return;
-    const ton = (od: number, do_: number, start: number, czas: number, typ: OscillatorType, glosnosc: number) => {
+    const ton = (
+      od: number,
+      do_: number,
+      start: number,
+      czas: number,
+      typ: OscillatorType,
+      glosnosc: number,
+    ) => {
       const o = ctx.createOscillator();
       const g = ctx.createGain();
       const t0 = ctx.currentTime + start;
@@ -137,6 +156,7 @@ export class Dzwiek {
   }
 
   zatrzymaj(): void {
+    this.generacja++;
     try {
       this.zrodlo?.stop();
     } catch {
@@ -148,7 +168,11 @@ export class Dzwiek {
   /** Mówi wypowiedź segment po segmencie (polski i angielski mogą się przeplatać). */
   async mow(rola: Rola, mowa: { jez: Jezyk; tekst: string }[]): Promise<void> {
     if (this.opcje.szybko) return new Promise((r) => setTimeout(r, 30));
-    for (const seg of mowa) await this.mowSegment(rola, seg.jez, seg.tekst);
+    const g = this.generacja;
+    for (const seg of mowa) {
+      if (g !== this.generacja) return;
+      await this.mowSegment(rola, seg.jez, seg.tekst);
+    }
   }
 
   private mowSegment(rola: Rola, jez: Jezyk, tekst: string): Promise<void> {
@@ -170,7 +194,13 @@ export class Dzwiek {
     });
   }
 
-  private async graj(rola: Rola, jez: Jezyk, tekst: string, fin: () => void, ustawZegar: (ms: number) => void): Promise<void> {
+  private async graj(
+    rola: Rola,
+    jez: Jezyk,
+    tekst: string,
+    fin: () => void,
+    ustawZegar: (ms: number) => void,
+  ): Promise<void> {
     const buf = await this.pobierzMp3(sciezkaGlosuZRoli(rola, tekst, jez));
     if (buf && this.ctx) {
       const zrodlo = this.ctx.createBufferSource();
@@ -189,21 +219,29 @@ export class Dzwiek {
     if (!this.ctx) return null;
     try {
       const odp = await fetch(url);
-      if (!odp.ok || !(odp.headers.get("content-type") ?? "").includes("audio")) return null;
+      if (!odp.ok || !(odp.headers.get("content-type") ?? "").includes("audio"))
+        return null;
       return await this.ctx.decodeAudioData(await odp.arrayBuffer());
     } catch {
       return null;
     }
   }
 
-  private syntezator(rola: Rola, jez: Jezyk, tekst: string, fin: () => void): void {
+  private syntezator(
+    rola: Rola,
+    jez: Jezyk,
+    tekst: string,
+    fin: () => void,
+  ): void {
     if (!("speechSynthesis" in window)) return;
     const u = new SpeechSynthesisUtterance(tekst);
     const jezyk = jez === "pl" ? "pl-PL" : "en-US";
     u.lang = jezyk;
     u.pitch = rola === "pip" ? 1.4 : 0.7;
     u.rate = rola === "pip" ? 0.95 : 0.85;
-    const glos = window.speechSynthesis.getVoices().find((g) => g.lang.replace("_", "-").startsWith(jezyk));
+    const glos = window.speechSynthesis
+      .getVoices()
+      .find((g) => g.lang.replace("_", "-").startsWith(jezyk));
     if (glos) u.voice = glos;
     u.onend = fin;
     u.onerror = fin;
