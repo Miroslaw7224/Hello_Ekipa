@@ -16,7 +16,7 @@ export interface Stan {
   naklejka: string | null;
   koniec: boolean;
   /** Efekt „czarów” po słowie dziecka; n rośnie przy każdym nowym, żeby animacja ruszyła od nowa. */
-  efekt: { nazwa: Efekt; sila: number; n: number; cel?: string } | null;
+  efekt: { nazwa: Efekt; sila: number; n: number; cel?: string; dokad?: string } | null;
   /** Przedmioty „zebrane” (odlatują z planszy i wpadają do licznika). */
   zebrane: { id: string; dokad?: string }[];
   /** Iskry nad przedmiotem po dobrej odpowiedzi; n rośnie, żeby animacja ruszyła od nowa. */
@@ -89,6 +89,14 @@ export function pierwszyKrokSceny(m: Misja, scena: string | undefined): number {
   return i < 0 ? 0 : i;
 }
 
+/** Przedmiot doleciał: na jego miejscu stoi teraz przedmiot docelowy. */
+function przenies(io: Io, cel: string, dokad: string) {
+  io.stan((s) => ({ widoczne: [...s.widoczne.filter((id) => id !== cel && id !== dokad), dokad] }));
+}
+
+/** Czas trwania lotu (CSS) zanim przedmiot zostanie podmieniony na docelowy. */
+const LOT_MS = 1700;
+
 async function nagroda(io: Io, m: Misja, k: Krok, uslyszano: boolean, licznik: { n: number }, sila = 0.5) {
   io.zdarzenie?.(uslyszano ? "nagroda-mowa" : "nagroda-za-probe");
   ustawPoze(io, k.postac, "happy");
@@ -102,14 +110,15 @@ async function nagroda(io: Io, m: Misja, k: Krok, uslyszano: boolean, licznik: {
     if (k.efekt && k.efekt !== "zbierz") {
       // skok i podskok dotyczą celu kroku; „snieg” całej sceny
       const efekt = k.efekt;
-      if (efekt === "snieg") io.dzwiek?.("magia");
-      io.stan((s) => ({ efekt: { nazwa: efekt, sila: uslyszano ? sila : 0.4, n: (s.efekt?.n ?? 0) + 1, cel } }));
+      if (efekt === "snieg" || efekt === "piec") io.dzwiek?.("magia");
+      io.stan((s) => ({ efekt: { nazwa: efekt, sila: uslyszano ? sila : 0.4, n: (s.efekt?.n ?? 0) + 1, cel, dokad: k.dokad } }));
     }
   }
   if (k.typ === "znajdz_i_powiedz") io.stan((s) => ({ swieci: [...new Set([...s.swieci, k.cel])] }));
   const fraza = uslyszano ? m.frazy.dobrze[licznik.n++ % m.frazy.dobrze.length] : m.frazy.probowal;
   await io.mow(k.postac, fraza);
   ustawPoze(io, k.postac, "idle");
+  if (k.typ === "znajdz_i_powiedz" && k.dokad && (k.efekt === "leci" || k.efekt === "spada" || k.efekt === "wzlot")) przenies(io, k.cel, k.dokad);
   if (k.typ === "znajdz_i_powiedz" && k.efekt === "zbierz") {
     // animacja odlotu się skończyła: zebrana rzecz znika ze sceny (zostaje w liczniku albo w kamperze)
     const cel = k.cel;
@@ -175,6 +184,12 @@ export async function wykonajKrok(m: Misja, k: Krok, io: Io, licznik: { n: numbe
   if (k.typ === "znajdz_i_powiedz") {
     await znajdzCel(io, k);
     if (io.przerwano()) return;
+    if (k.efektOdDotyku && k.dokad) {
+      const { cel, dokad, efektOdDotyku: nazwa } = k;
+      io.stan((s) => ({ efekt: { nazwa, sila: 0.5, n: (s.efekt?.n ?? 0) + 1, cel, dokad } }));
+      await io.pauza(LOT_MS);
+      przenies(io, cel, dokad);
+    }
     ustawPoze(io, k.postac, "happy");
     await io.mow(k.postac, k.pochwala);
   }

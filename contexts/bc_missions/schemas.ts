@@ -5,13 +5,14 @@ import { nazwaPliku, sciezkaGlosuZRoli, type Jezyk } from "@/lib/audio/sciezka";
 export const POZY = ["idle", "happy", "surprised", "oops", "talk", "wave", "scan", "bored", "tasting", "celebrate"] as const;
 export const pozaSchema = z.enum(POZY);
 export const postacSchema = z.enum(["pip", "mumbo"]);
+export type Postac = z.infer<typeof postacSchema>;
 
 export const segmentSchema = z.object({ jez: z.enum(["pl", "en"]), tekst: z.string().min(1) });
 /** Wypowiedź: zwykły napis to angielski; lista segmentów miesza polski (wyjaśnienie) z angielskim (słowo do nauki). */
 export const mowaSchema = z
   .union([z.string().min(1), z.array(segmentSchema).min(1)])
   .transform((m) => (typeof m === "string" ? [{ jez: "en" as const, tekst: m }] : m));
-export const efektSchema = z.enum(["snieg", "zbierz", "skok", "podskok"]);
+export const efektSchema = z.enum(["snieg", "zbierz", "skok", "podskok", "piec", "parada", "leci", "spada", "wzlot"]);
 
 const sciezka = z.string().regex(/^\/[a-z0-9\-_/.]+$/i, "ścieżka od /public, np. /przedmioty/choinka.png");
 
@@ -20,8 +21,15 @@ export const scenaSchema = z.object({
   postac: postacSchema,
   postacX: z.number().min(0).max(100).default(20),
   postacWys: z.number().min(20).max(100).default(62),
+  /** Wiele postaci w scenie (np. Pip i Mumbo razem); bez tego pola jest jedna postać z pól wyżej. */
+  postacie: z.array(z.object({ postac: postacSchema, x: z.number().min(0).max(100), wys: z.number().min(20).max(100) })).min(1).optional(),
   snieg: z.boolean().default(false),
 });
+
+/** Postacie sceny: lista `postacie` albo jedna postać ze starego zapisu. */
+export function postacieSceny(s: z.infer<typeof scenaSchema>): { postac: Postac; x: number; wys: number }[] {
+  return s.postacie ?? [{ postac: s.postac, x: s.postacX, wys: s.postacWys }];
+}
 
 export const przedmiotSchema = z
   .object({
@@ -72,6 +80,8 @@ export const krokSchema = z.discriminatedUnion("typ", [
     pochwala: mowaSchema,
     /** Co dzieje się na ekranie, gdy dziecko powie słowo (siła zależy od głośności). */
     efekt: efektSchema.optional(),
+    /** Efekt lotu (leci, spada, wzlot) od razu po dotknięciu celu, jeszcze przed słowem dziecka; cel leci do przedmiotu „dokad”. */
+    efektOdDotyku: efektSchema.optional(),
     /** Przy efekcie „zbierz”: przedmiot, do którego leci zebrana rzecz (np. food truck); bez tego leci do licznika. */
     dokad: z.string().optional(),
     /** Zalicza każdy dotyk (wprowadzenie słowa, gdy „cel” jest wszędzie, np. śnieg). */
@@ -119,7 +129,6 @@ export function tekstMowy(m: Mowa): string {
 }
 export type MisjaDto = Misja;
 export type Krok = Misja["kroki"][number];
-export type Postac = z.infer<typeof postacSchema>;
 export type Poza = z.infer<typeof pozaSchema>;
 export type Przedmiot = z.infer<typeof przedmiotSchema>;
 export type Scena = z.infer<typeof scenaSchema>;

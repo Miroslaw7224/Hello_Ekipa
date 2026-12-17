@@ -1,0 +1,468 @@
+{
+  "id": "bajka-sanie",
+  "tytul": "Latające sanie Mikołaja",
+  "sceny": {
+    "niebo": {
+      "tlo": "/tla/niebo.jpg",
+      "postac": "pip",
+      "postacX": 16,
+      "postacWys": 40,
+      "postacie": [
+        {
+          "postac": "pip",
+          "x": 16,
+          "wys": 40
+        },
+        {
+          "postac": "mumbo",
+          "x": 80,
+          "wys": 40
+        }
+      ],
+      "snieg": true
+    }
+  },
+  "przedmioty": {
+    "mikolaj-sanie": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/mikolaj-sanie.png",
+      "podpis": "Mikołaj w saniach",
+      "x": 50,
+      "y": 60,
+      "szer": 30
+    },
+    "mikolaj-sanie-wysoko": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/mikolaj-sanie.png",
+      "podpis": "Mikołaj w saniach",
+      "x": 50,
+      "y": 26,
+      "szer": 30,
+      "poczatkowo": false,
+      "dotykalny": false
+    },
+    "ksiezyc": {
+      "scena": "niebo",
+      "podpis": "księżyc",
+      "x": 77,
+      "y": 27,
+      "szer": 20,
+      "wys": 27,
+      "strefa": true
+    },
+    "czapka-mikolaja": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/czapka-mikolaja.png",
+      "podpis": "czapka",
+      "x": 40,
+      "y": 74,
+      "szer": 9,
+      "poczatkowo": false,
+      "cien": true
+    },
+    "gwiazdka": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/gwiazdka.png",
+      "podpis": "gwiazdka",
+      "x": 30,
+      "y": 17,
+      "szer": 9,
+      "poczatkowo": false
+    },
+    "prezent-pip": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/prezent-pip.png",
+      "podpis": "prezent Pipa",
+      "x": 44,
+      "y": 34,
+      "szer": 8,
+      "poczatkowo": false
+    },
+    "prezent-pip-ziemia": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/prezent-pip.png",
+      "podpis": "prezent Pipa",
+      "x": 29,
+      "y": 88,
+      "szer": 10,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "cien": true
+    },
+    "prezent-mumbo": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/prezent-mumbo.png",
+      "podpis": "prezent Mumbo",
+      "x": 70,
+      "y": 88,
+      "szer": 10,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "cien": true
+    },
+    "mikolaj-sanie-bez-czapki": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/mikolaj-sanie-bez-czapki.png",
+      "podpis": "Mikołaj bez czapki",
+      "x": 50,
+      "y": 60,
+      "szer": 30,
+      "poczatkowo": false,
+      "dotykalny": false
+    },
+    "prezent-mumbo-wysoko": {
+      "scena": "niebo",
+      "obraz": "/przedmioty/prezent-mumbo.png",
+      "podpis": "prezent Mumbo",
+      "x": 55,
+      "y": 34,
+      "szer": 8,
+      "poczatkowo": false
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "niebo",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cześć! Słyszysz dzwoneczki? Ktoś wesoły leci nad latarnią!"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "niebo",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Dotknij Mikołaja!"
+        }
+      ],
+      "cel": "mikolaj-sanie",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! Mikołaj po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "Santa"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Santa!"
+        }
+      ],
+      "efekt": "skok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "niebo",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Mikołaj leci przez księżyc! Dotknij księżyca!"
+        }
+      ],
+      "cel": "ksiezyc",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! Księżyc po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "moon"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "moon!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "niebo",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Ojej, Mikołajowi spadła czapka! Gdzie jest?"
+        }
+      ],
+      "poza": "surprised",
+      "ustaw": {
+        "pokaz": [
+          "mikolaj-sanie-bez-czapki",
+          "czapka-mikolaja"
+        ],
+        "ukryj": [
+          "mikolaj-sanie"
+        ],
+        "swieci": []
+      }
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "niebo",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Znajdź czapkę!"
+        }
+      ],
+      "cel": "czapka-mikolaja",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! Czapka po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "hat"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "hat!"
+        }
+      ],
+      "efekt": "leci",
+      "dokad": "mikolaj-sanie"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "niebo",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Sanie chcą wzlecieć wyżej! Dotknij sań!"
+        }
+      ],
+      "cel": "mikolaj-sanie",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! W górę po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "up"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "up!"
+        }
+      ],
+      "efekt": "wzlot",
+      "dokad": "mikolaj-sanie-wysoko",
+      "ustaw": {
+        "pokaz": [],
+        "ukryj": [
+          "mikolaj-sanie-bez-czapki"
+        ],
+        "swieci": []
+      }
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "niebo",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Rozjaśnijmy Mikołajowi drogę! Dotknij gwiazdki!"
+        }
+      ],
+      "cel": "gwiazdka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! Gwiazdka po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "star"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "star!"
+        }
+      ],
+      "efekt": "podskok",
+      "ustaw": {
+        "pokaz": [
+          "gwiazdka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "niebo",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Z sań spadają prezenty! Dotknij prezentu Pipa!"
+        }
+      ],
+      "cel": "prezent-pip",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! Prezent po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "gift"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "gift!"
+        }
+      ],
+      "efektOdDotyku": "spada",
+      "dokad": "prezent-pip-ziemia",
+      "ustaw": {
+        "pokaz": [
+          "prezent-pip",
+          "prezent-mumbo-wysoko"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "niebo",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "A teraz prezent dla Mumbo! Dotknij prezentu!"
+        }
+      ],
+      "cel": "prezent-mumbo-wysoko",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy, powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "gift!"
+        }
+      ],
+      "efektOdDotyku": "spada",
+      "dokad": "prezent-mumbo"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "niebo",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Hurra! Dostałem prezent od Mikołaja!"
+        }
+      ],
+      "poza": "celebrate"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "niebo",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "A ja też! Oto Twoja naklejka!"
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-sanie.png"
+    }
+  ]
+}

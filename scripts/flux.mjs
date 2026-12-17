@@ -7,7 +7,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import sharp from "sharp";
-import { raw, usunTlo, czysc, bbox, wytnij, dziurki } from "./lib/obraz.mjs";
+import { raw, usunTlo, czysc, bbox, wytnij, dziurki, usunSlady } from "./lib/obraz.mjs";
 
 const OUT = path.resolve(import.meta.dirname, "../public");
 const APP = path.join(os.homedir(), "ai/comfyui/app");
@@ -15,6 +15,11 @@ const PORT = 8188;
 const BAZA = `http://127.0.0.1:${PORT}`;
 const STYL = "children's picture book sticker illustration, same consistent art style, thick dark brown outline, bright saturated colors, soft flat shading, cute and cheerful, single object centered, plain pure white background, no text";
 const STYL_TLO = "children's picture book background illustration, warm cozy Christmas, soft bright colors, painterly, no people, no text";
+
+// Szczegółowość: FLUX_ROZMIAR (bok generowanego obrazu, domyślnie 1024), FLUX_KROKI (kroki próbkowania, domyślnie 4 jak w schnell), FLUX_WYS (wysokość pliku w px, domyślnie 512; iPad mini ma ekran 2x, więc 300 px było za mało).
+const ROZMIAR = Number(process.env.FLUX_ROZMIAR ?? 1024);
+const KROKI = Number(process.env.FLUX_KROKI ?? 4);
+const WYSOKOSC = Number(process.env.FLUX_WYS ?? 512);
 
 const args = process.argv.slice(2);
 const tlo = args.includes("--tlo");
@@ -30,7 +35,7 @@ function workflow(prompt, w, h, seed) {
     4: { class_type: "CLIPTextEncode", inputs: { text: prompt, clip: ["2", 0] } },
     5: { class_type: "CLIPTextEncode", inputs: { text: "", clip: ["2", 0] } },
     6: { class_type: "EmptyLatentImage", inputs: { width: w, height: h, batch_size: 1 } },
-    7: { class_type: "KSampler", inputs: { model: ["1", 0], positive: ["4", 0], negative: ["5", 0], latent_image: ["6", 0], seed, steps: 4, cfg: 1, sampler_name: "euler", scheduler: "simple", denoise: 1 } },
+    7: { class_type: "KSampler", inputs: { model: ["1", 0], positive: ["4", 0], negative: ["5", 0], latent_image: ["6", 0], seed, steps: KROKI, cfg: 1, sampler_name: "euler", scheduler: "simple", denoise: 1 } },
     8: { class_type: "VAEDecode", inputs: { samples: ["7", 0], vae: ["3", 0] } },
     9: { class_type: "SaveImage", inputs: { images: ["8", 0], filename_prefix: "ekipa" } },
   };
@@ -50,7 +55,7 @@ async function czekajNaSerwer() {
 }
 
 async function generuj(nazwa, opis, tlo) {
-  const [w, h] = tlo ? [1344, 768] : [768, 768];
+  const [w, h] = tlo ? [1344, 768] : [ROZMIAR, ROZMIAR];
   const seed = Math.floor(Math.random() * 2 ** 31);
   const prompt = `${opis}, ${tlo ? STYL_TLO : STYL}`;
   const r = await fetch(BAZA + "/prompt", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ prompt: workflow(prompt, w, h, seed) }) });
@@ -80,9 +85,10 @@ async function generuj(nazwa, opis, tlo) {
     czysc(img, 0, 0, img.w, img.h, 0.2); // 0.2: odcina też osobne cienie pod przedmiotem
     const ramki = JSON.parse(await readFile(path.join(import.meta.dirname, "ramki-dziurek.json"), "utf8"));
     if (ramki[nazwa]) dziurki(img, ramki[nazwa]);
+    usunSlady(img); // jasne ślady na krawędziach (obwódka, ząbki przy kokardach)
     const buf = await wytnij(img, bbox(img, 0, 0, img.w, img.h));
     await mkdir(path.join(OUT, "przedmioty"), { recursive: true });
-    await sharp(buf).resize({ height: 300, withoutEnlargement: true }).png({ compressionLevel: 9 }).toFile(path.join(OUT, "przedmioty", nazwa + ".png"));
+    await sharp(buf).resize({ height: WYSOKOSC, withoutEnlargement: true }).png({ compressionLevel: 9 }).toFile(path.join(OUT, "przedmioty", nazwa + ".png"));
     console.log("przedmioty/" + nazwa + ".png gotowe (seed " + seed + ")");
   }
 }

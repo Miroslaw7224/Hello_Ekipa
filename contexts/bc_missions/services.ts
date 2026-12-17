@@ -1,6 +1,6 @@
 import { BladMisji, wczytajPlikMisji } from "./repositories";
 import type { MisjaZPliku } from "./models";
-import type { Misja } from "./schemas";
+import { postacieSceny, type Misja } from "./schemas";
 
 /** Sprawdza spójność odwołań (sceny, przedmioty, cele), której nie widzi sam schemat. */
 export function sprawdzMisje(m: Misja): string[] {
@@ -14,7 +14,7 @@ export function sprawdzMisje(m: Misja): string[] {
   m.kroki.forEach((k, i) => {
     const nr = `krok ${i + 1}`;
     if (!m.sceny[k.scena]) bledy.push(`${nr}: nie ma sceny "${k.scena}"`);
-    else if (m.sceny[k.scena].postac !== k.postac) bledy.push(`${nr}: w scenie "${k.scena}" mówi inna postać`);
+    else if (!postacieSceny(m.sceny[k.scena]).some((p) => p.postac === k.postac)) bledy.push(`${nr}: w scenie "${k.scena}" nie ma postaci "${k.postac}"`);
     for (const id of [...(k.ustaw?.pokaz ?? []), ...(k.ustaw?.ukryj ?? []), ...(k.ustaw?.swieci ?? [])]) sprawdzId(id, nr);
     if (k.typ === "znajdz_i_powiedz") {
       sprawdzId(k.cel, nr);

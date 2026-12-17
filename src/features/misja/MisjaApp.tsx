@@ -41,7 +41,7 @@ function KartaPrzygody({ misja, testid, onStart }: { misja: Misja; testid: strin
       data-testid={testid}
       aria-label={napis}
       onPointerDown={onStart}
-      style={{ position: "relative", overflow: "hidden", width: "42vmin", height: "52vmin", borderRadius: "4vmin", border: "1.2vmin solid #ffd54a", boxShadow: "0 0 30px rgba(255,213,74,0.55)", padding: 0, background: "#0b1530" }}
+      style={{ position: "relative", overflow: "hidden", width: "min(42vmin, 22vw)", height: "min(52vmin, 27vw)", borderRadius: "4vmin", border: "1.2vmin solid #ffd54a", boxShadow: "0 0 30px rgba(255,213,74,0.55)", padding: 0, background: "#0b1530" }}
     >
       <div style={{ position: "absolute", inset: 0 }}>
         <Obraz src={sc.tlo} alt={scena} className="karta-tlo" />
@@ -144,14 +144,14 @@ export function MisjaApp({ misje, szybko = false }: { misje: Misja[]; szybko?: b
       <BramkaRodzica otworz={() => setPanel(true)} />
       {panel && <PanelMikrofonu dzwiek={dz()} zamknij={() => setPanel(false)} />}
       {faza === "start" ? (
-        <div className="ramka" style={{ background: "url(/tla/latarnia.jpg) center / cover", gap: "5vmin" }} data-testid="wybor-przygody">
+        <div className="ramka" style={{ background: "url(/tla/wybor.jpg) center / cover", gap: "2.4vw" }} data-testid="wybor-przygody">
           {misje.map((m) => (
             <KartaPrzygody key={m.id} misja={m} testid={testidKarty(m)} onStart={() => start(m)} />
           ))}
         </div>
       ) : (
         <>
-          <Scena misja={misja} stan={stan} podskok={podskok} onPrzedmiot={naPrzedmiot} onTlo={naTlo} />
+          <Scena misja={misja} stan={stan} podskok={podskok} onPrzedmiot={naPrzedmiot} onTlo={naTlo} onNaklejka={() => location.reload()} />
           {!mikOk && (
             <div title="mikrofon nie działa" data-testid="brak-mikrofonu" style={{ position: "fixed", left: 8, bottom: 8, zIndex: 110, opacity: 0.6, fontSize: 28 }}>
               🎙️✖

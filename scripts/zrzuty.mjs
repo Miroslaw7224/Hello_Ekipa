@@ -1,5 +1,5 @@
 // Przechodzi misję w trybie szybkim (atrapa mikrofonu) i zapisuje zrzuty ekranu scen do przeglądu wzrokowego.
-// Użycie: npm run zrzuty -- <katalog-wyjściowy> [--podworko]   (serwer `npm run dev` musi działać na porcie 3200)
+// Użycie: npm run zrzuty -- <katalog-wyjściowy> [--podworko|--kuchnia]   (serwer `npm run dev` musi działać na porcie 3200)
 // Zrzuty: 00-start, potem po jednym przy wejściu do każdej sceny i co 8 s w trakcie, na końcu zrzut z naklejką.
 // Viewport 1024x768 jak iPad mini w poziomie. Zrzut to jedna klatka: ruchu i animacji nie oceni.
 import { chromium } from "@playwright/test";
@@ -9,8 +9,9 @@ import path from "node:path";
 const BAZA = "http://127.0.0.1:3200";
 const args = process.argv.slice(2);
 const wyj = args.find((a) => !a.startsWith("--"));
-if (!wyj) { console.error("Użycie: npm run zrzuty -- <katalog-wyjściowy> [--podworko]"); process.exit(1); }
-const start = args.includes("--podworko") ? "start-podworko" : "start";
+if (!wyj) { console.error("Użycie: npm run zrzuty -- <katalog-wyjściowy> [--podworko|--kuchnia]"); process.exit(1); }
+const bajka = args.find((a) => a.startsWith("--"))?.slice(2); // np. --podworko, --kuchnia; bez flagi: pokój
+const start = bajka ? "start-" + bajka : "start";
 await mkdir(wyj, { recursive: true });
 
 try { await fetch(BAZA); } catch { console.error("Serwer nie działa na " + BAZA + ". Uruchom: npm run dev"); process.exit(1); }
