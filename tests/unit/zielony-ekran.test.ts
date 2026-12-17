@@ -30,4 +30,14 @@ describe("wycinanie zielonego tła", () => {
     expect(d[3]).toBeLessThan(255);
     expect(d[1]).toBeLessThanOrEqual(Math.max(d[0], d[2]) + 6);
   });
+
+  it("z szerokością klatki znika oliwkowy brzeg przy przezroczystości, a ciemny kontur zostaje", () => {
+    // wiersz: zieleń | oliwka | ciemny kontur | futro
+    const d = new Uint8ClampedArray([25, 225, 35, 255, 100, 110, 40, 255, 60, 30, 20, 255, 190, 120, 50, 255]);
+    usunZielen(d, 4);
+    expect(d[3]).toBe(0);
+    expect(d[7]).toBe(0);
+    expect(d[11]).toBe(255);
+    expect(d[15]).toBe(255);
+  });
 });
