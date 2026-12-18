@@ -66,11 +66,12 @@ describe("tryb deweloperski: pomijanie odpowiedzi dziecka", () => {
     expect(stanOdKroku(sanie, n).scena).toBe(sanie.kroki[n].scena);
   });
 
-  it("skok do kroku odtwarza skutki zaliczonych kroków: zebrana gwiazdka znika, jej kopia stoi na choince", () => {
+  it("skok do kroku odtwarza skutki zaliczonych kroków: gwiazdka i dzwonek stoją na choince, prezent pod nią", () => {
     const s = stanOdKroku(pokoj, 6);
     expect(s.widoczne).not.toContain("gwiazdka");
     expect(s.widoczne).toContain("choinka-gwiazdka");
     expect(s.widoczne).not.toContain("dzwonek");
-    expect(s.zebrane.map((z) => z.id)).toEqual(["gwiazdka", "dzwonek"]);
+    expect(s.widoczne).toContain("dzwonek-1");
+    expect(s.widoczne).toContain("prezent-pod");
   });
 });
