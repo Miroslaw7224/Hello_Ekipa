@@ -45,7 +45,7 @@ describe("ciasteczko sesji", () => {
 
 describe("ścieżki otwarte", () => {
   it("otwarte tylko logowanie i pliki potrzebne do jego wyświetlenia", () => {
-    for (const s of ["/logowanie", "/api/logowanie", "/_next/static/a.js", "/icon.svg", "/manifest.webmanifest", "/apple-icon.png"]) {
+    for (const s of ["/logowanie", "/api/logowanie", "/_next/static/a.js", "/icon.svg", "/manifest.webmanifest", "/apple-icon.png", "/icon-192.png", "/icon-512.png"]) {
       expect(sciezkaOtwarta(s), s).toBe(true);
     }
     for (const s of ["/", "/api/missions/bajka-pokoj", "/postacie/pip/idle.png", "/logowanie-x", "/api/logowanie/x"]) {

@@ -3,7 +3,7 @@ import { wczytajKonfiguracje } from "./repositories";
 
 // Tylko Web Crypto i zmienne środowiska: ten plik działa też w proxy.ts.
 const kodowanie = new TextEncoder();
-const OTWARTE = ["/logowanie", "/api/logowanie", "/icon.svg", "/manifest.webmanifest", "/apple-icon.png"];
+const OTWARTE = ["/logowanie", "/api/logowanie", "/icon.svg", "/manifest.webmanifest", "/apple-icon.png", "/icon-192.png", "/icon-512.png"];
 
 export const konfiguracja = (): Konfiguracja | null => wczytajKonfiguracje();
 
