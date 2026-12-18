@@ -18,6 +18,7 @@
       "x": 50,
       "y": 80,
       "szer": 7,
+      "poczatkowo": false,
       "cien": true
     },
     "bombka-green": {
@@ -27,6 +28,7 @@
       "x": 61,
       "y": 87,
       "szer": 5.7,
+      "poczatkowo": false,
       "cien": true
     },
     "bombka-yellow": {
@@ -36,6 +38,7 @@
       "x": 71,
       "y": 79,
       "szer": 7,
+      "poczatkowo": false,
       "cien": true
     },
     "bombka-blue": {
@@ -45,6 +48,7 @@
       "x": 83,
       "y": 86,
       "szer": 7,
+      "poczatkowo": false,
       "cien": true
     },
     "wiewiorka": {
@@ -55,7 +59,7 @@
       "y": 71,
       "szer": 13,
       "poczatkowo": false,
-      "dotykalny": true,
+      "dotykalny": false,
       "cien": true
     },
     "snieg-ziemia": {
@@ -125,14 +129,7 @@
           "tekst": "Cześć! Jestem Mumbo! Zobacz, małe ślady na śniegu!"
         }
       ],
-      "poza": "wave",
-      "ustaw": {
-        "pokaz": [
-          "wiewiorka"
-        ],
-        "ukryj": [],
-        "swieci": []
-      }
+      "poza": "wave"
     },
     {
       "typ": "kwestia",
@@ -172,7 +169,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -193,6 +190,13 @@
         }
       ],
       "cel": "bombka-red",
+      "ustaw": {
+        "pokaz": [
+          "bombka-red"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -208,7 +212,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -228,6 +232,13 @@
         }
       ],
       "cel": "bombka-green",
+      "ustaw": {
+        "pokaz": [
+          "bombka-green"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -243,7 +254,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -263,6 +274,13 @@
         }
       ],
       "cel": "bombka-yellow",
+      "ustaw": {
+        "pokaz": [
+          "bombka-yellow"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -278,7 +296,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -298,6 +316,13 @@
         }
       ],
       "cel": "bombka-blue",
+      "ustaw": {
+        "pokaz": [
+          "bombka-blue"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -313,7 +338,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -333,7 +358,14 @@
         }
       ],
       "poza": "celebrate",
-      "naklejka": "/przedmioty/naklejka-bombki.png"
+      "naklejka": "/przedmioty/naklejka-bombki.png",
+      "ustaw": {
+        "pokaz": [
+          "wiewiorka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
     }
   ]
 }

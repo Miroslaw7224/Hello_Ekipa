@@ -182,9 +182,9 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "pokoj",
       "postac": "pip",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -194,21 +194,20 @@
       "poza": "wave"
     },
     {
-      "typ": "kwestia",
       "scena": "pokoj",
       "postac": "pip",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
           "tekst": "Jutro Wigilia, a nasza choinka jest jeszcze ciemna. Rozświetlimy ją czarami!"
         }
-      ],
-      "poza": "idle"
+      ]
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "pokoj",
       "postac": "pip",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -231,7 +230,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -241,9 +240,16 @@
       "efekt": "podskok"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "pokoj",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "prezent"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -266,27 +272,27 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "gift!"
         }
       ],
-      "ustaw": {
-        "pokaz": [
-          "prezent"
-        ],
-        "ukryj": [],
-        "swieci": []
-      },
       "efektOdDotyku": "leci",
       "dokad": "prezent-pod"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "pokoj",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "gwiazdka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -309,7 +315,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -317,19 +323,19 @@
         }
       ],
       "efekt": "leci",
-      "dokad": "choinka-gwiazdka",
+      "dokad": "choinka-gwiazdka"
+    },
+    {
+      "scena": "pokoj",
+      "postac": "pip",
       "ustaw": {
         "pokaz": [
-          "gwiazdka"
+          "dzwonek"
         ],
         "ukryj": [],
         "swieci": []
-      }
-    },
-    {
+      },
       "typ": "znajdz_i_powiedz",
-      "scena": "pokoj",
-      "postac": "pip",
       "polecenie": [
         {
           "jez": "pl",
@@ -352,27 +358,30 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "bell!"
         }
       ],
-      "ustaw": {
-        "pokaz": [
-          "dzwonek"
-        ],
-        "ukryj": [],
-        "swieci": []
-      },
       "efekt": "leci",
       "dokad": "dzwonek-1"
     },
     {
-      "typ": "powiedz",
       "scena": "pokoj",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "dzwonek-2",
+          "dzwonek-3",
+          "dzwonek-4",
+          "dzwonek-5"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -384,36 +393,17 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "Merry Christmas!"
         }
-      ],
-      "ustaw": {
-        "pokaz": [
-          "dzwonek-2",
-          "dzwonek-3",
-          "dzwonek-4",
-          "dzwonek-5"
-        ],
-        "ukryj": [],
-        "swieci": []
-      }
+      ]
     },
     {
-      "typ": "kwestia",
       "scena": "pokoj",
       "postac": "pip",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "Patrz, choinka świeci! Dziękuję za pomoc! Oto Twoja naklejka!"
-        }
-      ],
-      "poza": "celebrate",
-      "naklejka": "/przedmioty/naklejka-choinka.png",
       "ustaw": {
         "pokaz": [
           "lampki"
@@ -422,7 +412,16 @@
         "swieci": [
           "lampki"
         ]
-      }
+      },
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Patrz, choinka świeci! Dziękuję za pomoc! Oto Twoja naklejka!"
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-choinka.png"
     }
   ]
 }

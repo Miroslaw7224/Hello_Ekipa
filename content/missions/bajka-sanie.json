@@ -54,8 +54,8 @@
       "scena": "niebo",
       "obraz": "/przedmioty/czapka-mikolaja.png",
       "podpis": "czapka",
-      "x": 40,
-      "y": 74,
+      "x": 44.9,
+      "y": 86.9,
       "szer": 9,
       "poczatkowo": false,
       "cien": true
@@ -64,8 +64,8 @@
       "scena": "niebo",
       "obraz": "/przedmioty/gwiazdka.png",
       "podpis": "gwiazdka",
-      "x": 30,
-      "y": 17,
+      "x": 19.8,
+      "y": 7.7,
       "szer": 9,
       "poczatkowo": false
     },
@@ -104,8 +104,8 @@
       "scena": "niebo",
       "obraz": "/przedmioty/mikolaj-sanie-bez-czapki.png",
       "podpis": "Mikołaj bez czapki",
-      "x": 50,
-      "y": 60,
+      "x": 49.5,
+      "y": 59.5,
       "szer": 30,
       "poczatkowo": false,
       "dotykalny": false
@@ -186,14 +186,18 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Dotknij Mikołaja!"
+          "tekst": "Pokaż Mikołaja!"
         }
       ],
       "cel": "mikolaj-sanie",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! Mikołaj po angielsku to"
+          "tekst": "Brawo! To jest Mikołaj."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
         },
         {
           "jez": "en",
@@ -201,7 +205,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -217,14 +221,18 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Mikołaj leci przez księżyc! Dotknij księżyca!"
+          "tekst": "Mikołaj leci przez księżyc! Pokaż księżyc!"
         }
       ],
       "cel": "ksiezyc",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! Księżyc po angielsku to"
+          "tekst": "Brawo! To jest księżyc."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
         },
         {
           "jez": "en",
@@ -232,7 +240,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -269,14 +277,18 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Znajdź czapkę!"
+          "tekst": "Pokaż czapkę!"
         }
       ],
       "cel": "czapka-mikolaja",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! Czapka po angielsku to"
+          "tekst": "Brawo! To jest czapka."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
         },
         {
           "jez": "en",
@@ -284,7 +296,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -301,14 +313,18 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Sanie chcą wzlecieć wyżej! Dotknij sań!"
+          "tekst": "Sanie chcą wzlecieć wyżej! Pokaż sanie!"
         }
       ],
       "cel": "mikolaj-sanie",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! W górę po angielsku to"
+          "tekst": "Brawo! Sanie lecą w górę."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
         },
         {
           "jez": "en",
@@ -316,7 +332,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -340,14 +356,18 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Rozjaśnijmy Mikołajowi drogę! Dotknij gwiazdki!"
+          "tekst": "Rozjaśnijmy Mikołajowi drogę! Pokaż gwiazdkę!"
         }
       ],
       "cel": "gwiazdka",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! Gwiazdka po angielsku to"
+          "tekst": "Brawo! To jest gwiazdka."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
         },
         {
           "jez": "en",
@@ -355,7 +375,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -378,14 +398,18 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Z sań spadają prezenty! Dotknij prezentu Pipa!"
+          "tekst": "Z sań spada prezent! Pokaż prezent Pipa!"
         }
       ],
       "cel": "prezent-pip",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! Prezent po angielsku to"
+          "tekst": "Brawo! To jest prezent."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
         },
         {
           "jez": "en",
@@ -393,7 +417,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -404,8 +428,7 @@
       "dokad": "prezent-pip-ziemia",
       "ustaw": {
         "pokaz": [
-          "prezent-pip",
-          "prezent-mumbo-wysoko"
+          "prezent-pip"
         ],
         "ukryj": [],
         "swieci": []
@@ -418,18 +441,25 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "A teraz prezent dla Mumbo! Dotknij prezentu!"
+          "tekst": "A teraz prezent dla Mumbo! Pokaż prezent!"
         }
       ],
       "cel": "prezent-mumbo-wysoko",
+      "ustaw": {
+        "pokaz": [
+          "prezent-mumbo-wysoko"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo!"
+          "tekst": "Brawo! To jest prezent."
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",

@@ -27,6 +27,7 @@
       "x": 34,
       "y": 90,
       "szer": 10,
+      "poczatkowo": false,
       "cien": false
     },
     "pierniczek-pociag": {
@@ -36,6 +37,7 @@
       "x": 44.5,
       "y": 90,
       "szer": 10,
+      "poczatkowo": false,
       "cien": false
     },
     "pierniczek-lodka": {
@@ -45,6 +47,7 @@
       "x": 55,
       "y": 90,
       "szer": 10,
+      "poczatkowo": false,
       "cien": false
     },
     "pierniczek-samolot": {
@@ -54,6 +57,7 @@
       "x": 65.5,
       "y": 90,
       "szer": 10,
+      "poczatkowo": false,
       "cien": false
     },
     "pierniczek-autobus": {
@@ -63,6 +67,7 @@
       "x": 76,
       "y": 90,
       "szer": 10,
+      "poczatkowo": false,
       "cien": false
     },
     "piec": {
@@ -140,10 +145,22 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Cześć! Jestem Mumbo! Za chwilę przyjdą goście! Upieczemy pierniczki, które jeżdżą i latają!"
+          "tekst": "Cześć! Jestem Mumbo!"
         }
       ],
       "poza": "wave"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Za chwilę przyjdą goście! Upieczemy pierniczki, które jeżdżą i latają!"
+        }
+      ],
+      "poza": "idle"
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -156,6 +173,13 @@
         }
       ],
       "cel": "pierniczek-auto",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-auto"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -171,7 +195,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -191,6 +215,13 @@
         }
       ],
       "cel": "pierniczek-pociag",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-pociag"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -206,7 +237,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -226,6 +257,13 @@
         }
       ],
       "cel": "pierniczek-lodka",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-lodka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -241,7 +279,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -261,6 +299,13 @@
         }
       ],
       "cel": "pierniczek-samolot",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-samolot"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -276,7 +321,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -296,6 +341,13 @@
         }
       ],
       "cel": "pierniczek-autobus",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-autobus"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "pochwala": [
         {
           "jez": "pl",
@@ -311,7 +363,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -363,7 +415,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",

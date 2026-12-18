@@ -31,7 +31,7 @@ Psotna wiewiórka porozrzucała bombki po śniegu; Mumbo prosi o pomoc. 5 pętli
 
 ## Formuła zaklęcia
 
-Obie bajki używają „Raz, dwa, trzy, powiedz: X!” zamiast „Powiedz razem ze mną: X!” (zasada 8 wspólnego dodatku).
+Obie bajki używają „Powiedz: X!” zamiast „Powiedz razem ze mną: X!” (zasada 8 wspólnego dodatku).
 
 ## Zmiany w grze
 
