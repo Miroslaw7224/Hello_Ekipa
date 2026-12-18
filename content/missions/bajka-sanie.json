@@ -168,32 +168,32 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "niebo",
       "postac": "pip",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Cześć! Słyszysz dzwoneczki? Ktoś wesoły leci nad latarnią!"
+          "tekst": "Cześć! Słyszysz dzwoneczki? Ktoś leci bardzo wysoko!"
         }
       ],
       "poza": "wave"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "niebo",
       "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż Mikołaja!"
+          "tekst": "Kto to może być?"
         }
       ],
       "cel": "mikolaj-sanie",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! To jest Mikołaj."
+          "tekst": "Brawo! To Mikołaj."
         },
         {
           "jez": "pl",
@@ -215,24 +215,24 @@
       "efekt": "skok"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "niebo",
       "postac": "pip",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Mikołaj leci przez księżyc! Pokaż księżyc!"
+          "tekst": "Mikołaj leci obok księżyca! Pokaż księżyc!"
         }
       ],
       "cel": "ksiezyc",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! To jest księżyc."
+          "tekst": "Brawo! "
         },
         {
           "jez": "pl",
-          "tekst": "Po angielsku:"
+          "tekst": "Księżyc to po angielsku:"
         },
         {
           "jez": "en",
@@ -249,16 +249,8 @@
       ]
     },
     {
-      "typ": "kwestia",
       "scena": "niebo",
       "postac": "mumbo",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "Ojej, Mikołajowi spadła czapka! Gdzie jest?"
-        }
-      ],
-      "poza": "surprised",
       "ustaw": {
         "pokaz": [
           "mikolaj-sanie-bez-czapki",
@@ -268,16 +260,24 @@
           "mikolaj-sanie"
         ],
         "swieci": []
-      }
+      },
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Ojej, Mikołajowi spadła czapka! "
+        }
+      ],
+      "poza": "surprised"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "niebo",
       "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż czapkę!"
+          "tekst": "Musimy ją znaleźć, widzisz ją gdzieś?"
         }
       ],
       "cel": "czapka-mikolaja",
@@ -307,13 +307,20 @@
       "dokad": "mikolaj-sanie"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "niebo",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [],
+        "ukryj": [
+          "mikolaj-sanie-bez-czapki"
+        ],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Sanie chcą wzlecieć wyżej! Pokaż sanie!"
+          "tekst": "Renifery chcą wzlecieć wyżej! Pokaż sanie!"
         }
       ],
       "cel": "mikolaj-sanie",
@@ -340,23 +347,23 @@
         }
       ],
       "efekt": "wzlot",
-      "dokad": "mikolaj-sanie-wysoko",
-      "ustaw": {
-        "pokaz": [],
-        "ukryj": [
-          "mikolaj-sanie-bez-czapki"
-        ],
-        "swieci": []
-      }
+      "dokad": "mikolaj-sanie-wysoko"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "niebo",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "gwiazdka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Rozjaśnijmy Mikołajowi drogę! Pokaż gwiazdkę!"
+          "tekst": "Rozjaśnijmy Mikołajowi drogę! Dotknij gwiazdkę!"
         }
       ],
       "cel": "gwiazdka",
@@ -367,7 +374,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Po angielsku:"
+          "tekst": "Gwiazdka to po angielsku:"
         },
         {
           "jez": "en",
@@ -382,23 +389,23 @@
           "tekst": "star!"
         }
       ],
-      "efekt": "podskok",
+      "efekt": "podskok"
+    },
+    {
+      "scena": "niebo",
+      "postac": "pip",
       "ustaw": {
         "pokaz": [
-          "gwiazdka"
+          "prezent-pip"
         ],
         "ukryj": [],
         "swieci": []
-      }
-    },
-    {
+      },
       "typ": "znajdz_i_powiedz",
-      "scena": "niebo",
-      "postac": "pip",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Z sań spada prezent! Pokaż prezent Pipa!"
+          "tekst": "Z sań spadają prezenty! Niebieski jest dla Pipa!"
         }
       ],
       "cel": "prezent-pip",
@@ -425,26 +432,11 @@
         }
       ],
       "efektOdDotyku": "spada",
-      "dokad": "prezent-pip-ziemia",
-      "ustaw": {
-        "pokaz": [
-          "prezent-pip"
-        ],
-        "ukryj": [],
-        "swieci": []
-      }
+      "dokad": "prezent-pip-ziemia"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "niebo",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "A teraz prezent dla Mumbo! Pokaż prezent!"
-        }
-      ],
-      "cel": "prezent-mumbo-wysoko",
       "ustaw": {
         "pokaz": [
           "prezent-mumbo-wysoko"
@@ -452,10 +444,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "A teraz prezent dla Mumbo! Jaki ma kolor"
+        }
+      ],
+      "cel": "prezent-mumbo-wysoko",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! To jest prezent."
+          "tekst": "Brawo! Zielony "
         },
         {
           "jez": "pl",
@@ -463,16 +463,16 @@
         },
         {
           "jez": "en",
-          "tekst": "gift!"
+          "tekst": "green!"
         }
       ],
       "efektOdDotyku": "spada",
       "dokad": "prezent-mumbo"
     },
     {
-      "typ": "kwestia",
       "scena": "niebo",
       "postac": "pip",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -482,13 +482,13 @@
       "poza": "celebrate"
     },
     {
-      "typ": "kwestia",
       "scena": "niebo",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "A ja też! Oto Twoja naklejka!"
+          "tekst": "Ja również! Dziękujemy za pomoc to twoja naklejka!"
         }
       ],
       "poza": "celebrate",

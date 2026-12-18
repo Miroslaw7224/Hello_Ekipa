@@ -120,9 +120,9 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "podworko",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -132,9 +132,16 @@
       "poza": "wave"
     },
     {
-      "typ": "kwestia",
       "scena": "podworko",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "wiewiorka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -144,9 +151,9 @@
       "poza": "surprised"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -180,16 +187,8 @@
       "dowolnyDotyk": true
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż czerwoną bombkę!"
-        }
-      ],
-      "cel": "bombka-red",
       "ustaw": {
         "pokaz": [
           "bombka-red"
@@ -197,6 +196,14 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pomożesz mi odnaleźć bombki? Widzisz gdzieś czerwoną bombkę?"
+        }
+      ],
+      "cel": "bombka-red",
       "pochwala": [
         {
           "jez": "pl",
@@ -222,16 +229,8 @@
       "efekt": "zbierz"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż zieloną bombkę!"
-        }
-      ],
-      "cel": "bombka-green",
       "ustaw": {
         "pokaz": [
           "bombka-green"
@@ -239,6 +238,14 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż zieloną bombkę!"
+        }
+      ],
+      "cel": "bombka-green",
       "pochwala": [
         {
           "jez": "pl",
@@ -264,16 +271,8 @@
       "efekt": "zbierz"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż żółtą bombkę!"
-        }
-      ],
-      "cel": "bombka-yellow",
       "ustaw": {
         "pokaz": [
           "bombka-yellow"
@@ -281,6 +280,14 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż żółtą bombkę!"
+        }
+      ],
+      "cel": "bombka-yellow",
       "pochwala": [
         {
           "jez": "pl",
@@ -306,16 +313,8 @@
       "efekt": "zbierz"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż niebieską bombkę!"
-        }
-      ],
-      "cel": "bombka-blue",
       "ustaw": {
         "pokaz": [
           "bombka-blue"
@@ -323,6 +322,14 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż niebieską bombkę!"
+        }
+      ],
+      "cel": "bombka-blue",
       "pochwala": [
         {
           "jez": "pl",
@@ -348,9 +355,9 @@
       "efekt": "zbierz"
     },
     {
-      "typ": "kwestia",
       "scena": "podworko",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -358,14 +365,7 @@
         }
       ],
       "poza": "celebrate",
-      "naklejka": "/przedmioty/naklejka-bombki.png",
-      "ustaw": {
-        "pokaz": [
-          "wiewiorka"
-        ],
-        "ukryj": [],
-        "swieci": []
-      }
+      "naklejka": "/przedmioty/naklejka-bombki.png"
     }
   ]
 }

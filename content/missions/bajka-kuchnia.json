@@ -139,40 +139,31 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "kuchnia",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Cześć! Jestem Mumbo!"
+          "tekst": "Cześć! Jestem Mumbo! Witaj w mojej kuchni!"
         }
       ],
       "poza": "wave"
     },
     {
-      "typ": "kwestia",
       "scena": "kuchnia",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
           "tekst": "Za chwilę przyjdą goście! Upieczemy pierniczki, które jeżdżą i latają!"
         }
-      ],
-      "poza": "idle"
+      ]
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "kuchnia",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż pierniczek, który jest jak auto!"
-        }
-      ],
-      "cel": "pierniczek-auto",
       "ustaw": {
         "pokaz": [
           "pierniczek-auto"
@@ -180,6 +171,14 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pierwszy pierniczek, wygląda jak auto! Widzisz go?"
+        }
+      ],
+      "cel": "pierniczek-auto",
       "pochwala": [
         {
           "jez": "pl",
@@ -205,16 +204,8 @@
       "efekt": "piec"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "kuchnia",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż pierniczek, który jest jak pociąg!"
-        }
-      ],
-      "cel": "pierniczek-pociag",
       "ustaw": {
         "pokaz": [
           "pierniczek-pociag"
@@ -222,10 +213,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Drugi pierniczek to pociąg, gdzie on jest?"
+        }
+      ],
+      "cel": "pierniczek-pociag",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo! To jest pociąg."
+          "tekst": "Brawo! Tu jest pociąg."
         },
         {
           "jez": "pl",
@@ -247,16 +246,8 @@
       "efekt": "piec"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "kuchnia",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż pierniczek, który jest jak łódka!"
-        }
-      ],
-      "cel": "pierniczek-lodka",
       "ustaw": {
         "pokaz": [
           "pierniczek-lodka"
@@ -264,6 +255,14 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż pierniczek, który wygląda jak łódka!"
+        }
+      ],
+      "cel": "pierniczek-lodka",
       "pochwala": [
         {
           "jez": "pl",
@@ -289,16 +288,8 @@
       "efekt": "piec"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "kuchnia",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż pierniczek, który jest jak samolot!"
-        }
-      ],
-      "cel": "pierniczek-samolot",
       "ustaw": {
         "pokaz": [
           "pierniczek-samolot"
@@ -306,6 +297,14 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż pierniczek, który wygląda jak samolot!"
+        }
+      ],
+      "cel": "pierniczek-samolot",
       "pochwala": [
         {
           "jez": "pl",
@@ -331,16 +330,8 @@
       "efekt": "piec"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "kuchnia",
       "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż pierniczek, który jest jak autobus!"
-        }
-      ],
-      "cel": "pierniczek-autobus",
       "ustaw": {
         "pokaz": [
           "pierniczek-autobus"
@@ -348,6 +339,14 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Został nam ostatni pierniczek, który wygląda jak autobus!"
+        }
+      ],
+      "cel": "pierniczek-autobus",
       "pochwala": [
         {
           "jez": "pl",
@@ -373,30 +372,32 @@
       "efekt": "piec"
     },
     {
-      "typ": "kwestia",
       "scena": "kuchnia",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
           "tekst": "Wszystkie pierniczki są upieczone! Zobacz, jak jadą w paradzie!"
         }
       ],
-      "poza": "celebrate",
-      "ustaw": {
-        "pokaz": [
-          "pierniczek"
-        ]
-      }
+      "poza": "celebrate"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "kuchnia",
       "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Mam ochotę na pierniczek! Ojej, jeden ucieka! Złap go!"
+          "tekst": "Mam ochotę na pierniczka! Ojej, jeden ucieka! Złap go!"
         }
       ],
       "cel": "pierniczek",
@@ -425,9 +426,9 @@
       "efekt": "parada"
     },
     {
-      "typ": "kwestia",
       "scena": "kuchnia",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
