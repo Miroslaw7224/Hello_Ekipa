@@ -17,7 +17,7 @@
       "podpis": "choinka",
       "x": 63,
       "y": 41,
-      "szer": 36
+      "szer": 30
     },
     "prezent": {
       "scena": "pokoj",
@@ -25,44 +25,113 @@
       "podpis": "prezent",
       "x": 42,
       "y": 80,
-      "szer": 14
+      "szer": 12,
+      "poczatkowo": false
     },
     "gwiazdka": {
       "scena": "pokoj",
       "obraz": "/przedmioty/gwiazdka.png",
       "podpis": "gwiazdka",
-      "x": 42,
-      "y": 62,
-      "szer": 12,
+      "x": 58.9,
+      "y": 82.2,
+      "szer": 9,
       "poczatkowo": false
     },
     "dzwonek": {
       "scena": "pokoj",
       "obraz": "/przedmioty/dzwonek.png",
       "podpis": "dzwonek",
-      "x": 85,
-      "y": 80,
-      "szer": 12
+      "x": 74.9,
+      "y": 82.7,
+      "szer": 8.3,
+      "poczatkowo": false
     },
     "choinka-gwiazdka": {
       "scena": "pokoj",
       "obraz": "/przedmioty/gwiazdka.png",
       "podpis": "gwiazdka na czubku",
-      "x": 63.2,
-      "y": 9,
-      "szer": 6.5,
+      "x": 63,
+      "y": 16,
+      "szer": 7,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "prezent-pod": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/prezent.png",
+      "podpis": "prezent pod choinką",
+      "x": 55.5,
+      "y": 59.2,
+      "szer": 8.5,
       "poczatkowo": false,
       "dotykalny": false
     },
-    "choinka-ustrojona": {
+    "dzwonek-1": {
       "scena": "pokoj",
-      "obraz": "/przedmioty/choinka-ustrojona.png",
-      "podpis": "choinka",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 60,
+      "y": 34,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "dzwonek-2": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 67,
+      "y": 40,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "dzwonek-3": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 56,
+      "y": 46,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "dzwonek-4": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 71,
+      "y": 47,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "dzwonek-5": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 63,
+      "y": 53,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "lampki": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/lampki.svg",
+      "podpis": "lampki",
       "x": 63,
       "y": 41,
-      "szer": 31.8,
+      "szer": 30,
       "poczatkowo": false,
-      "dotykalny": false
+      "dotykalny": false,
+      "z": 55
     }
   },
   "frazy": {
@@ -206,12 +275,13 @@
       ],
       "ustaw": {
         "pokaz": [
-          "gwiazdka"
+          "prezent"
         ],
         "ukryj": [],
         "swieci": []
       },
-      "efekt": "skok"
+      "efektOdDotyku": "leci",
+      "dokad": "prezent-pod"
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -246,8 +316,15 @@
           "tekst": "star!"
         }
       ],
-      "efekt": "zbierz",
-      "dokad": "choinka-gwiazdka"
+      "efekt": "leci",
+      "dokad": "choinka-gwiazdka",
+      "ustaw": {
+        "pokaz": [
+          "gwiazdka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -284,15 +361,13 @@
       ],
       "ustaw": {
         "pokaz": [
-          "choinka-gwiazdka"
+          "dzwonek"
         ],
         "ukryj": [],
-        "swieci": [
-          "choinka-gwiazdka"
-        ]
+        "swieci": []
       },
-      "efekt": "zbierz",
-      "dokad": "choinka"
+      "efekt": "leci",
+      "dokad": "dzwonek-1"
     },
     {
       "typ": "powiedz",
@@ -315,7 +390,17 @@
           "jez": "en",
           "tekst": "Merry Christmas!"
         }
-      ]
+      ],
+      "ustaw": {
+        "pokaz": [
+          "dzwonek-2",
+          "dzwonek-3",
+          "dzwonek-4",
+          "dzwonek-5"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
     },
     {
       "typ": "kwestia",
@@ -331,14 +416,11 @@
       "naklejka": "/przedmioty/naklejka-choinka.png",
       "ustaw": {
         "pokaz": [
-          "choinka-ustrojona"
+          "lampki"
         ],
-        "ukryj": [
-          "choinka",
-          "choinka-gwiazdka"
-        ],
+        "ukryj": [],
         "swieci": [
-          "choinka-ustrojona"
+          "lampki"
         ]
       }
     }

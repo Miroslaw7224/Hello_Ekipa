@@ -1,13 +1,16 @@
 // Przycina nagrania postaci (zielone tło) do wspólnego kadru i odchudza je do public/postacie/<postac>/<poza>.mp4.
 // Źródła: assets-zrodlowe/<postac>/<Postac>_<poza>.mp4. Użycie: npm run wideo
-// Zielone tło wycina przeglądarka na żywo (src/features/misja/zielony-ekran.ts), więc plik zostaje zwykłym mp4 (działa w Safari).
+// Zielone tło wycina przeglądarka na żywo (src/features/misja/zielony-ekran.ts), więc plik zostaje zwykłym mp4 (działa w Safari i Chrome).
 import ffmpeg from "ffmpeg-static";
 import { spawnSync } from "node:child_process";
 import { mkdirSync, readdirSync } from "node:fs";
 import path from "node:path";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const SZEROKOSC = 480;
+// Pełna rozdzielczość kadru (bez zmniejszania) i crf 14: wersja 480 px była miękka, a brzeg po wycięciu zieleni poszarpany (stara wersja: archiwum/postacie-480/).
+// WIDEO_POSTAC=pip ogranicza do jednej postaci.
+const TYLKO = process.env.WIDEO_POSTAC;
+let SZEROKOSC = 0;
 
 function zielone(r, g, b) {
   return g > 90 && g - Math.max(r, b) > 45;
@@ -52,6 +55,7 @@ function czysteOkno(plik) {
 }
 
 for (const postac of readdirSync(path.join(ROOT, "assets-zrodlowe"))) {
+  if (TYLKO && postac !== TYLKO) continue;
   const katalog = path.join(ROOT, "assets-zrodlowe", postac);
   const pliki = readdirSync(katalog).filter((n) => n.endsWith(".mp4"));
   if (!pliki.length) continue; // np. kopie obrazków, nie postać
@@ -62,19 +66,18 @@ for (const postac of readdirSync(path.join(ROOT, "assets-zrodlowe"))) {
   const x1 = Math.min(1280, Math.ceil(Math.max(...obw.map((o) => o.x1))) + margines);
   const y1 = Math.min(720, Math.ceil(Math.max(...obw.map((o) => o.y1))) + margines);
   const w = (x1 - x0) & ~1, h = (y1 - y0) & ~1;
+  SZEROKOSC = w;
+  const docelowy = postac;
   console.log(postac, "kadr", { x0, y0, w, h });
-  mkdirSync(path.join(ROOT, "public", "postacie", postac), { recursive: true });
+  mkdirSync(path.join(ROOT, "public", "postacie", docelowy), { recursive: true });
   for (const n of pliki) {
     const poza = n.replace(/^[^_]+_/, "").replace(/\.mp4$/, "").toLowerCase();
-    const wyj = path.join(ROOT, "public", "postacie", postac, poza + ".mp4");
+    const wyj = path.join(ROOT, "public", "postacie", docelowy, poza + ".mp4");
     const wys = Math.round((SZEROKOSC * h) / w / 2) * 2;
     const okno = czysteOkno(path.join(katalog, n));
     if (okno) console.log(poza, "ucięta góra: biorę fragment", okno.start.toFixed(2) + "s +" + okno.dlugosc.toFixed(2) + "s");
     const wejscie = okno ? ["-ss", String(okno.start), "-t", String(okno.dlugosc)] : [];
-    const r = spawnSync(ffmpeg, ["-y", "-v", "error", ...wejscie, "-i", path.join(katalog, n), "-vf", `crop=${w}:${h}:${x0}:${y0},scale=${SZEROKOSC}:${wys}`, "-an", "-c:v", "libx264", "-crf", "22", "-preset", "slow", "-pix_fmt", "yuv420p", "-movflags", "+faststart", wyj]);
+    const r = spawnSync(ffmpeg, ["-y", "-v", "error", ...wejscie, "-i", path.join(katalog, n), "-vf", `crop=${w}:${h}:${x0}:${y0},scale=${SZEROKOSC}:${wys}`, "-an", "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-pix_fmt", "yuv420p", "-movflags", "+faststart", wyj]);
     console.log(poza, r.status === 0 ? "ok" : "BŁĄD " + r.stderr, SZEROKOSC + "x" + wys);
-    // zapas dla przeglądarek bez H.264 (Safari bierze mp4, reszta może wziąć webm)
-    const webm = spawnSync(ffmpeg, ["-y", "-v", "error", ...wejscie, "-i", path.join(katalog, n), "-vf", `crop=${w}:${h}:${x0}:${y0},scale=${SZEROKOSC}:${wys}`, "-an", "-c:v", "libvpx-vp9", "-crf", "30", "-b:v", "0", "-pix_fmt", "yuv420p", wyj.replace(/\.mp4$/, ".webm")]);
-    console.log(poza, "webm", webm.status === 0 ? "ok" : "BŁĄD " + webm.stderr);
   }
 }

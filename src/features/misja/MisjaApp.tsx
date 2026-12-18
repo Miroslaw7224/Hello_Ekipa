@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { Misja } from "@/contexts/bc_missions/schemas";
 import { Dzwiek } from "@/lib/audio/dzwiek";
 import { PanelMikrofonu } from "./PanelMikrofonu";
@@ -129,6 +129,23 @@ export function MisjaApp({
     setDevStan(v);
   };
   const [misja, setMisja] = useState<Misja>(misje[0]);
+  // Tryb deweloperski „przesuwaj”: pozycje zmienione ręką (jeszcze niezapisane) nakładają się na misję tylko w widoku sceny.
+  const [edycja, setEdycja] = useState(false);
+  const [pozycje, setPozycje] = useState<Record<string, { x?: number; y?: number; szer?: number }>>({});
+  const [komunikatEdycji, setKomunikatEdycji] = useState("");
+  const misjaWidok = useMemo<Misja>(
+    () => ({ ...misja, przedmioty: Object.fromEntries(Object.entries(misja.przedmioty).map(([id, p]) => [id, pozycje[id] ? { ...p, ...pozycje[id] } : p])) }),
+    [misja, pozycje],
+  );
+  const zapiszPozycje = async () => {
+    setKomunikatEdycji("zapisuję…");
+    const odp = await fetch("/api/missions/" + misja.id, { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ pozycje }) }).catch(() => null);
+    if (odp?.ok) {
+      setKomunikatEdycji("zapisano");
+      setMisja((m) => ({ ...m, przedmioty: misjaWidok.przedmioty }));
+      setPozycje({});
+    } else setKomunikatEdycji("błąd zapisu");
+  };
   const dzwiek = useRef<Dzwiek | null>(null);
   const dotyk = useRef<((id: string | null) => void) | null>(null);
   const przerwano = useRef(false);
@@ -301,6 +318,11 @@ export function MisjaApp({
             setPomijaj(v);
           }}
           skocz={skocz}
+          edycja={edycja}
+          ustawEdycje={setEdycja}
+          zmienione={Object.keys(pozycje).length}
+          zapisz={zapiszPozycje}
+          komunikat={komunikatEdycji}
         />
       )}
       {panel && (
@@ -333,7 +355,8 @@ export function MisjaApp({
       ) : (
         <>
           <Scena
-            misja={misja}
+            misja={misjaWidok}
+            edycja={edycja && dev ? { zmien: (id, zmiana) => setPozycje((z) => ({ ...z, [id]: { ...z[id], ...zmiana } })) } : undefined}
             stan={stan}
             podskok={podskok}
             onPrzedmiot={naPrzedmiot}

@@ -16,12 +16,22 @@ export function PanelDev({
   pomijaj,
   ustawPomijaj,
   skocz,
+  edycja,
+  ustawEdycje,
+  zmienione,
+  zapisz,
+  komunikat,
 }: {
   misja: Misja;
   krok: number;
   pomijaj: boolean;
   ustawPomijaj: (v: boolean) => void;
   skocz: (i: number) => void;
+  edycja: boolean;
+  ustawEdycje: (v: boolean) => void;
+  zmienione: number;
+  zapisz: () => void;
+  komunikat: string;
 }) {
   const [otwarty, setOtwarty] = useState(true);
   const ostatni = misja.kroki.length - 1;
@@ -39,8 +49,7 @@ export function PanelDev({
       data-testid="panel-dev"
       style={{
         position: "fixed",
-        right: 8,
-        bottom: 8,
+        ...(edycja ? { left: 8, top: 64 } : { right: 8, bottom: 8 }), // w trybie przesuwania panel odsłania prawą stronę sceny
         zIndex: 115,
         width: "34vmin",
         maxHeight: "60vh",
@@ -99,7 +108,19 @@ export function PanelDev({
             />
             pomijaj odpowiedzi dziecka
           </label>
-          <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+          <label style={{ display: "flex", gap: 6, alignItems: "center" }}>
+            <input data-testid="dev-edycja" type="checkbox" checked={edycja} onChange={(e) => ustawEdycje(e.target.checked)} />
+            przesuwaj i skaluj przedmioty (zielona kropka = rozmiar)
+          </label>
+          {edycja && (
+            <div style={{ display: "flex", gap: 6, alignItems: "center", flexWrap: "wrap" }}>
+              <button data-testid="dev-zapisz" style={przycisk} disabled={zmienione === 0} onPointerDown={zapisz}>
+                💾 Zapisz ({zmienione})
+              </button>
+              <span style={{ fontSize: "1.8vmin" }}>{komunikat}</span>
+            </div>
+          )}
+          {!edycja && <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
             {sceny.map((s) => (
               <button
                 key={s}
@@ -110,8 +131,8 @@ export function PanelDev({
                 {s}
               </button>
             ))}
-          </div>
-          <div
+          </div>}
+          {!edycja && <div
             style={{
               overflowY: "auto",
               display: "flex",
@@ -138,7 +159,7 @@ export function PanelDev({
                 {opis(misja, i)}
               </button>
             ))}
-          </div>
+          </div>}
         </>
       )}
     </div>

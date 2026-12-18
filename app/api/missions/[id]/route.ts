@@ -1,1 +1,1 @@
-export { GET } from "@/contexts/bc_missions/router";
+export { GET, PUT } from "@/contexts/bc_missions/router";

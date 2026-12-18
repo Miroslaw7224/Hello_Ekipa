@@ -1,6 +1,6 @@
-import { BladMisji, wczytajPlikMisji } from "./repositories";
+import { BladMisji, wczytajPlikMisji, zapiszPozycjePliku } from "./repositories";
 import type { MisjaZPliku } from "./models";
-import { postacieSceny, type Misja } from "./schemas";
+import { postacieSceny, type Misja, type Pozycje } from "./schemas";
 
 /** Sprawdza spójność odwołań (sceny, przedmioty, cele), której nie widzi sam schemat. */
 export function sprawdzMisje(m: Misja): string[] {
@@ -41,4 +41,11 @@ export async function wczytajMisje(id: string): Promise<MisjaZPliku> {
 /** Ile razy dziecko ma coś powiedzieć w misji (miara z specu: co najmniej 15). */
 export function liczbaWypowiedzi(m: Misja): number {
   return m.kroki.filter((k) => k.typ !== "kwestia").length;
+}
+
+/** Zapis położeń przedmiotów z trybu deweloperskiego; na produkcji zablokowany. */
+export async function zapiszPozycje(id: string, pozycje: Pozycje): Promise<MisjaZPliku> {
+  if (process.env.NODE_ENV === "production") throw new BladMisji("Zapis pozycji działa tylko w trybie deweloperskim", 403);
+  await zapiszPozycjePliku(id, pozycje);
+  return wczytajMisje(id);
 }

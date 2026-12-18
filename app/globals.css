@@ -101,8 +101,8 @@ img {
 }
 @keyframes podskok {
   0% { transform: translateY(0) scale(1); }
-  35% { transform: translateY(-14%) scale(1.12); }
-  70% { transform: translateY(0) scale(0.97); }
+  35% { transform: scale(1.12); }
+  70% { transform: scale(0.97); }
   100% { transform: translateY(0) scale(1); }
 }
 @keyframes skok-radosci {

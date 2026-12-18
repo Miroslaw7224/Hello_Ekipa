@@ -47,6 +47,8 @@ export const przedmiotSchema = z
     cien: z.boolean().default(false),
     poczatkowo: z.boolean().default(true),
     dotykalny: z.boolean().default(true),
+    /** Własna warstwa (z-index); domyślnie wysokość y, więc ozdoby na przedmiocie wyżej na ekranie trzeba wynieść ręcznie. */
+    z: z.number().int().min(0).max(200).optional(),
   })
   .refine((p) => (p.strefa ? p.wys !== undefined : p.obraz !== undefined), {
     message: "przedmiot ma mieć obraz, a strefa ma mieć wysokość (wys)",
@@ -127,6 +129,10 @@ export type { Jezyk };
 export function tekstMowy(m: Mowa): string {
   return m.map((s) => s.tekst).join(" ");
 }
+/** Nowe położenia i szerokości przedmiotów (tryb deweloperski: przesuwanie i skalowanie ręką); klucz to id przedmiotu. */
+export const pozycjeSchema = z.record(z.string(), z.object({ x: z.number().min(0).max(100).optional(), y: z.number().min(0).max(100).optional(), szer: z.number().min(3).max(100).optional() }));
+export type Pozycje = z.infer<typeof pozycjeSchema>;
+
 export type MisjaDto = Misja;
 export type Krok = Misja["kroki"][number];
 export type Poza = z.infer<typeof pozaSchema>;

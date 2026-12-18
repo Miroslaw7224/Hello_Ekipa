@@ -1,4 +1,5 @@
 import { sciezkaGlosuZRoli, type Jezyk } from "./sciezka";
+import { granicaMowy } from "./ciszaBrzegowa";
 import { stworzDetektor, type DetektorGlosu } from "./detektorGlosu";
 import { oknoSluchania, type WynikOkna } from "./oknoSluchania";
 import { wczytajProg } from "./prog";
@@ -214,8 +215,9 @@ export class Dzwiek {
       zrodlo.connect(this.ctx.destination);
       zrodlo.onended = fin;
       this.zrodlo = zrodlo;
-      ustawZegar(buf.duration * 1000 + 800);
-      zrodlo.start(0);
+      const g = granicaMowy(Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i)), buf.sampleRate);
+      ustawZegar((g.do - g.od) * 1000 + 800);
+      zrodlo.start(0, g.od, g.do - g.od);
       return;
     }
     this.syntezator(rola, jez, tekst, fin);
