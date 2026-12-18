@@ -39,7 +39,7 @@ export function PostacWideo({ zrodlo, naBlad, naGotowe }: Props) {
         }
         ctx.drawImage(v, 0, 0, c.width, c.height);
         const klatka = ctx.getImageData(0, 0, c.width, c.height);
-        usunZielen(klatka.data);
+        usunZielen(klatka.data, c.width);
         ctx.putImageData(klatka, 0, 0);
         setGotowe(true);
         naGotowe?.();

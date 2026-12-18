@@ -1,0 +1,3196 @@
+{
+ "mumbo/pl-brawo-to-jest-kamper-z-jedzeniem": [
+  {
+   "s": "Brawo!",
+   "od": 160,
+   "do": 640
+  },
+  {
+   "s": "To",
+   "od": 640,
+   "do": 1220
+  },
+  {
+   "s": "jest",
+   "od": 1220,
+   "do": 1350
+  },
+  {
+   "s": "kamper",
+   "od": 1350,
+   "do": 2030
+  },
+  {
+   "s": "z",
+   "od": 2030,
+   "do": 2140
+  },
+  {
+   "s": "jedzeniem.",
+   "od": 2140,
+   "do": 3220
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-czerwony": [
+  {
+   "s": "Brawo!",
+   "od": 160,
+   "do": 670
+  },
+  {
+   "s": "To",
+   "od": 670,
+   "do": 1270
+  },
+  {
+   "s": "jest",
+   "od": 1270,
+   "do": 1500
+  },
+  {
+   "s": "kolor",
+   "od": 1500,
+   "do": 2180
+  },
+  {
+   "s": "czerwony.",
+   "od": 2180,
+   "do": 3320
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-niebieski": [
+  {
+   "s": "Brawo!",
+   "od": 80,
+   "do": 760
+  },
+  {
+   "s": "To",
+   "od": 760,
+   "do": 1320
+  },
+  {
+   "s": "jest",
+   "od": 1320,
+   "do": 1330
+  },
+  {
+   "s": "kolor",
+   "od": 1330,
+   "do": 1860
+  },
+  {
+   "s": "niebieski.",
+   "od": 1860,
+   "do": 3000
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-zielony": [
+  {
+   "s": "Brawo!",
+   "od": 160,
+   "do": 1060
+  },
+  {
+   "s": "To",
+   "od": 1060,
+   "do": 1170
+  },
+  {
+   "s": "jest",
+   "od": 1170,
+   "do": 1740
+  },
+  {
+   "s": "kolor",
+   "od": 1740,
+   "do": 1910
+  },
+  {
+   "s": "zielony.",
+   "od": 1910,
+   "do": 2780
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-zloty": [
+  {
+   "s": "Brawo!",
+   "od": 60,
+   "do": 830
+  },
+  {
+   "s": "To",
+   "od": 830,
+   "do": 1020
+  },
+  {
+   "s": "jest",
+   "od": 1020,
+   "do": 1460
+  },
+  {
+   "s": "kolor",
+   "od": 1460,
+   "do": 1990
+  },
+  {
+   "s": "złoty!",
+   "od": 1990,
+   "do": 2860
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-zolty": [
+  {
+   "s": "Brawo!",
+   "od": 170,
+   "do": 860
+  },
+  {
+   "s": "To",
+   "od": 860,
+   "do": 1630
+  },
+  {
+   "s": "jest",
+   "od": 1630,
+   "do": 1790
+  },
+  {
+   "s": "kolor",
+   "od": 1790,
+   "do": 2550
+  },
+  {
+   "s": "żółty!",
+   "od": 2550,
+   "do": 3360
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-mleko": [
+  {
+   "s": "Brawo.",
+   "od": 200,
+   "do": 770
+  },
+  {
+   "s": "To",
+   "od": 770,
+   "do": 1480
+  },
+  {
+   "s": "jest",
+   "od": 1480,
+   "do": 1560
+  },
+  {
+   "s": "mleko.",
+   "od": 1560,
+   "do": 2620
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-pierniczek": [
+  {
+   "s": "Brawo!",
+   "od": 270,
+   "do": 1020
+  },
+  {
+   "s": "To",
+   "od": 2180,
+   "do": 2180
+  },
+  {
+   "s": "jest",
+   "od": 2180,
+   "do": 2220
+  },
+  {
+   "s": "pierniczek.",
+   "od": 2220,
+   "do": 3380
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-snieg": [
+  {
+   "s": "Brawo!",
+   "od": 80,
+   "do": 770
+  },
+  {
+   "s": "To",
+   "od": 770,
+   "do": 1320
+  },
+  {
+   "s": "jest",
+   "od": 1320,
+   "do": 1510
+  },
+  {
+   "s": "śnieg!",
+   "od": 1510,
+   "do": 2520
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-wiewiorka": [
+  {
+   "s": "Brawo!",
+   "od": 150,
+   "do": 760
+  },
+  {
+   "s": "To",
+   "od": 760,
+   "do": 1360
+  },
+  {
+   "s": "jest",
+   "od": 1360,
+   "do": 1430
+  },
+  {
+   "s": "wiewiórka!",
+   "od": 1430,
+   "do": 2560
+  }
+ ],
+ "mumbo/pl-brawo-to-jest": [
+  {
+   "s": "Brawo!",
+   "od": 160,
+   "do": 630
+  },
+  {
+   "s": "To",
+   "od": 630,
+   "do": 1170
+  },
+  {
+   "s": "jest!",
+   "od": 1170,
+   "do": 1700
+  }
+ ],
+ "mumbo/pl-brawo": [
+  {
+   "s": "Brawo!",
+   "od": 70,
+   "do": 700
+  }
+ ],
+ "mumbo/pl-czesc-jestem-mumbo-zobacz-male-slady-na-sniegu": [
+  {
+   "s": "Cześć,",
+   "od": 40,
+   "do": 670
+  },
+  {
+   "s": "jestem",
+   "od": 670,
+   "do": 1230
+  },
+  {
+   "s": "Mambo.",
+   "od": 1230,
+   "do": 1970
+  },
+  {
+   "s": "Zobacz,",
+   "od": 1970,
+   "do": 2750
+  },
+  {
+   "s": "małe",
+   "od": 2750,
+   "do": 3170
+  },
+  {
+   "s": "ślady",
+   "od": 3170,
+   "do": 3530
+  },
+  {
+   "s": "na",
+   "od": 3530,
+   "do": 3710
+  },
+  {
+   "s": "śniegu.",
+   "od": 3710,
+   "do": 4540
+  }
+ ],
+ "mumbo/pl-dobra-proba": [
+  {
+   "s": "Dobra",
+   "od": 60,
+   "do": 410
+  },
+  {
+   "s": "próba.",
+   "od": 410,
+   "do": 1080
+  }
+ ],
+ "mumbo/pl-hurra-wiewiorka-uciekla-a-bombki-sa-nasze-mniam-czuje-pierni": [
+  {
+   "s": "Hurra!",
+   "od": 140,
+   "do": 590
+  },
+  {
+   "s": "Wiewiórka",
+   "od": 590,
+   "do": 1540
+  },
+  {
+   "s": "uciekła,",
+   "od": 1540,
+   "do": 2540
+  },
+  {
+   "s": "a",
+   "od": 2540,
+   "do": 2970
+  },
+  {
+   "s": "bombki",
+   "od": 2970,
+   "do": 3240
+  },
+  {
+   "s": "są",
+   "od": 3240,
+   "do": 3440
+  },
+  {
+   "s": "nasze.",
+   "od": 3440,
+   "do": 4260
+  },
+  {
+   "s": "Mniam!",
+   "od": 4920,
+   "do": 5080
+  },
+  {
+   "s": "Czuję",
+   "od": 5080,
+   "do": 5560
+  },
+  {
+   "s": "pierniczki.",
+   "od": 5560,
+   "do": 6880
+  }
+ ],
+ "mumbo/pl-hurra-wszystkie-bombki-wrocily-wiewiorka-macha-nam-ogonkiem-": [
+  {
+   "s": "Hurra!",
+   "od": 130,
+   "do": 500
+  },
+  {
+   "s": "Wszystkie",
+   "od": 500,
+   "do": 1290
+  },
+  {
+   "s": "bombki",
+   "od": 1290,
+   "do": 1810
+  },
+  {
+   "s": "wróciły.",
+   "od": 1810,
+   "do": 2740
+  },
+  {
+   "s": "Wiewiórka",
+   "od": 3560,
+   "do": 3690
+  },
+  {
+   "s": "macha",
+   "od": 3690,
+   "do": 4030
+  },
+  {
+   "s": "nam",
+   "od": 4030,
+   "do": 4360
+  },
+  {
+   "s": "ogonkiem.",
+   "od": 4360,
+   "do": 5460
+  },
+  {
+   "s": "Oto",
+   "od": 6040,
+   "do": 6040
+  },
+  {
+   "s": "twoja",
+   "od": 6040,
+   "do": 6220
+  },
+  {
+   "s": "naklejka.",
+   "od": 6220,
+   "do": 7300
+  }
+ ],
+ "mumbo/pl-hurra": [
+  {
+   "s": "Hurra!",
+   "od": 220,
+   "do": 2000
+  }
+ ],
+ "mumbo/pl-kto-tam-jest-pokaz-wiewiorke": [
+  {
+   "s": "Kto",
+   "od": 40,
+   "do": 380
+  },
+  {
+   "s": "tam",
+   "od": 380,
+   "do": 570
+  },
+  {
+   "s": "jest?",
+   "od": 570,
+   "do": 1250
+  },
+  {
+   "s": "Pokaż",
+   "od": 1250,
+   "do": 2000
+  },
+  {
+   "s": "wiewiulkę.",
+   "od": 2000,
+   "do": 3400
+  }
+ ],
+ "mumbo/pl-ktos-chce-zabrac-nasze-bombki-to-wiewiorka-musimy-ja-powstrz": [
+  {
+   "s": "Ktoś",
+   "od": 50,
+   "do": 280
+  },
+  {
+   "s": "chce",
+   "od": 280,
+   "do": 670
+  },
+  {
+   "s": "zabrać",
+   "od": 670,
+   "do": 990
+  },
+  {
+   "s": "nasze",
+   "od": 990,
+   "do": 1430
+  },
+  {
+   "s": "bombki,",
+   "od": 1430,
+   "do": 1980
+  },
+  {
+   "s": "to",
+   "od": 1980,
+   "do": 2130
+  },
+  {
+   "s": "wiewiórka,",
+   "od": 2130,
+   "do": 3050
+  },
+  {
+   "s": "musimy",
+   "od": 3050,
+   "do": 3480
+  },
+  {
+   "s": "ją",
+   "od": 3480,
+   "do": 3620
+  },
+  {
+   "s": "powstrzymać.",
+   "od": 3620,
+   "do": 4620
+  }
+ ],
+ "mumbo/pl-ktos-uciekl-zobacz-bombki-leza-w-sniegu": [
+  {
+   "s": "Ktoś",
+   "od": 70,
+   "do": 420
+  },
+  {
+   "s": "uciekł.",
+   "od": 420,
+   "do": 1420
+  },
+  {
+   "s": "Zobacz,",
+   "od": 2580,
+   "do": 2660
+  },
+  {
+   "s": "bombki",
+   "od": 2660,
+   "do": 3340
+  },
+  {
+   "s": "leżą",
+   "od": 3340,
+   "do": 3770
+  },
+  {
+   "s": "w",
+   "od": 3770,
+   "do": 3970
+  },
+  {
+   "s": "śniegu.",
+   "od": 3970,
+   "do": 5300
+  }
+ ],
+ "mumbo/pl-mniam-czuje-pierniczki": [
+  {
+   "s": "Myniam.",
+   "od": 70,
+   "do": 1320
+  },
+  {
+   "s": "Czuję",
+   "od": 1320,
+   "do": 1760
+  },
+  {
+   "s": "pierniczki.",
+   "od": 1760,
+   "do": 2860
+  }
+ ],
+ "mumbo/pl-och-psotna-wiewiorka-bawila-sie-naszymi-bombkami-i-porozrzuc": [
+  {
+   "s": "Och,",
+   "od": 50,
+   "do": 510
+  },
+  {
+   "s": "psotna",
+   "od": 510,
+   "do": 1160
+  },
+  {
+   "s": "wiewiórka",
+   "od": 1160,
+   "do": 2160
+  },
+  {
+   "s": "bawiła",
+   "od": 2160,
+   "do": 2710
+  },
+  {
+   "s": "się",
+   "od": 2710,
+   "do": 2930
+  },
+  {
+   "s": "naszymi",
+   "od": 2930,
+   "do": 3530
+  },
+  {
+   "s": "bombkami",
+   "od": 3530,
+   "do": 4260
+  },
+  {
+   "s": "i",
+   "od": 4260,
+   "do": 4590
+  },
+  {
+   "s": "porozrzucała",
+   "od": 4590,
+   "do": 5300
+  },
+  {
+   "s": "je",
+   "od": 5300,
+   "do": 5490
+  },
+  {
+   "s": "po",
+   "od": 5490,
+   "do": 5630
+  },
+  {
+   "s": "śniegu.",
+   "od": 5630,
+   "do": 6440
+  }
+ ],
+ "mumbo/pl-pierniczki-i-mleko-sa-juz-w-moim-food-trucku-pokaz-food-truc": [
+  {
+   "s": "Pierniczki",
+   "od": 150,
+   "do": 1080
+  },
+  {
+   "s": "i",
+   "od": 1080,
+   "do": 1120
+  },
+  {
+   "s": "mleko",
+   "od": 1120,
+   "do": 1620
+  },
+  {
+   "s": "są",
+   "od": 1620,
+   "do": 1820
+  },
+  {
+   "s": "już",
+   "od": 1820,
+   "do": 2140
+  },
+  {
+   "s": "w",
+   "od": 2140,
+   "do": 2230
+  },
+  {
+   "s": "moim",
+   "od": 2230,
+   "do": 2650
+  },
+  {
+   "s": "food",
+   "od": 2650,
+   "do": 3050
+  },
+  {
+   "s": "trucku.",
+   "od": 3050,
+   "do": 4040
+  },
+  {
+   "s": "Pokaż",
+   "od": 4580,
+   "do": 4730
+  },
+  {
+   "s": "food",
+   "od": 4730,
+   "do": 4940
+  },
+  {
+   "s": "truck.",
+   "od": 4940,
+   "do": 5760
+  }
+ ],
+ "mumbo/pl-po-angielsku-snieg-to": [
+  {
+   "s": "Po",
+   "od": 60,
+   "do": 150
+  },
+  {
+   "s": "angielsku",
+   "od": 150,
+   "do": 860
+  },
+  {
+   "s": "śnie",
+   "od": 860,
+   "do": 1130
+  },
+  {
+   "s": "kto?",
+   "od": 1130,
+   "do": 1640
+  }
+ ],
+ "mumbo/pl-po-angielsku": [
+  {
+   "s": "Po",
+   "od": 50,
+   "do": 630
+  },
+  {
+   "s": "angielsku",
+   "od": 630,
+   "do": 1840
+  }
+ ],
+ "mumbo/pl-pokaz-czerwona-bombke": [
+  {
+   "s": "Pokaż",
+   "od": 70,
+   "do": 420
+  },
+  {
+   "s": "czerwoną",
+   "od": 420,
+   "do": 1080
+  },
+  {
+   "s": "bombkę.",
+   "od": 1080,
+   "do": 1880
+  }
+ ],
+ "mumbo/pl-pokaz-mleko": [
+  {
+   "s": "Pokaż,",
+   "od": 460,
+   "do": 1120
+  },
+  {
+   "s": "mleko.",
+   "od": 1120,
+   "do": 1900
+  }
+ ],
+ "mumbo/pl-pokaz-niebieska-bombke": [
+  {
+   "s": "Pokaż",
+   "od": 40,
+   "do": 390
+  },
+  {
+   "s": "niebieską",
+   "od": 390,
+   "do": 1090
+  },
+  {
+   "s": "bombkę.",
+   "od": 1090,
+   "do": 1840
+  }
+ ],
+ "mumbo/pl-pokaz-pierniczka": [
+  {
+   "s": "Pokaż",
+   "od": 370,
+   "do": 730
+  },
+  {
+   "s": "pierniczka.",
+   "od": 730,
+   "do": 2200
+  }
+ ],
+ "mumbo/pl-pokaz-zielona-bombke": [
+  {
+   "s": "Pokaż",
+   "od": 40,
+   "do": 650
+  },
+  {
+   "s": "zieloną",
+   "od": 650,
+   "do": 1560
+  },
+  {
+   "s": "bombkę.",
+   "od": 1560,
+   "do": 2740
+  }
+ ],
+ "mumbo/pl-pokaz-zlota-bombke": [
+  {
+   "s": "Pokaż",
+   "od": 470,
+   "do": 860
+  },
+  {
+   "s": "złotą",
+   "od": 860,
+   "do": 1770
+  },
+  {
+   "s": "bombkę.",
+   "od": 1770,
+   "do": 2780
+  }
+ ],
+ "mumbo/pl-pokaz-zolta-bombke": [
+  {
+   "s": "Pokaż",
+   "od": 60,
+   "do": 650
+  },
+  {
+   "s": "żółtą",
+   "od": 650,
+   "do": 1300
+  },
+  {
+   "s": "bombkę.",
+   "od": 1300,
+   "do": 2480
+  }
+ ],
+ "mumbo/pl-powiedz-glosno": [
+  {
+   "s": "Powiedz",
+   "od": 400,
+   "do": 930
+  },
+  {
+   "s": "głośno.",
+   "od": 930,
+   "do": 1760
+  }
+ ],
+ "mumbo/pl-powiedz-jeszcze-raz": [
+  {
+   "s": "Powiedz",
+   "od": 60,
+   "do": 500
+  },
+  {
+   "s": "jeszcze",
+   "od": 500,
+   "do": 920
+  },
+  {
+   "s": "raz.",
+   "od": 920,
+   "do": 1140
+  }
+ ],
+ "mumbo/pl-powiedz-razem-ze-mna": [
+  {
+   "s": "Powiat",
+   "od": 70,
+   "do": 390
+  },
+  {
+   "s": "zarazem",
+   "od": 390,
+   "do": 850
+  },
+  {
+   "s": "zemną.",
+   "od": 850,
+   "do": 1400
+  }
+ ],
+ "mumbo/pl-powiedz": [
+  {
+   "s": "Powiedz.",
+   "od": 90,
+   "do": 540
+  }
+ ],
+ "mumbo/pl-raz-dwa-trzy-powiedz": [
+  {
+   "s": "Raz,",
+   "od": 390,
+   "do": 700
+  },
+  {
+   "s": "dwa,",
+   "od": 700,
+   "do": 1460
+  },
+  {
+   "s": "trzy.",
+   "od": 1460,
+   "do": 2520
+  },
+  {
+   "s": "Powiedz.",
+   "od": 2520,
+   "do": 3900
+  }
+ ],
+ "mumbo/pl-sprobujmy-jeszcze-raz": [
+  {
+   "s": "Spróbuj",
+   "od": 70,
+   "do": 700
+  },
+  {
+   "s": "me",
+   "od": 700,
+   "do": 900
+  },
+  {
+   "s": "jeszcze",
+   "od": 900,
+   "do": 1600
+  },
+  {
+   "s": "raz.",
+   "od": 1600,
+   "do": 1980
+  }
+ ],
+ "mumbo/pl-super": [
+  {
+   "s": "Super!",
+   "od": 110,
+   "do": 2000
+  }
+ ],
+ "mumbo/pl-swietnie": [
+  {
+   "s": "Świetnie.",
+   "od": 70,
+   "do": 860
+  }
+ ],
+ "mumbo/pl-wiewiorka-trzyma-bombke-jakiego-jest-koloru-pokaz-taka-sama": [
+  {
+   "s": "Wiewiórka",
+   "od": 80,
+   "do": 910
+  },
+  {
+   "s": "trzyma",
+   "od": 910,
+   "do": 1520
+  },
+  {
+   "s": "bombkę.",
+   "od": 1520,
+   "do": 2180
+  },
+  {
+   "s": "Jakiego",
+   "od": 2680,
+   "do": 2760
+  },
+  {
+   "s": "jest",
+   "od": 2760,
+   "do": 3060
+  },
+  {
+   "s": "koloru?",
+   "od": 3060,
+   "do": 3800
+  }
+ ],
+ "mumbo/pl-zimno-pokaz-gdzie-jest-snieg": [
+  {
+   "s": "Zimno.",
+   "od": 60,
+   "do": 840
+  },
+  {
+   "s": "Pokaż,",
+   "od": 1520,
+   "do": 1590
+  },
+  {
+   "s": "gdzie",
+   "od": 1590,
+   "do": 1920
+  },
+  {
+   "s": "jest",
+   "od": 1920,
+   "do": 2280
+  },
+  {
+   "s": "śnieg.",
+   "od": 2280,
+   "do": 3040
+  }
+ ],
+ "pip/pl-brawo-to-jest-choinka": [
+  {
+   "s": "Brawo!",
+   "od": 170,
+   "do": 960
+  },
+  {
+   "s": "To",
+   "od": 960,
+   "do": 1490
+  },
+  {
+   "s": "jest",
+   "od": 1490,
+   "do": 1700
+  },
+  {
+   "s": "choinka.",
+   "od": 1700,
+   "do": 2880
+  }
+ ],
+ "pip/pl-brawo-to-jest-dzwonek": [
+  {
+   "s": "Brawo!",
+   "od": 210,
+   "do": 1000
+  },
+  {
+   "s": "To",
+   "od": 1000,
+   "do": 1310
+  },
+  {
+   "s": "jest",
+   "od": 1310,
+   "do": 1640
+  },
+  {
+   "s": "dzwonek!",
+   "od": 1640,
+   "do": 2740
+  }
+ ],
+ "pip/pl-brawo-to-jest-gwiazdka": [
+  {
+   "s": "Brawo!",
+   "od": 170,
+   "do": 790
+  },
+  {
+   "s": "To",
+   "od": 790,
+   "do": 1310
+  },
+  {
+   "s": "jest",
+   "od": 1310,
+   "do": 1460
+  },
+  {
+   "s": "gwiazdka!",
+   "od": 1460,
+   "do": 2680
+  }
+ ],
+ "pip/pl-brawo-to-jest-prezent": [
+  {
+   "s": "Brawo!",
+   "od": 170,
+   "do": 1000
+  },
+  {
+   "s": "To",
+   "od": 1000,
+   "do": 1520
+  },
+  {
+   "s": "jest",
+   "od": 1520,
+   "do": 1600
+  },
+  {
+   "s": "prezent!",
+   "od": 1600,
+   "do": 2600
+  }
+ ],
+ "pip/pl-brawo": [
+  {
+   "s": "BRAVO!",
+   "od": 180,
+   "do": 1240
+  }
+ ],
+ "pip/pl-cos-sie-blyszczy-pokaz-gwiazdke": [
+  {
+   "s": "Coś",
+   "od": 220,
+   "do": 420
+  },
+  {
+   "s": "się",
+   "od": 420,
+   "do": 840
+  },
+  {
+   "s": "błyszczy!",
+   "od": 840,
+   "do": 2230
+  },
+  {
+   "s": "Pokaż",
+   "od": 2230,
+   "do": 2610
+  },
+  {
+   "s": "gwiazdkę!",
+   "od": 2610,
+   "do": 3460
+  }
+ ],
+ "pip/pl-czesc-jestem-pip": [
+  {
+   "s": "Cześć!",
+   "od": 40,
+   "do": 1200
+  },
+  {
+   "s": "Jestem",
+   "od": 1200,
+   "do": 2190
+  },
+  {
+   "s": "Pip.",
+   "od": 2190,
+   "do": 2800
+  }
+ ],
+ "pip/pl-dobra-proba": [
+  {
+   "s": "Dobra",
+   "od": 60,
+   "do": 450
+  },
+  {
+   "s": "próba.",
+   "od": 450,
+   "do": 1200
+  }
+ ],
+ "pip/pl-hurra": [
+  {
+   "s": "Hurra!",
+   "od": 150,
+   "do": 2440
+  }
+ ],
+ "pip/pl-jutro-wigilia-a-nasza-choinka-jest-jeszcze-ciemna-rozswietli": [
+  {
+   "s": "Jutro",
+   "od": 70,
+   "do": 500
+  },
+  {
+   "s": "Wigilia,",
+   "od": 500,
+   "do": 1390
+  },
+  {
+   "s": "a",
+   "od": 1390,
+   "do": 1530
+  },
+  {
+   "s": "nasza",
+   "od": 1530,
+   "do": 2040
+  },
+  {
+   "s": "foinka",
+   "od": 2040,
+   "do": 2640
+  },
+  {
+   "s": "jest",
+   "od": 2640,
+   "do": 3040
+  },
+  {
+   "s": "jeszcze",
+   "od": 3040,
+   "do": 3780
+  },
+  {
+   "s": "ciemna.",
+   "od": 3780,
+   "do": 4420
+  },
+  {
+   "s": "Rozsztyjmy",
+   "od": 4420,
+   "do": 5630
+  },
+  {
+   "s": "ją",
+   "od": 5630,
+   "do": 5870
+  },
+  {
+   "s": "czarami!",
+   "od": 5870,
+   "do": 7140
+  }
+ ],
+ "pip/pl-o-nie-zniknely-bombki-z-choinki": [
+  {
+   "s": "O",
+   "od": 80,
+   "do": 120
+  },
+  {
+   "s": "nie!",
+   "od": 120,
+   "do": 900
+  },
+  {
+   "s": "Zniknęły",
+   "od": 900,
+   "do": 1900
+  },
+  {
+   "s": "bombki",
+   "od": 1900,
+   "do": 2660
+  },
+  {
+   "s": "z",
+   "od": 2660,
+   "do": 2790
+  },
+  {
+   "s": "choinki.",
+   "od": 2790,
+   "do": 4140
+  }
+ ],
+ "pip/pl-patrz-choinka-swieci-dziekuje-za-pomoc-oto-twoja-naklejka": [
+  {
+   "s": "Patrz,",
+   "od": 70,
+   "do": 1100
+  },
+  {
+   "s": "choinka",
+   "od": 1100,
+   "do": 1540
+  },
+  {
+   "s": "świeci.",
+   "od": 1540,
+   "do": 2860
+  },
+  {
+   "s": "Dziękuję",
+   "od": 2860,
+   "do": 3180
+  },
+  {
+   "s": "za",
+   "od": 3180,
+   "do": 3280
+  },
+  {
+   "s": "pomoc.",
+   "od": 3280,
+   "do": 3940
+  },
+  {
+   "s": "Oto",
+   "od": 3940,
+   "do": 4400
+  },
+  {
+   "s": "twoja",
+   "od": 4400,
+   "do": 4820
+  },
+  {
+   "s": "naklejka.",
+   "od": 4820,
+   "do": 6080
+  }
+ ],
+ "pip/pl-patrz-gwiazdka-sie-zapalila": [
+  {
+   "s": "Patrz!",
+   "od": 100,
+   "do": 540
+  },
+  {
+   "s": "Gwiazdka",
+   "od": 540,
+   "do": 1390
+  },
+  {
+   "s": "się",
+   "od": 1390,
+   "do": 1850
+  },
+  {
+   "s": "zapaliła.",
+   "od": 1850,
+   "do": 2880
+  }
+ ],
+ "pip/pl-po-angielsku": [
+  {
+   "s": "Po",
+   "od": 400,
+   "do": 440
+  },
+  {
+   "s": "angielsku?",
+   "od": 440,
+   "do": 2440
+  }
+ ],
+ "pip/pl-pokaz-gdzie-jest-choinka": [
+  {
+   "s": "Pokaż,",
+   "od": 140,
+   "do": 600
+  },
+  {
+   "s": "gdzie",
+   "od": 600,
+   "do": 1110
+  },
+  {
+   "s": "jest",
+   "od": 1110,
+   "do": 1390
+  },
+  {
+   "s": "choinka.",
+   "od": 1390,
+   "do": 2300
+  }
+ ],
+ "pip/pl-pokaz-prezent": [
+  {
+   "s": "Pokaż",
+   "od": 240,
+   "do": 470
+  },
+  {
+   "s": "prezent.",
+   "od": 470,
+   "do": 1200
+  }
+ ],
+ "pip/pl-powiedz-jeszcze-raz": [
+  {
+   "s": "Powiedz",
+   "od": 160,
+   "do": 750
+  },
+  {
+   "s": "jeszcze",
+   "od": 750,
+   "do": 1460
+  },
+  {
+   "s": "raz.",
+   "od": 1460,
+   "do": 1840
+  }
+ ],
+ "pip/pl-powiedz-razem-ze-mna": [
+  {
+   "s": "Powiedz",
+   "od": 240,
+   "do": 600
+  },
+  {
+   "s": "razem",
+   "od": 600,
+   "do": 1040
+  },
+  {
+   "s": "ze",
+   "od": 1040,
+   "do": 1200
+  },
+  {
+   "s": "mną.",
+   "od": 1200,
+   "do": 1740
+  }
+ ],
+ "pip/pl-powiedz": [
+  {
+   "s": "Podjesz.",
+   "od": 120,
+   "do": 560
+  }
+ ],
+ "pip/pl-powiedzmy-razem": [
+  {
+   "s": "Powiedzmy",
+   "od": 180,
+   "do": 860
+  },
+  {
+   "s": "razem.",
+   "od": 860,
+   "do": 1640
+  }
+ ],
+ "pip/pl-raz-dwa-trzy-powiedz": [
+  {
+   "s": "Raz,",
+   "od": 320,
+   "do": 1280
+  },
+  {
+   "s": "dwa,",
+   "od": 1280,
+   "do": 2130
+  },
+  {
+   "s": "trzy,",
+   "od": 2130,
+   "do": 2440
+  },
+  {
+   "s": "powiedz.",
+   "od": 2440,
+   "do": 3600
+  }
+ ],
+ "pip/pl-slady-chodzmy-na-dwor": [
+  {
+   "s": "Ślady.",
+   "od": 40,
+   "do": 860
+  },
+  {
+   "s": "Chodźmy",
+   "od": 860,
+   "do": 1660
+  },
+  {
+   "s": "na",
+   "od": 1660,
+   "do": 1890
+  },
+  {
+   "s": "dwór.",
+   "od": 1890,
+   "do": 2720
+  }
+ ],
+ "pip/pl-slysze-dzwoneczek-pokaz-dzwonek": [
+  {
+   "s": "Słyszę",
+   "od": 80,
+   "do": 480
+  },
+  {
+   "s": "dzwoneczek.",
+   "od": 480,
+   "do": 1580
+  },
+  {
+   "s": "Polkaż",
+   "od": 2260,
+   "do": 2340
+  },
+  {
+   "s": "dzwonek.",
+   "od": 2340,
+   "do": 3400
+  }
+ ],
+ "pip/pl-sprobujmy-jeszcze-raz": [
+  {
+   "s": "Spróbujmy",
+   "od": 90,
+   "do": 770
+  },
+  {
+   "s": "jeszcze",
+   "od": 770,
+   "do": 1390
+  },
+  {
+   "s": "raz!",
+   "od": 1390,
+   "do": 1960
+  }
+ ],
+ "pip/pl-super": [
+  {
+   "s": "Super!",
+   "od": 60,
+   "do": 460
+  }
+ ],
+ "pip/pl-swietna-robota-druzyno-oto-twoja-naklejka": [
+  {
+   "s": "Świetna",
+   "od": 80,
+   "do": 770
+  },
+  {
+   "s": "robota,",
+   "od": 770,
+   "do": 1790
+  },
+  {
+   "s": "druzyno.",
+   "od": 1790,
+   "do": 2740
+  },
+  {
+   "s": "Oto",
+   "od": 2740,
+   "do": 3150
+  },
+  {
+   "s": "twoja",
+   "od": 3150,
+   "do": 3400
+  },
+  {
+   "s": "naklejka.",
+   "od": 3400,
+   "do": 4420
+  }
+ ],
+ "pip/pl-swietnie": [
+  {
+   "s": "Świetnie!",
+   "od": 70,
+   "do": 800
+  }
+ ],
+ "pip/pl-wesolych-swiat-po-angielsku-to": [
+  {
+   "s": "Wesołych",
+   "od": 160,
+   "do": 770
+  },
+  {
+   "s": "Świąt",
+   "od": 770,
+   "do": 1430
+  },
+  {
+   "s": "po",
+   "od": 1430,
+   "do": 1430
+  },
+  {
+   "s": "angielsku",
+   "od": 1430,
+   "do": 2290
+  },
+  {
+   "s": "to...",
+   "od": 2290,
+   "do": 4100
+  }
+ ],
+ "pip/pl-wow-znalazles-wszystkie-bombki-ozdobmy-choinke": [
+  {
+   "s": "Wow!",
+   "od": 80,
+   "do": 550
+  },
+  {
+   "s": "Znalazłeś",
+   "od": 550,
+   "do": 1370
+  },
+  {
+   "s": "wszystkie",
+   "od": 1370,
+   "do": 2190
+  },
+  {
+   "s": "bombki!",
+   "od": 2190,
+   "do": 3020
+  },
+  {
+   "s": "Ozdóbmy",
+   "od": 3020,
+   "do": 3790
+  },
+  {
+   "s": "choinkę!",
+   "od": 3790,
+   "do": 4900
+  }
+ ],
+ "mumbo/blue": [
+  {
+   "s": "Blue,",
+   "od": 150,
+   "do": 720
+  }
+ ],
+ "mumbo/cookie-and-milk": [
+  {
+   "s": "Cookie",
+   "od": 60,
+   "do": 710
+  },
+  {
+   "s": "and",
+   "od": 710,
+   "do": 1060
+  },
+  {
+   "s": "Milk",
+   "od": 1060,
+   "do": 1540
+  }
+ ],
+ "mumbo/cookie-milk-food-truck": [
+  {
+   "s": "Cookie,",
+   "od": 140,
+   "do": 1090
+  },
+  {
+   "s": "Milk,",
+   "od": 1090,
+   "do": 1910
+  },
+  {
+   "s": "Food",
+   "od": 1910,
+   "do": 2200
+  },
+  {
+   "s": "Truck",
+   "od": 2200,
+   "do": 2700
+  }
+ ],
+ "mumbo/cookie": [
+  {
+   "s": "Cookie.",
+   "od": 150,
+   "do": 2000
+  }
+ ],
+ "mumbo/food-truck": [
+  {
+   "s": "Food",
+   "od": 220,
+   "do": 900
+  },
+  {
+   "s": "truck.",
+   "od": 900,
+   "do": 2000
+  }
+ ],
+ "mumbo/gold": [
+  {
+   "s": "Gold",
+   "od": 180,
+   "do": 1200
+  }
+ ],
+ "mumbo/good-try": [
+  {
+   "s": "Good",
+   "od": 180,
+   "do": 730
+  },
+  {
+   "s": "try!",
+   "od": 730,
+   "do": 1680
+  }
+ ],
+ "mumbo/great": [
+  {
+   "s": "Great!",
+   "od": 380,
+   "do": 1180
+  }
+ ],
+ "mumbo/green": [
+  {
+   "s": "Green.",
+   "od": 90,
+   "do": 1900
+  }
+ ],
+ "mumbo/hello-i-m-mumbo-look-little-footprints-in-the-snow": [
+  {
+   "s": "\"Hello.",
+   "od": 110,
+   "do": 1000
+  },
+  {
+   "s": "I'm",
+   "od": 1000,
+   "do": 1270
+  },
+  {
+   "s": "Mumbo.",
+   "od": 1270,
+   "do": 2000
+  },
+  {
+   "s": "Look.",
+   "od": 2000,
+   "do": 3000
+  },
+  {
+   "s": "Little",
+   "od": 3000,
+   "do": 3410
+  },
+  {
+   "s": "footprints",
+   "od": 3410,
+   "do": 4100
+  },
+  {
+   "s": "in",
+   "od": 4100,
+   "do": 4230
+  },
+  {
+   "s": "the",
+   "od": 4230,
+   "do": 4430
+  },
+  {
+   "s": "snow.",
+   "od": 4430,
+   "do": 4940
+  }
+ ],
+ "mumbo/it-is-cold-where-is-the-snow-show-me": [
+  {
+   "s": "It",
+   "od": 200,
+   "do": 250
+  },
+  {
+   "s": "is",
+   "od": 250,
+   "do": 550
+  },
+  {
+   "s": "cold.",
+   "od": 550,
+   "do": 1590
+  },
+  {
+   "s": "Where",
+   "od": 1590,
+   "do": 1630
+  },
+  {
+   "s": "is",
+   "od": 1630,
+   "do": 1740
+  },
+  {
+   "s": "the",
+   "od": 1740,
+   "do": 1960
+  },
+  {
+   "s": "snow?",
+   "od": 1960,
+   "do": 2500
+  },
+  {
+   "s": "Show",
+   "od": 2500,
+   "do": 3490
+  },
+  {
+   "s": "me.",
+   "od": 3490,
+   "do": 4000
+  }
+ ],
+ "mumbo/let-s-try-again": [
+  {
+   "s": "Let's",
+   "od": 130,
+   "do": 540
+  },
+  {
+   "s": "try",
+   "od": 540,
+   "do": 850
+  },
+  {
+   "s": "again.",
+   "od": 850,
+   "do": 1400
+  }
+ ],
+ "mumbo/milk": [
+  {
+   "s": "Milk",
+   "od": 80,
+   "do": 860
+  }
+ ],
+ "mumbo/red-green-gold-blue": [
+  {
+   "s": "Red,",
+   "od": 190,
+   "do": 1150
+  },
+  {
+   "s": "green,",
+   "od": 1150,
+   "do": 2340
+  },
+  {
+   "s": "gold,",
+   "od": 2340,
+   "do": 3320
+  },
+  {
+   "s": "blue.",
+   "od": 3320,
+   "do": 3900
+  }
+ ],
+ "mumbo/red-green-yellow-blue": [
+  {
+   "s": "Red,",
+   "od": 40,
+   "do": 750
+  },
+  {
+   "s": "Green,",
+   "od": 750,
+   "do": 1800
+  },
+  {
+   "s": "Yellow,",
+   "od": 1800,
+   "do": 3010
+  },
+  {
+   "s": "Blue",
+   "od": 3010,
+   "do": 3640
+  }
+ ],
+ "mumbo/red": [
+  {
+   "s": "Red.",
+   "od": 90,
+   "do": 500
+  }
+ ],
+ "mumbo/say-it-again-cookie-and-milk": [
+  {
+   "s": "Say",
+   "od": 310,
+   "do": 450
+  },
+  {
+   "s": "it",
+   "od": 450,
+   "do": 750
+  },
+  {
+   "s": "again.",
+   "od": 750,
+   "do": 1890
+  },
+  {
+   "s": "Cookie",
+   "od": 1890,
+   "do": 2190
+  },
+  {
+   "s": "and",
+   "od": 2190,
+   "do": 2480
+  },
+  {
+   "s": "milk.",
+   "od": 2480,
+   "do": 2980
+  }
+ ],
+ "mumbo/say-it-again-red-green-gold-blue": [
+  {
+   "s": "Say",
+   "od": 80,
+   "do": 230
+  },
+  {
+   "s": "it",
+   "od": 230,
+   "do": 380
+  },
+  {
+   "s": "again.",
+   "od": 380,
+   "do": 1000
+  },
+  {
+   "s": "Red,",
+   "od": 1000,
+   "do": 1680
+  },
+  {
+   "s": "green,",
+   "od": 1680,
+   "do": 2640
+  },
+  {
+   "s": "gold,",
+   "od": 2640,
+   "do": 3460
+  },
+  {
+   "s": "blue.",
+   "od": 3460,
+   "do": 4480
+  }
+ ],
+ "mumbo/snow": [
+  {
+   "s": "Snow.",
+   "od": 400,
+   "do": 1000
+  }
+ ],
+ "mumbo/someone-ran-away-look-balls-in-the-snow": [
+  {
+   "s": "Someone",
+   "od": 100,
+   "do": 720
+  },
+  {
+   "s": "ran",
+   "od": 720,
+   "do": 1030
+  },
+  {
+   "s": "away.",
+   "od": 1030,
+   "do": 1760
+  },
+  {
+   "s": "Look!",
+   "od": 1760,
+   "do": 2760
+  },
+  {
+   "s": "Balls",
+   "od": 2760,
+   "do": 3070
+  },
+  {
+   "s": "in",
+   "od": 3070,
+   "do": 3190
+  },
+  {
+   "s": "the",
+   "od": 3190,
+   "do": 3380
+  },
+  {
+   "s": "snow!",
+   "od": 3380,
+   "do": 3840
+  }
+ ],
+ "mumbo/squirrel": [
+  {
+   "s": "Squirrel",
+   "od": 300,
+   "do": 1440
+  }
+ ],
+ "mumbo/super": [
+  {
+   "s": "super",
+   "od": 330,
+   "do": 1820
+  }
+ ],
+ "mumbo/well-done": [
+  {
+   "s": "Well",
+   "od": 130,
+   "do": 280
+  },
+  {
+   "s": "done.",
+   "od": 280,
+   "do": 780
+  }
+ ],
+ "mumbo/where-is-the-blue-ball-show-me": [
+  {
+   "s": "Where",
+   "od": 100,
+   "do": 400
+  },
+  {
+   "s": "is",
+   "od": 400,
+   "do": 580
+  },
+  {
+   "s": "the",
+   "od": 580,
+   "do": 800
+  },
+  {
+   "s": "blue",
+   "od": 800,
+   "do": 1120
+  },
+  {
+   "s": "ball?",
+   "od": 1120,
+   "do": 1720
+  },
+  {
+   "s": "Show",
+   "od": 2080,
+   "do": 2170
+  },
+  {
+   "s": "me.",
+   "od": 2170,
+   "do": 2660
+  }
+ ],
+ "mumbo/where-is-the-cookie-show-me": [
+  {
+   "s": "\"Where",
+   "od": 70,
+   "do": 640
+  },
+  {
+   "s": "is",
+   "od": 640,
+   "do": 750
+  },
+  {
+   "s": "the",
+   "od": 750,
+   "do": 1070
+  },
+  {
+   "s": "cookie?",
+   "od": 1070,
+   "do": 1950
+  },
+  {
+   "s": "Show",
+   "od": 1950,
+   "do": 2220
+  },
+  {
+   "s": "me.\"",
+   "od": 2220,
+   "do": 2700
+  }
+ ],
+ "mumbo/where-is-the-gold-ball-show-me": [
+  {
+   "s": "Where",
+   "od": 170,
+   "do": 370
+  },
+  {
+   "s": "is",
+   "od": 370,
+   "do": 510
+  },
+  {
+   "s": "the",
+   "od": 510,
+   "do": 770
+  },
+  {
+   "s": "gold",
+   "od": 770,
+   "do": 1020
+  },
+  {
+   "s": "ball?",
+   "od": 1020,
+   "do": 1560
+  },
+  {
+   "s": "Show",
+   "od": 1560,
+   "do": 1920
+  },
+  {
+   "s": "me.",
+   "od": 1920,
+   "do": 2360
+  }
+ ],
+ "mumbo/where-is-the-green-ball-show-me": [
+  {
+   "s": "where",
+   "od": 120,
+   "do": 390
+  },
+  {
+   "s": "is",
+   "od": 390,
+   "do": 550
+  },
+  {
+   "s": "the",
+   "od": 550,
+   "do": 790
+  },
+  {
+   "s": "green",
+   "od": 790,
+   "do": 1180
+  },
+  {
+   "s": "ball",
+   "od": 1180,
+   "do": 2170
+  },
+  {
+   "s": "show",
+   "od": 2170,
+   "do": 2370
+  },
+  {
+   "s": "me",
+   "od": 2370,
+   "do": 2800
+  }
+ ],
+ "mumbo/where-is-the-milk-show-me": [
+  {
+   "s": "Where",
+   "od": 80,
+   "do": 350
+  },
+  {
+   "s": "is",
+   "od": 350,
+   "do": 590
+  },
+  {
+   "s": "the",
+   "od": 590,
+   "do": 750
+  },
+  {
+   "s": "milk?",
+   "od": 750,
+   "do": 1200
+  },
+  {
+   "s": "Show",
+   "od": 1940,
+   "do": 2050
+  },
+  {
+   "s": "me.",
+   "od": 2050,
+   "do": 2480
+  }
+ ],
+ "mumbo/where-is-the-red-ball-show-me": [
+  {
+   "s": "where",
+   "od": 80,
+   "do": 560
+  },
+  {
+   "s": "is",
+   "od": 560,
+   "do": 760
+  },
+  {
+   "s": "the",
+   "od": 760,
+   "do": 1020
+  },
+  {
+   "s": "red",
+   "od": 1020,
+   "do": 1330
+  },
+  {
+   "s": "ball",
+   "od": 1330,
+   "do": 2890
+  },
+  {
+   "s": "show",
+   "od": 2890,
+   "do": 3010
+  },
+  {
+   "s": "me",
+   "od": 3010,
+   "do": 3640
+  }
+ ],
+ "mumbo/yay": [
+  {
+   "s": "Yay!",
+   "od": 120,
+   "do": 720
+  }
+ ],
+ "mumbo/yellow": [
+  {
+   "s": "Yellow.",
+   "od": 470,
+   "do": 1440
+  }
+ ],
+ "mumbo/yes-blue-say-it-with-me-blue": [
+  {
+   "s": "Yes.",
+   "od": 90,
+   "do": 420
+  },
+  {
+   "s": "Blue.",
+   "od": 420,
+   "do": 1720
+  },
+  {
+   "s": "Say",
+   "od": 1720,
+   "do": 1880
+  },
+  {
+   "s": "it",
+   "od": 1880,
+   "do": 2360
+  },
+  {
+   "s": "with",
+   "od": 2360,
+   "do": 2630
+  },
+  {
+   "s": "me.",
+   "od": 2630,
+   "do": 3140
+  },
+  {
+   "s": "Blue.",
+   "od": 3140,
+   "do": 3980
+  }
+ ],
+ "mumbo/yes-cookie-say-it-with-me-cookie": [
+  {
+   "s": "Yes.",
+   "od": 80,
+   "do": 580
+  },
+  {
+   "s": "Cookie.",
+   "od": 580,
+   "do": 1560
+  },
+  {
+   "s": "Say",
+   "od": 1560,
+   "do": 1750
+  },
+  {
+   "s": "it",
+   "od": 1750,
+   "do": 2500
+  },
+  {
+   "s": "with",
+   "od": 2500,
+   "do": 2690
+  },
+  {
+   "s": "me.",
+   "od": 2690,
+   "do": 3320
+  },
+  {
+   "s": "Cookie.",
+   "od": 3320,
+   "do": 4280
+  }
+ ],
+ "mumbo/yes-gold-say-it-with-me-gold": [
+  {
+   "s": "Yes.",
+   "od": 80,
+   "do": 500
+  },
+  {
+   "s": "Gold.",
+   "od": 500,
+   "do": 1480
+  },
+  {
+   "s": "Say",
+   "od": 1480,
+   "do": 1930
+  },
+  {
+   "s": "it",
+   "od": 1930,
+   "do": 1990
+  },
+  {
+   "s": "with",
+   "od": 1990,
+   "do": 2350
+  },
+  {
+   "s": "me.",
+   "od": 2350,
+   "do": 3220
+  },
+  {
+   "s": "Gold.",
+   "od": 3220,
+   "do": 3580
+  }
+ ],
+ "mumbo/yes-green-say-it-with-me-green": [
+  {
+   "s": "Yes.",
+   "od": 100,
+   "do": 540
+  },
+  {
+   "s": "Grim.",
+   "od": 540,
+   "do": 1680
+  },
+  {
+   "s": "Say",
+   "od": 1680,
+   "do": 1830
+  },
+  {
+   "s": "it",
+   "od": 1830,
+   "do": 2400
+  },
+  {
+   "s": "with",
+   "od": 2400,
+   "do": 2680
+  },
+  {
+   "s": "me.",
+   "od": 2680,
+   "do": 3560
+  },
+  {
+   "s": "Grim.",
+   "od": 3560,
+   "do": 4320
+  }
+ ],
+ "mumbo/yes-milk-say-it-with-me-milk": [
+  {
+   "s": "Yes.",
+   "od": 80,
+   "do": 1260
+  },
+  {
+   "s": "Milk.",
+   "od": 1260,
+   "do": 1980
+  },
+  {
+   "s": "Say",
+   "od": 1980,
+   "do": 2050
+  },
+  {
+   "s": "it",
+   "od": 2050,
+   "do": 2150
+  },
+  {
+   "s": "with",
+   "od": 2150,
+   "do": 2360
+  },
+  {
+   "s": "me.",
+   "od": 2360,
+   "do": 2640
+  },
+  {
+   "s": "Milk.",
+   "od": 2640,
+   "do": 3800
+  }
+ ],
+ "mumbo/yes-red-say-it-with-me-red": [
+  {
+   "s": "Yes.",
+   "od": 110,
+   "do": 1180
+  },
+  {
+   "s": "Red.",
+   "od": 1180,
+   "do": 2250
+  },
+  {
+   "s": "Say",
+   "od": 2250,
+   "do": 2340
+  },
+  {
+   "s": "it",
+   "od": 2340,
+   "do": 2420
+  },
+  {
+   "s": "with",
+   "od": 2420,
+   "do": 2760
+  },
+  {
+   "s": "me.",
+   "od": 2760,
+   "do": 3870
+  },
+  {
+   "s": "Red.",
+   "od": 3870,
+   "do": 4560
+  }
+ ],
+ "mumbo/yes-snow-say-it-with-me-snow": [
+  {
+   "s": "Yes.",
+   "od": 70,
+   "do": 420
+  },
+  {
+   "s": "Snow.",
+   "od": 420,
+   "do": 1380
+  },
+  {
+   "s": "Say",
+   "od": 1380,
+   "do": 1570
+  },
+  {
+   "s": "it",
+   "od": 1570,
+   "do": 2130
+  },
+  {
+   "s": "with",
+   "od": 2130,
+   "do": 2300
+  },
+  {
+   "s": "me.",
+   "od": 2300,
+   "do": 2830
+  },
+  {
+   "s": "Snow.",
+   "od": 2830,
+   "do": 3840
+  }
+ ],
+ "mumbo/yummy-i-smell-cookies": [
+  {
+   "s": "Yummy.",
+   "od": 90,
+   "do": 690
+  },
+  {
+   "s": "I",
+   "od": 690,
+   "do": 1250
+  },
+  {
+   "s": "smell",
+   "od": 1250,
+   "do": 1420
+  },
+  {
+   "s": "cookies.",
+   "od": 1420,
+   "do": 2160
+  }
+ ],
+ "pip/bell": [
+  {
+   "s": "Bell",
+   "od": 200,
+   "do": 1240
+  }
+ ],
+ "pip/everybody-say-merry-christmas": [
+  {
+   "s": "Everybody",
+   "od": 60,
+   "do": 940
+  },
+  {
+   "s": "say",
+   "od": 940,
+   "do": 1680
+  },
+  {
+   "s": "Merry",
+   "od": 1680,
+   "do": 1770
+  },
+  {
+   "s": "Christmas.",
+   "od": 1770,
+   "do": 2720
+  }
+ ],
+ "pip/footprints-let-s-go-outside": [
+  {
+   "s": "Footprints.",
+   "od": 110,
+   "do": 1240
+  },
+  {
+   "s": "Let's",
+   "od": 1240,
+   "do": 1520
+  },
+  {
+   "s": "go",
+   "od": 1520,
+   "do": 1570
+  },
+  {
+   "s": "outside.",
+   "od": 1570,
+   "do": 2240
+  }
+ ],
+ "pip/gift": [
+  {
+   "s": "Gift.",
+   "od": 100,
+   "do": 520
+  }
+ ],
+ "pip/good-try": [
+  {
+   "s": "Good",
+   "od": 160,
+   "do": 480
+  },
+  {
+   "s": "try.",
+   "od": 480,
+   "do": 1060
+  }
+ ],
+ "pip/great-job-team-here-is-your-sticker": [
+  {
+   "s": "Great",
+   "od": 150,
+   "do": 710
+  },
+  {
+   "s": "job,",
+   "od": 710,
+   "do": 2000
+  },
+  {
+   "s": "team.",
+   "od": 2000,
+   "do": 2280
+  },
+  {
+   "s": "Here",
+   "od": 2280,
+   "do": 2660
+  },
+  {
+   "s": "is",
+   "od": 2660,
+   "do": 2850
+  },
+  {
+   "s": "your",
+   "od": 2850,
+   "do": 3230
+  },
+  {
+   "s": "sticker.",
+   "od": 3230,
+   "do": 3900
+  }
+ ],
+ "pip/great": [
+  {
+   "s": "Great.",
+   "od": 60,
+   "do": 480
+  }
+ ],
+ "pip/hello-i-m-pip": [
+  {
+   "s": "Hello,",
+   "od": 510,
+   "do": 850
+  },
+  {
+   "s": "I'm",
+   "od": 850,
+   "do": 1380
+  },
+  {
+   "s": "Pip.",
+   "od": 1380,
+   "do": 1980
+  }
+ ],
+ "pip/i-hear-something-where-is-the-bell": [
+  {
+   "s": "\"I",
+   "od": 60,
+   "do": 200
+  },
+  {
+   "s": "hear",
+   "od": 200,
+   "do": 610
+  },
+  {
+   "s": "something.",
+   "od": 610,
+   "do": 1930
+  },
+  {
+   "s": "Where",
+   "od": 1930,
+   "do": 2280
+  },
+  {
+   "s": "is",
+   "od": 2280,
+   "do": 2430
+  },
+  {
+   "s": "the",
+   "od": 2430,
+   "do": 2670
+  },
+  {
+   "s": "bell?\"",
+   "od": 2670,
+   "do": 3320
+  }
+ ],
+ "pip/let-s-try-again": [
+  {
+   "s": "Let's",
+   "od": 250,
+   "do": 760
+  },
+  {
+   "s": "try",
+   "od": 760,
+   "do": 1220
+  },
+  {
+   "s": "again",
+   "od": 1220,
+   "do": 2000
+  }
+ ],
+ "pip/look-a-shiny-thing-where-is-the-star": [
+  {
+   "s": "Look!",
+   "od": 170,
+   "do": 480
+  },
+  {
+   "s": "A",
+   "od": 480,
+   "do": 610
+  },
+  {
+   "s": "shiny",
+   "od": 610,
+   "do": 1420
+  },
+  {
+   "s": "thing!",
+   "od": 1420,
+   "do": 2290
+  },
+  {
+   "s": "Where",
+   "od": 2290,
+   "do": 2860
+  },
+  {
+   "s": "is",
+   "od": 2860,
+   "do": 3390
+  },
+  {
+   "s": "the",
+   "od": 3390,
+   "do": 3470
+  },
+  {
+   "s": "star?",
+   "od": 3470,
+   "do": 4320
+  }
+ ],
+ "pip/look-the-star-is-ready": [
+  {
+   "s": "Look,",
+   "od": 350,
+   "do": 730
+  },
+  {
+   "s": "the",
+   "od": 730,
+   "do": 1420
+  },
+  {
+   "s": "star",
+   "od": 1420,
+   "do": 1810
+  },
+  {
+   "s": "is",
+   "od": 1810,
+   "do": 2020
+  },
+  {
+   "s": "ready.",
+   "od": 2020,
+   "do": 2740
+  }
+ ],
+ "pip/merry-christmas": [
+  {
+   "s": "Merry",
+   "od": 90,
+   "do": 870
+  },
+  {
+   "s": "Christmas!",
+   "od": 870,
+   "do": 2200
+  }
+ ],
+ "pip/oh-no-the-christmas-balls-are-gone": [
+  {
+   "s": "Oh,",
+   "od": 200,
+   "do": 460
+  },
+  {
+   "s": "no.",
+   "od": 460,
+   "do": 1060
+  },
+  {
+   "s": "The",
+   "od": 1060,
+   "do": 1950
+  },
+  {
+   "s": "Christmas",
+   "od": 1950,
+   "do": 2560
+  },
+  {
+   "s": "balls",
+   "od": 2560,
+   "do": 3070
+  },
+  {
+   "s": "are",
+   "od": 3070,
+   "do": 3510
+  },
+  {
+   "s": "gone.",
+   "od": 3510,
+   "do": 4280
+  }
+ ],
+ "pip/say-it-again-tree": [
+  {
+   "s": "Say",
+   "od": 80,
+   "do": 610
+  },
+  {
+   "s": "it",
+   "od": 610,
+   "do": 1000
+  },
+  {
+   "s": "again:",
+   "od": 1000,
+   "do": 2350
+  },
+  {
+   "s": "tree",
+   "od": 2350,
+   "do": 3760
+  }
+ ],
+ "pip/star": [
+  {
+   "s": "Thank",
+   "od": 50,
+   "do": 350
+  },
+  {
+   "s": "you.",
+   "od": 350,
+   "do": 29980
+  }
+ ],
+ "pip/super": [
+  {
+   "s": "Super!",
+   "od": 90,
+   "do": 1000
+  }
+ ],
+ "pip/tree": [
+  {
+   "s": "Tree",
+   "od": 210,
+   "do": 2000
+  }
+ ],
+ "pip/well-done": [
+  {
+   "s": "Well",
+   "od": 170,
+   "do": 370
+  },
+  {
+   "s": "done.",
+   "od": 370,
+   "do": 1020
+  }
+ ],
+ "pip/what-s-in-the-box-show-me-the-gift": [
+  {
+   "s": "\"What's",
+   "od": 100,
+   "do": 680
+  },
+  {
+   "s": "in",
+   "od": 680,
+   "do": 880
+  },
+  {
+   "s": "the",
+   "od": 880,
+   "do": 1180
+  },
+  {
+   "s": "box?",
+   "od": 1180,
+   "do": 1940
+  },
+  {
+   "s": "Show",
+   "od": 1940,
+   "do": 2200
+  },
+  {
+   "s": "me",
+   "od": 2200,
+   "do": 2400
+  },
+  {
+   "s": "the",
+   "od": 2400,
+   "do": 2670
+  },
+  {
+   "s": "gift!\"",
+   "od": 2670,
+   "do": 3500
+  }
+ ],
+ "pip/where-is-the-tree-show-me": [
+  {
+   "s": "Where",
+   "od": 170,
+   "do": 390
+  },
+  {
+   "s": "is",
+   "od": 390,
+   "do": 630
+  },
+  {
+   "s": "the",
+   "od": 630,
+   "do": 890
+  },
+  {
+   "s": "tree?",
+   "od": 890,
+   "do": 1340
+  },
+  {
+   "s": "Show",
+   "od": 2000,
+   "do": 2170
+  },
+  {
+   "s": "me!",
+   "od": 2170,
+   "do": 2680
+  }
+ ],
+ "pip/wow-you-found-all-the-balls-let-s-decorate-the-tree": [
+  {
+   "s": "Wow,",
+   "od": 130,
+   "do": 380
+  },
+  {
+   "s": "you",
+   "od": 380,
+   "do": 890
+  },
+  {
+   "s": "found",
+   "od": 890,
+   "do": 1000
+  },
+  {
+   "s": "all",
+   "od": 1000,
+   "do": 1230
+  },
+  {
+   "s": "the",
+   "od": 1230,
+   "do": 1460
+  },
+  {
+   "s": "balls.",
+   "od": 1460,
+   "do": 2130
+  },
+  {
+   "s": "Let's",
+   "od": 2130,
+   "do": 2650
+  },
+  {
+   "s": "decorate",
+   "od": 2650,
+   "do": 3170
+  },
+  {
+   "s": "the",
+   "od": 3170,
+   "do": 3310
+  },
+  {
+   "s": "tree.",
+   "od": 3310,
+   "do": 3860
+  }
+ ],
+ "pip/yay": [
+  {
+   "s": "Yay!",
+   "od": 310,
+   "do": 2000
+  }
+ ],
+ "pip/yes-a-gift-say-it-with-me-gift": [
+  {
+   "s": "Yes!",
+   "od": 80,
+   "do": 1110
+  },
+  {
+   "s": "A",
+   "od": 1110,
+   "do": 1120
+  },
+  {
+   "s": "gift!",
+   "od": 1120,
+   "do": 2380
+  },
+  {
+   "s": "Say",
+   "od": 2380,
+   "do": 2400
+  },
+  {
+   "s": "it",
+   "od": 2400,
+   "do": 2670
+  },
+  {
+   "s": "with",
+   "od": 2670,
+   "do": 3200
+  },
+  {
+   "s": "me!",
+   "od": 3200,
+   "do": 3850
+  },
+  {
+   "s": "Gift!",
+   "od": 3850,
+   "do": 4340
+  }
+ ],
+ "pip/yes-bell-say-it-with-me-bell": [
+  {
+   "s": "Yes.",
+   "od": 70,
+   "do": 1590
+  },
+  {
+   "s": "Bell.",
+   "od": 1590,
+   "do": 1930
+  },
+  {
+   "s": "Say",
+   "od": 1930,
+   "do": 2260
+  },
+  {
+   "s": "it",
+   "od": 2260,
+   "do": 2760
+  },
+  {
+   "s": "with",
+   "od": 2760,
+   "do": 2990
+  },
+  {
+   "s": "me.",
+   "od": 2990,
+   "do": 4030
+  },
+  {
+   "s": "Bell.",
+   "od": 4030,
+   "do": 4520
+  }
+ ],
+ "pip/yes-star-say-it-with-me-star": [
+  {
+   "s": "Yes.",
+   "od": 60,
+   "do": 990
+  },
+  {
+   "s": "Star.",
+   "od": 990,
+   "do": 1440
+  },
+  {
+   "s": "Say",
+   "od": 1440,
+   "do": 1750
+  },
+  {
+   "s": "it",
+   "od": 1750,
+   "do": 2080
+  },
+  {
+   "s": "with",
+   "od": 2080,
+   "do": 2330
+  },
+  {
+   "s": "me.",
+   "od": 2330,
+   "do": 3250
+  },
+  {
+   "s": "Star.",
+   "od": 3250,
+   "do": 3820
+  }
+ ],
+ "pip/yes-tree-say-it-with-me-tree": [
+  {
+   "s": "Yes!",
+   "od": 260,
+   "do": 1420
+  },
+  {
+   "s": "Tree!",
+   "od": 1420,
+   "do": 2210
+  },
+  {
+   "s": "Say",
+   "od": 2210,
+   "do": 2420
+  },
+  {
+   "s": "it",
+   "od": 2420,
+   "do": 2560
+  },
+  {
+   "s": "with",
+   "od": 2560,
+   "do": 2840
+  },
+  {
+   "s": "me!",
+   "od": 2840,
+   "do": 3360
+  },
+  {
+   "s": "Tree!",
+   "od": 3360,
+   "do": 3940
+  }
+ ]
+}

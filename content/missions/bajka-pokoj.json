@@ -1,6 +1,6 @@
 {
   "id": "bajka-pokoj",
-  "tytul": "Pokój z Pipem",
+  "tytul": "Czarodziejska choinka Pipa",
   "sceny": {
     "pokoj": {
       "tlo": "/tla/latarnia.jpg",
@@ -16,8 +16,8 @@
       "obraz": "/przedmioty/choinka.png",
       "podpis": "choinka",
       "x": 63,
-      "y": 52,
-      "szer": 26
+      "y": 41,
+      "szer": 30
     },
     "prezent": {
       "scena": "pokoj",
@@ -25,74 +25,113 @@
       "podpis": "prezent",
       "x": 42,
       "y": 80,
-      "szer": 14
+      "szer": 12,
+      "poczatkowo": false
     },
     "gwiazdka": {
       "scena": "pokoj",
       "obraz": "/przedmioty/gwiazdka.png",
       "podpis": "gwiazdka",
-      "x": 42,
-      "y": 62,
-      "szer": 12,
+      "x": 58.9,
+      "y": 82.2,
+      "szer": 9,
       "poczatkowo": false
     },
     "dzwonek": {
       "scena": "pokoj",
       "obraz": "/przedmioty/dzwonek.png",
       "podpis": "dzwonek",
-      "x": 85,
-      "y": 80,
-      "szer": 12
-    },
-    "choinka-bombka-red": {
-      "scena": "pokoj",
-      "obraz": "/przedmioty/bombka-red.png",
-      "podpis": "czerwona bombka",
-      "x": 57,
-      "y": 47,
-      "szer": 6,
-      "poczatkowo": false,
-      "dotykalny": false
-    },
-    "choinka-bombka-green": {
-      "scena": "pokoj",
-      "obraz": "/przedmioty/bombka-green.png",
-      "podpis": "zielona bombka",
-      "x": 65,
-      "y": 53,
-      "szer": 4.9,
-      "poczatkowo": false,
-      "dotykalny": false
-    },
-    "choinka-bombka-yellow": {
-      "scena": "pokoj",
-      "obraz": "/przedmioty/bombka-yellow.png",
-      "podpis": "żółta bombka",
-      "x": 55,
-      "y": 60,
-      "szer": 6,
-      "poczatkowo": false,
-      "dotykalny": false
-    },
-    "choinka-bombka-blue": {
-      "scena": "pokoj",
-      "obraz": "/przedmioty/bombka-blue.png",
-      "podpis": "niebieska bombka",
-      "x": 63,
-      "y": 66,
-      "szer": 6,
-      "poczatkowo": false,
-      "dotykalny": false
+      "x": 74.9,
+      "y": 82.7,
+      "szer": 8.3,
+      "poczatkowo": false
     },
     "choinka-gwiazdka": {
       "scena": "pokoj",
       "obraz": "/przedmioty/gwiazdka.png",
       "podpis": "gwiazdka na czubku",
-      "x": 60,
-      "y": 27,
-      "szer": 9,
+      "x": 63,
+      "y": 16,
+      "szer": 7,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "prezent-pod": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/prezent.png",
+      "podpis": "prezent pod choinką",
+      "x": 55.5,
+      "y": 59.2,
+      "szer": 8.5,
       "poczatkowo": false,
       "dotykalny": false
+    },
+    "dzwonek-1": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 60,
+      "y": 34,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "dzwonek-2": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 67,
+      "y": 40,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "dzwonek-3": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 56,
+      "y": 46,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "dzwonek-4": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 71,
+      "y": 47,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "dzwonek-5": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/dzwonek.png",
+      "podpis": "dzwonek na choince",
+      "x": 63,
+      "y": 53,
+      "szer": 6,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 60
+    },
+    "lampki": {
+      "scena": "pokoj",
+      "obraz": "/przedmioty/lampki.svg",
+      "podpis": "lampki",
+      "x": 63,
+      "y": 41,
+      "szer": 30,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "z": 55
     }
   },
   "frazy": {
@@ -143,9 +182,9 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "pokoj",
       "postac": "pip",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -155,21 +194,20 @@
       "poza": "wave"
     },
     {
-      "typ": "kwestia",
       "scena": "pokoj",
       "postac": "pip",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
           "tekst": "Jutro Wigilia, a nasza choinka jest jeszcze ciemna. Rozświetlimy ją czarami!"
         }
-      ],
-      "poza": "idle"
+      ]
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "pokoj",
       "postac": "pip",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -188,23 +226,30 @@
         },
         {
           "jez": "en",
-          "tekst": "tree"
+          "tekst": "Christmas tree"
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
-          "tekst": "tree!"
+          "tekst": "Christmas tree!"
         }
       ],
       "efekt": "podskok"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "pokoj",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "prezent"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -227,13 +272,19 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "gift!"
         }
       ],
+      "efektOdDotyku": "leci",
+      "dokad": "prezent-pod"
+    },
+    {
+      "scena": "pokoj",
+      "postac": "pip",
       "ustaw": {
         "pokaz": [
           "gwiazdka"
@@ -241,12 +292,7 @@
         "ukryj": [],
         "swieci": []
       },
-      "efekt": "skok"
-    },
-    {
       "typ": "znajdz_i_powiedz",
-      "scena": "pokoj",
-      "postac": "pip",
       "polecenie": [
         {
           "jez": "pl",
@@ -269,20 +315,27 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "star!"
         }
       ],
-      "efekt": "zbierz",
+      "efekt": "leci",
       "dokad": "choinka-gwiazdka"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "pokoj",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "dzwonek"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -305,29 +358,30 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "bell!"
         }
       ],
-      "ustaw": {
-        "pokaz": [
-          "choinka-gwiazdka"
-        ],
-        "ukryj": [],
-        "swieci": [
-          "choinka-gwiazdka"
-        ]
-      },
-      "efekt": "zbierz",
-      "dokad": "choinka"
+      "efekt": "leci",
+      "dokad": "dzwonek-1"
     },
     {
-      "typ": "powiedz",
       "scena": "pokoj",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "dzwonek-2",
+          "dzwonek-3",
+          "dzwonek-4",
+          "dzwonek-5"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -339,7 +393,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -348,9 +402,18 @@
       ]
     },
     {
-      "typ": "kwestia",
       "scena": "pokoj",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "lampki"
+        ],
+        "ukryj": [],
+        "swieci": [
+          "lampki"
+        ]
+      },
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -358,19 +421,7 @@
         }
       ],
       "poza": "celebrate",
-      "naklejka": "/przedmioty/naklejka-choinka.png",
-      "ustaw": {
-        "pokaz": [
-          "choinka-bombka-red",
-          "choinka-bombka-green",
-          "choinka-bombka-yellow",
-          "choinka-bombka-blue"
-        ],
-        "ukryj": [],
-        "swieci": [
-          "choinka"
-        ]
-      }
+      "naklejka": "/przedmioty/naklejka-choinka.png"
     }
   ]
 }

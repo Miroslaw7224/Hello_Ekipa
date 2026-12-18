@@ -13,7 +13,7 @@ Data: 2026-12-16 · Status: do zatwierdzenia · Dotyczy: [Kuchnia Mumbo](2026-12
 5. **„Czary” działają od cichego głosu.** Głośność daje bonus (więcej iskier, wyżej), ale nie jest warunkiem; nieśmiałe dziecko nie dostaje słabej reakcji.
 6. **Dobór słów:** krótkie (1–2 sylaby), bez słów brzmiących podobnie obok siebie, bez słów trudnych do wymówienia.
 7. **Czas 3–4 minuty** (6 pętli to realnie tyle; nie wydłużamy sztucznie).
-8. **Rytm zaklęcia** (decyzja użytkownika, 2026-12-16): stała krótka formuła, którą postać mówi tuż przed słowem: „Raz, dwa, trzy, powiedz: car!”. Dotyczy nowych bajek; zmiana misji świątecznej (dwie pierwsze bajki) zależy od recenzji i osobnej decyzji.
+8. **Rytm zaklęcia** (decyzja użytkownika, 2026-12-16): stała krótka formuła, którą postać mówi tuż przed słowem: „Powiedz: car!”. Dotyczy nowych bajek; zmiana misji świątecznej (dwie pierwsze bajki) zależy od recenzji i osobnej decyzji.
 9. Wiek 4–6: słowa po jednym, bez czytania, duże cele dotyku, nagroda po drugiej próbie.
 
 Ogólnie: **5–6 słów w bajce, co najmniej 3 nowe**; po angielsku pada tylko słowo do nauki ([dodatek „nauka od zera”](2026-12-16-nauka-od-zera-dodatek.md)); każde słowo ma przedmiot lub miejsce do dotknięcia (albo „czary” po powiedzeniu).
@@ -30,7 +30,7 @@ Ogólnie: **5–6 słów w bajce, co najmniej 3 nowe**; po angielsku pada tylko 
 | Brak polskiego tłumaczenia przed powtórzeniem | przyjęta: zasada 4 |
 | „Blat na podłodze” nielogiczny, pierniczki zlewają się z brązem | przyjęta: wolno stojąca stolnica, kolorowe lukry |
 | 6 pętli to 3–4 minuty | przyjęta: zasada 7, specy poprawione |
-| Sztywna fraza „Brawo! To jest X” | przyjęta częściowo: tłumaczenie + rytm zaklęcia „Raz, dwa, trzy, powiedz: X!” w nowych bajkach (zasada 8) |
+| Sztywna fraza „Brawo! To jest X” | przyjęta częściowo: tłumaczenie + rytm zaklęcia „Powiedz: X!” w nowych bajkach (zasada 8) |
 | Głośność może zniechęcić ciche dziecko | przyjęta: zasada 5 |
 | Szept w ciemności i „za nisko” mogą wystraszyć | przyjęta: dzwoneczki i podskakiwanie nad płotkiem |
 | Agresywny ogień w piecu | przyjęta: ciepły blask z iskierkami |

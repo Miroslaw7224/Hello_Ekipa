@@ -180,12 +180,23 @@ describe("Podwórko Mumbo: bombki", () => {
 });
 
 describe("Pokój Pipa: choinka", () => {
-  it("gwiazdka i dzwonek lecą na choinkę, a na końcu choinka świeci z bombkami", async () => {
+  it("na starcie stoi tylko choinka (szablon kolejności)", () => {
+    expect(stanOdKroku(pokoj, 0).widoczne).toEqual(["choinka"]);
+  });
+
+  it("w finale: prezent pod choinką, gwiazdka na czubku, 5 dzwonków i świecące lampki", async () => {
     const s = stworz(pokoj, { mikrofon: true, mowi: () => true });
     await uruchomMisje(pokoj, s.io);
-    expect(s.stan().zebrane.map((z) => z.id)).toEqual(expect.arrayContaining(["gwiazdka", "dzwonek"]));
-    expect(s.stan().widoczne).toEqual(expect.arrayContaining(["choinka-gwiazdka", "choinka-bombka-red", "choinka-bombka-blue"]));
-    expect(s.stan().swieci).toContain("choinka");
+    const w = s.stan().widoczne;
+    expect(w).toEqual(expect.arrayContaining(["choinka", "prezent-pod", "choinka-gwiazdka", "lampki", "dzwonek-1", "dzwonek-5"]));
+    expect(w.filter((id) => id.startsWith("dzwonek-"))).toHaveLength(5);
+    for (const id of ["prezent", "gwiazdka", "dzwonek"]) expect(w).not.toContain(id);
+    expect(s.stan().swieci).toContain("lampki");
+  });
+
+  it("przedmiot pojawia się dopiero w swoim kroku, a lampki po frazie końcowej", () => {
+    expect(stanOdKroku(pokoj, 3).widoczne).not.toContain("prezent"); // ustaw działa przy starcie kroku
+    expect(stanOdKroku(pokoj, 7).widoczne).not.toContain("lampki");
   });
 
   it("Merry Christmas ma polskie znaczenie przed powtórzeniem", () => {

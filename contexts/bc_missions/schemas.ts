@@ -5,13 +5,14 @@ import { nazwaPliku, sciezkaGlosuZRoli, type Jezyk } from "@/lib/audio/sciezka";
 export const POZY = ["idle", "happy", "surprised", "oops", "talk", "wave", "scan", "bored", "tasting", "celebrate"] as const;
 export const pozaSchema = z.enum(POZY);
 export const postacSchema = z.enum(["pip", "mumbo"]);
+export type Postac = z.infer<typeof postacSchema>;
 
 export const segmentSchema = z.object({ jez: z.enum(["pl", "en"]), tekst: z.string().min(1) });
 /** Wypowiedź: zwykły napis to angielski; lista segmentów miesza polski (wyjaśnienie) z angielskim (słowo do nauki). */
 export const mowaSchema = z
   .union([z.string().min(1), z.array(segmentSchema).min(1)])
   .transform((m) => (typeof m === "string" ? [{ jez: "en" as const, tekst: m }] : m));
-export const efektSchema = z.enum(["snieg", "zbierz", "skok", "podskok"]);
+export const efektSchema = z.enum(["snieg", "zbierz", "skok", "podskok", "piec", "parada", "leci", "spada", "wzlot"]);
 
 const sciezka = z.string().regex(/^\/[a-z0-9\-_/.]+$/i, "ścieżka od /public, np. /przedmioty/choinka.png");
 
@@ -20,14 +21,23 @@ export const scenaSchema = z.object({
   postac: postacSchema,
   postacX: z.number().min(0).max(100).default(20),
   postacWys: z.number().min(20).max(100).default(62),
+  /** Wiele postaci w scenie (np. Pip i Mumbo razem); bez tego pola jest jedna postać z pól wyżej. */
+  postacie: z.array(z.object({ postac: postacSchema, x: z.number().min(0).max(100), wys: z.number().min(20).max(100) })).min(1).optional(),
   snieg: z.boolean().default(false),
 });
+
+/** Postacie sceny: lista `postacie` albo jedna postać ze starego zapisu. */
+export function postacieSceny(s: z.infer<typeof scenaSchema>): { postac: Postac; x: number; wys: number }[] {
+  return s.postacie ?? [{ postac: s.postac, x: s.postacX, wys: s.postacWys }];
+}
 
 export const przedmiotSchema = z
   .object({
     scena: z.string().min(1),
-    /** Brak obrazu tylko dla strefy (niewidoczny obszar dotyku, np. śnieg na ziemi). */
+    /** Brak obrazu tylko dla strefy (niewidoczny obszar dotyku, np. śnieg na ziemi) albo dla przedmiotu zastępczego. */
     obraz: sciezka.optional(),
+    /** Przedmiot bez obrazka (dodany w Redakcji, grafika jeszcze nie powstała): gra pokazuje pole z nazwą. */
+    zastepczy: z.boolean().default(false),
     podpis: z.string().min(1),
     x: z.number().min(0).max(100),
     y: z.number().min(0).max(100),
@@ -39,9 +49,11 @@ export const przedmiotSchema = z
     cien: z.boolean().default(false),
     poczatkowo: z.boolean().default(true),
     dotykalny: z.boolean().default(true),
+    /** Własna warstwa (z-index); domyślnie wysokość y, więc ozdoby na przedmiocie wyżej na ekranie trzeba wynieść ręcznie. */
+    z: z.number().int().min(0).max(200).optional(),
   })
-  .refine((p) => (p.strefa ? p.wys !== undefined : p.obraz !== undefined), {
-    message: "przedmiot ma mieć obraz, a strefa ma mieć wysokość (wys)",
+  .refine((p) => (p.strefa ? p.wys !== undefined : p.obraz !== undefined || p.zastepczy), {
+    message: "przedmiot ma mieć obraz (albo być zastępczy), a strefa ma mieć wysokość (wys)",
   });
 
 const ustawSchema = z.object({
@@ -72,6 +84,8 @@ export const krokSchema = z.discriminatedUnion("typ", [
     pochwala: mowaSchema,
     /** Co dzieje się na ekranie, gdy dziecko powie słowo (siła zależy od głośności). */
     efekt: efektSchema.optional(),
+    /** Efekt lotu (leci, spada, wzlot) od razu po dotknięciu celu, jeszcze przed słowem dziecka; cel leci do przedmiotu „dokad”. */
+    efektOdDotyku: efektSchema.optional(),
     /** Przy efekcie „zbierz”: przedmiot, do którego leci zebrana rzecz (np. food truck); bez tego leci do licznika. */
     dokad: z.string().optional(),
     /** Zalicza każdy dotyk (wprowadzenie słowa, gdy „cel” jest wszędzie, np. śnieg). */
@@ -117,12 +131,63 @@ export type { Jezyk };
 export function tekstMowy(m: Mowa): string {
   return m.map((s) => s.tekst).join(" ");
 }
+/** Nowe położenia i szerokości przedmiotów (tryb deweloperski: przesuwanie i skalowanie ręką); klucz to id przedmiotu. */
+export const pozycjeSchema = z.record(z.string(), z.object({ x: z.number().min(0).max(100).optional(), y: z.number().min(0).max(100).optional(), szer: z.number().min(3).max(100).optional() }));
+export type Pozycje = z.infer<typeof pozycjeSchema>;
+
+/** Ciało zapisu z Redakcji: nowa lista kroków i ewentualne NOWE przedmioty (istniejące zostają jak w pliku). */
+export const edycjaSchema = z.object({
+  wersja: z.string().min(1),
+  kroki: z.array(z.unknown()).min(1),
+  przedmioty: z.record(z.string(), z.unknown()).default({}),
+});
+export type Edycja = z.infer<typeof edycjaSchema>;
+
+/** Widok misji do edycji w Redakcji: treść, wersja pliku, widoczność w każdym kroku i obecność nagrań głosu. */
+export interface WidokEdycji {
+  misja: Misja;
+  wersja: string;
+  widoczneWKroku: string[][];
+  nagrania: Record<string, boolean>;
+}
+
 export type MisjaDto = Misja;
 export type Krok = Misja["kroki"][number];
-export type Postac = z.infer<typeof postacSchema>;
 export type Poza = z.infer<typeof pozaSchema>;
 export type Przedmiot = z.infer<typeof przedmiotSchema>;
 export type Scena = z.infer<typeof scenaSchema>;
+
+/** Widoczność po „ustaw” kroku: najpierw znikają ukryte, potem dochodzą pokazane (jedno źródło dla gry i Redakcji). */
+export function zastosujUstawWidoczne(widoczne: string[], u: Krok["ustaw"]): string[] {
+  if (!u) return widoczne;
+  return [...widoczne.filter((id) => !u.ukryj.includes(id)), ...u.pokaz.filter((id) => !widoczne.includes(id))];
+}
+
+/** Trwały skutek zaliczonego kroku „znajdź i powiedz” na widoczność: zebrana rzecz znika, przeniesiona staje na miejscu docelowym. */
+export function skutekWidoczne(widoczne: string[], k: Krok): string[] {
+  if (k.typ !== "znajdz_i_powiedz") return widoczne;
+  const { cel, dokad } = k;
+  if (k.efekt === "zbierz") return widoczne.filter((id) => id !== cel);
+  const przenosi = dokad && (k.efekt === "leci" || k.efekt === "spada" || k.efekt === "wzlot" || k.efektOdDotyku);
+  return przenosi ? [...widoczne.filter((id) => id !== cel && id !== dokad), dokad] : widoczne;
+}
+
+/** Przedmioty widoczne na początku misji. */
+export function widoczneNaStarcie(m: Misja): string[] {
+  return Object.entries(m.przedmioty)
+    .filter(([, p]) => p.poczatkowo)
+    .map(([id]) => id);
+}
+
+/** Dla każdego kroku: przedmioty widoczne, gdy krok się odgrywa (po jego „ustaw”, przed jego skutkiem). */
+export function widoczneWKrokach(m: Misja): string[][] {
+  let w = widoczneNaStarcie(m);
+  return m.kroki.map((k) => {
+    const wKroku = zastosujUstawWidoczne(w, k.ustaw);
+    w = skutekWidoczne(wKroku, k);
+    return wKroku;
+  });
+}
 
 export function doDto(model: { tresc: Misja }): MisjaDto {
   return model.tresc;

@@ -61,6 +61,66 @@ export function czysc({ data, w }, x0, y0, x1, y1, prog = 0.03) {
   }
 }
 
+// Usuwa jasne ślady na krawędziach (biała obwódka, "ząbki" przy kokardach): brzegowy piksel, który jest wyraźnie jaśniejszy od koloru
+// wnętrza obok niego, uznajemy za ślad po białym tle i kasujemy (kilka przebiegów); pozostałym brzegowym pikselom wyrównujemy jasność do wnętrza.
+// Prawdziwa biel (broda, śnieżynka) zostaje, bo wnętrze obok też jest białe, więc różnicy nie ma.
+// Czy piksel to mieszanka koloru wnętrza (ref) z bielą? Wtedy „ile bieli” wychodzi podobnie w każdym kanale.
+// Połysk lub jaśniejszy element rysunku (np. złota kokarda) takiego wzoru nie ma i zostaje.
+function mieszankaZBielą(data, p, ref) {
+  const a = [];
+  for (let c = 0; c < 3; c++) {
+    const mian = 255 - ref[c];
+    if (mian < 25) continue;
+    a.push((data[p + c] - ref[c]) / mian);
+  }
+  if (a.length < 2) return false;
+  const sr = a.reduce((s, v) => s + v, 0) / a.length;
+  const rozrzut = Math.max(...a) - Math.min(...a);
+  return sr >= 0.2 && rozrzut <= 0.28;
+}
+
+export function usunSlady({ data, w, h }, { przebiegi = 3, prog = 28 } = {}) {
+  const jas = (p) => 0.299 * data[p] + 0.587 * data[p + 1] + 0.114 * data[p + 2];
+  const przezr = (i) => data[i * 4 + 3] < 40;
+  for (let pass = 0; pass < przebiegi; pass++) {
+    // odległość od przezroczystości: 1 = brzeg, ≥3 = wnętrze
+    const dist = new Uint8Array(w * h).fill(255);
+    const kol = [];
+    for (let i = 0; i < w * h; i++) if (przezr(i)) { dist[i] = 0; kol.push(i); }
+    for (let k = 0; k < kol.length; k++) {
+      const i = kol[k]; if (dist[i] >= 3) continue;
+      const x = i % w, y = (i - x) / w;
+      for (const [nx, ny] of [[x - 1, y], [x + 1, y], [x, y - 1], [x, y + 1]]) {
+        if (nx < 0 || ny < 0 || nx >= w || ny >= h) continue;
+        const ni = ny * w + nx;
+        if (dist[ni] === 255) { dist[ni] = dist[i] + 1; kol.push(ni); }
+      }
+    }
+    const kasuj = [];
+    const wyrownaj = [];
+    for (let i = 0; i < w * h; i++) {
+      if (dist[i] !== 1 && dist[i] !== 2) continue;
+      const x = i % w, y = (i - x) / w;
+      let r = 0, g = 0, b = 0, n = 0;
+      for (let dy = -5; dy <= 5; dy++) for (let dx = -5; dx <= 5; dx++) {
+        const nx = x + dx, ny = y + dy;
+        if (nx < 0 || ny < 0 || nx >= w || ny >= h) continue;
+        const ni = ny * w + nx;
+        if (dist[ni] >= 3 && dist[ni] !== 255 && !przezr(ni)) { r += data[ni * 4]; g += data[ni * 4 + 1]; b += data[ni * 4 + 2]; n++; }
+      }
+      if (n < 6) continue;
+      const ref = [r / n, g / n, b / n];
+      const refJas = 0.299 * ref[0] + 0.587 * ref[1] + 0.114 * ref[2];
+      const roznica = jas(i * 4) - refJas;
+      if (roznica > prog && mieszankaZBielą(data, i * 4, ref)) kasuj.push(i);
+      else if (roznica > 10 && dist[i] === 1) wyrownaj.push([i, ref]);
+    }
+    for (const i of kasuj) data[i * 4 + 3] = 0;
+    for (const [i, ref] of wyrownaj) { for (let c = 0; c < 3; c++) data[i * 4 + c] = Math.round((data[i * 4 + c] + ref[c]) / 2); }
+    if (!kasuj.length) break;
+  }
+}
+
 export function bbox({ data, w }, x0, y0, x1, y1) {
   let minX = x1, minY = y1, maxX = x0, maxY = y0;
   for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) {

@@ -1,10 +1,14 @@
 import { sciezkaGlosuZRoli, type Jezyk } from "./sciezka";
+import { granicaMowy } from "./ciszaBrzegowa";
 import { stworzDetektor, type DetektorGlosu } from "./detektorGlosu";
 import { oknoSluchania, type WynikOkna } from "./oknoSluchania";
 import { wczytajProg } from "./prog";
 
 type Rola = "pip" | "mumbo";
 type AC = typeof AudioContext;
+
+/** Wołane, gdy zaczyna się głos jednego segmentu; `startMs` = ile ciszy z początku nagrania pominięto. */
+export type NaSegment = (seg: { rola: Rola; jez: Jezyk; tekst: string }, startMs: number) => void;
 
 export interface OpcjeDzwieku {
   /** Tryb testów: kwestie kończą się od razu, okna słuchania są krótkie. */
@@ -23,15 +27,25 @@ export class Dzwiek {
   private zrodlo: AudioBufferSourceNode | null = null;
   readonly detektor: DetektorGlosu;
   mikrofonDziala = false;
+  /** Przycisk głośnika: bez dźwięku efektów i głosu (tekst bajki dalej płynie swoim tempem). */
+  cisza = false;
+  /** Rośnie przy każdym zatrzymaniu: przerwana wypowiedź nie mówi dalszych segmentów. */
+  private generacja = 0;
 
   constructor(private readonly opcje: OpcjeDzwieku = {}) {
-    this.detektor = stworzDetektor({ prog: wczytajProg(typeof localStorage === "undefined" ? null : localStorage) });
+    this.detektor = stworzDetektor({
+      prog: wczytajProg(
+        typeof localStorage === "undefined" ? null : localStorage,
+      ),
+    });
   }
 
   /** Wołać synchronicznie z dotyku ▶ (Safari): dźwięk i mikrofon w jednym geście. */
   start(): Promise<void> {
     if (!this.ctx) {
-      const Konstruktor: AC = window.AudioContext ?? (window as unknown as { webkitAudioContext: AC }).webkitAudioContext;
+      const Konstruktor: AC =
+        window.AudioContext ??
+        (window as unknown as { webkitAudioContext: AC }).webkitAudioContext;
       this.ctx = new Konstruktor();
       this.odblokujDzwiek(this.ctx);
       document.addEventListener("visibilitychange", () => {
@@ -59,7 +73,11 @@ export class Dzwiek {
     if (!navigator.mediaDevices?.getUserMedia) return;
     try {
       this.strumien = await navigator.mediaDevices.getUserMedia({
-        audio: { autoGainControl: false, echoCancellation: true, noiseSuppression: true },
+        audio: {
+          autoGainControl: false,
+          echoCancellation: true,
+          noiseSuppression: true,
+        },
       });
       const zrodlo = this.ctx.createMediaStreamSource(this.strumien);
       this.analyser = this.ctx.createAnalyser();
@@ -113,8 +131,15 @@ export class Dzwiek {
   /** Krótkie dźwięki efektów syntezowane w locie (bez plików): pop przy dotyku, ding przy nagrodzie, magia przy czarach. */
   efekt(nazwa: "pop" | "ding" | "magia"): void {
     const ctx = this.ctx;
-    if (!ctx || this.opcje.szybko) return;
-    const ton = (od: number, do_: number, start: number, czas: number, typ: OscillatorType, glosnosc: number) => {
+    if (!ctx || this.opcje.szybko || this.cisza) return;
+    const ton = (
+      od: number,
+      do_: number,
+      start: number,
+      czas: number,
+      typ: OscillatorType,
+      glosnosc: number,
+    ) => {
       const o = ctx.createOscillator();
       const g = ctx.createGain();
       const t0 = ctx.currentTime + start;
@@ -137,6 +162,7 @@ export class Dzwiek {
   }
 
   zatrzymaj(): void {
+    this.generacja++;
     try {
       this.zrodlo?.stop();
     } catch {
@@ -146,12 +172,20 @@ export class Dzwiek {
   }
 
   /** Mówi wypowiedź segment po segmencie (polski i angielski mogą się przeplatać). */
-  async mow(rola: Rola, mowa: { jez: Jezyk; tekst: string }[]): Promise<void> {
+  async mow(rola: Rola, mowa: { jez: Jezyk; tekst: string }[], naSegment?: NaSegment): Promise<void> {
     if (this.opcje.szybko) return new Promise((r) => setTimeout(r, 30));
-    for (const seg of mowa) await this.mowSegment(rola, seg.jez, seg.tekst);
+    if (this.cisza) {
+      const znaki = mowa.reduce((s, seg) => s + seg.tekst.length, 0);
+      return new Promise((r) => setTimeout(r, 600 + znaki * 45));
+    }
+    const g = this.generacja;
+    for (const seg of mowa) {
+      if (g !== this.generacja) return;
+      await this.mowSegment(rola, seg.jez, seg.tekst, naSegment);
+    }
   }
 
-  private mowSegment(rola: Rola, jez: Jezyk, tekst: string): Promise<void> {
+  private mowSegment(rola: Rola, jez: Jezyk, tekst: string, naSegment?: NaSegment): Promise<void> {
     return new Promise<void>((resolve) => {
       let koniec = false;
       let zegar: ReturnType<typeof setTimeout> | undefined;
@@ -166,11 +200,18 @@ export class Dzwiek {
         zegar = setTimeout(fin, ms);
       };
       ustawZegar(2500 + tekst.length * 110);
-      this.graj(rola, jez, tekst, fin, ustawZegar).catch(fin);
+      this.graj(rola, jez, tekst, fin, ustawZegar, naSegment).catch(fin);
     });
   }
 
-  private async graj(rola: Rola, jez: Jezyk, tekst: string, fin: () => void, ustawZegar: (ms: number) => void): Promise<void> {
+  private async graj(
+    rola: Rola,
+    jez: Jezyk,
+    tekst: string,
+    fin: () => void,
+    ustawZegar: (ms: number) => void,
+    naSegment?: NaSegment,
+  ): Promise<void> {
     const buf = await this.pobierzMp3(sciezkaGlosuZRoli(rola, tekst, jez));
     if (buf && this.ctx) {
       const zrodlo = this.ctx.createBufferSource();
@@ -178,10 +219,13 @@ export class Dzwiek {
       zrodlo.connect(this.ctx.destination);
       zrodlo.onended = fin;
       this.zrodlo = zrodlo;
-      ustawZegar(buf.duration * 1000 + 800);
-      zrodlo.start(0);
+      const g = granicaMowy(Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i)), buf.sampleRate);
+      ustawZegar((g.do - g.od) * 1000 + 800);
+      zrodlo.start(0, g.od, g.do - g.od);
+      naSegment?.({ rola, jez, tekst }, g.od * 1000);
       return;
     }
+    naSegment?.({ rola, jez, tekst }, 0);
     this.syntezator(rola, jez, tekst, fin);
   }
 
@@ -189,21 +233,29 @@ export class Dzwiek {
     if (!this.ctx) return null;
     try {
       const odp = await fetch(url);
-      if (!odp.ok || !(odp.headers.get("content-type") ?? "").includes("audio")) return null;
+      if (!odp.ok || !(odp.headers.get("content-type") ?? "").includes("audio"))
+        return null;
       return await this.ctx.decodeAudioData(await odp.arrayBuffer());
     } catch {
       return null;
     }
   }
 
-  private syntezator(rola: Rola, jez: Jezyk, tekst: string, fin: () => void): void {
+  private syntezator(
+    rola: Rola,
+    jez: Jezyk,
+    tekst: string,
+    fin: () => void,
+  ): void {
     if (!("speechSynthesis" in window)) return;
     const u = new SpeechSynthesisUtterance(tekst);
     const jezyk = jez === "pl" ? "pl-PL" : "en-US";
     u.lang = jezyk;
     u.pitch = rola === "pip" ? 1.4 : 0.7;
     u.rate = rola === "pip" ? 0.95 : 0.85;
-    const glos = window.speechSynthesis.getVoices().find((g) => g.lang.replace("_", "-").startsWith(jezyk));
+    const glos = window.speechSynthesis
+      .getVoices()
+      .find((g) => g.lang.replace("_", "-").startsWith(jezyk));
     if (glos) u.voice = glos;
     u.onend = fin;
     u.onerror = fin;

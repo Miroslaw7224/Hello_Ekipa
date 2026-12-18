@@ -1,6 +1,6 @@
-import { BladMisji, wczytajPlikMisji } from "./repositories";
+import { BladMisji, sprawdzNagrania, wczytajPlikMisji, wczytajWersje, zapiszKrokiPliku, zapiszPozycjePliku } from "./repositories";
 import type { MisjaZPliku } from "./models";
-import type { Misja } from "./schemas";
+import { postacieSceny, widoczneWKrokach, type Edycja, type Misja, type Pozycje, type WidokEdycji } from "./schemas";
 
 /** Sprawdza spójność odwołań (sceny, przedmioty, cele), której nie widzi sam schemat. */
 export function sprawdzMisje(m: Misja): string[] {
@@ -14,7 +14,7 @@ export function sprawdzMisje(m: Misja): string[] {
   m.kroki.forEach((k, i) => {
     const nr = `krok ${i + 1}`;
     if (!m.sceny[k.scena]) bledy.push(`${nr}: nie ma sceny "${k.scena}"`);
-    else if (m.sceny[k.scena].postac !== k.postac) bledy.push(`${nr}: w scenie "${k.scena}" mówi inna postać`);
+    else if (!postacieSceny(m.sceny[k.scena]).some((p) => p.postac === k.postac)) bledy.push(`${nr}: w scenie "${k.scena}" nie ma postaci "${k.postac}"`);
     for (const id of [...(k.ustaw?.pokaz ?? []), ...(k.ustaw?.ukryj ?? []), ...(k.ustaw?.swieci ?? [])]) sprawdzId(id, nr);
     if (k.typ === "znajdz_i_powiedz") {
       sprawdzId(k.cel, nr);
@@ -26,6 +26,13 @@ export function sprawdzMisje(m: Misja): string[] {
         if (m.przedmioty[k.dokad] && m.przedmioty[k.dokad].scena !== k.scena) bledy.push(`${nr}: "dokad" jest w innej scenie`);
       }
     }
+  });
+  // cel kroku musi być widoczny w tym kroku (inaczej bajka wisi w nieskończoność); strefy są zawsze „widoczne”
+  const widoczne = widoczneWKrokach(m);
+  m.kroki.forEach((k, i) => {
+    if (k.typ !== "znajdz_i_powiedz") return;
+    const cel = m.przedmioty[k.cel];
+    if (cel && !cel.strefa && !widoczne[i].includes(k.cel)) bledy.push(`krok ${i + 1}: cel "${k.cel}" nie jest widoczny w tym kroku`);
   });
   return bledy;
 }
@@ -41,4 +48,24 @@ export async function wczytajMisje(id: string): Promise<MisjaZPliku> {
 /** Ile razy dziecko ma coś powiedzieć w misji (miara z specu: co najmniej 15). */
 export function liczbaWypowiedzi(m: Misja): number {
   return m.kroki.filter((k) => k.typ !== "kwestia").length;
+}
+
+/** Zapis położeń przedmiotów z trybu deweloperskiego; na produkcji zablokowany. */
+export async function zapiszPozycje(id: string, pozycje: Pozycje): Promise<MisjaZPliku> {
+  if (process.env.NODE_ENV === "production") throw new BladMisji("Zapis pozycji działa tylko w trybie deweloperskim", 403);
+  await zapiszPozycjePliku(id, pozycje);
+  return wczytajMisje(id);
+}
+
+export async function pobierzEdycje(id: string): Promise<WidokEdycji> {
+  const misja = await wczytajMisje(id);
+  const wersja = await wczytajWersje(id);
+  return { misja: misja.tresc, wersja, widoczneWKroku: widoczneWKrokach(misja.tresc), nagrania: sprawdzNagrania(misja.tresc) };
+}
+
+/** Zapis z Redakcji (tylko tryb deweloperski): podmienia kroki i dopisuje nowe przedmioty, a potem czyta plik z powrotem. */
+export async function zapiszEdycje(id: string, e: Edycja): Promise<WidokEdycji> {
+  if (process.env.NODE_ENV === "production") throw new BladMisji("Edycja z Redakcji działa tylko w trybie deweloperskim", 403);
+  await zapiszKrokiPliku(id, e.wersja, e.kroki, e.przedmioty, sprawdzMisje);
+  return pobierzEdycje(id);
 }

@@ -5,7 +5,7 @@ import { wczytajMisje, sprawdzMisje } from "@/contexts/bc_missions/services";
 import { misjaSchema, nazwaGlosu } from "@/contexts/bc_missions/schemas";
 import { nazwaPliku } from "@/lib/audio/sciezka";
 
-const MISJE = ["bajka-pokoj", "bajka-podworko"];
+const MISJE = ["bajka-pokoj", "bajka-podworko", "bajka-kuchnia", "bajka-sanie"];
 
 describe.each(MISJE)("misja %s", (id) => {
   it("wczytuje się i jest spójna", async () => {

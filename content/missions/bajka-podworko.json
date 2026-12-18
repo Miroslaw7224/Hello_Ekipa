@@ -1,6 +1,6 @@
 {
   "id": "bajka-podworko",
-  "tytul": "Podwórko z Mumbo",
+  "tytul": "Zaginione bombki Mumbo",
   "sceny": {
     "podworko": {
       "tlo": "/tla/podworko.jpg",
@@ -18,6 +18,7 @@
       "x": 50,
       "y": 80,
       "szer": 7,
+      "poczatkowo": false,
       "cien": true
     },
     "bombka-green": {
@@ -27,6 +28,7 @@
       "x": 61,
       "y": 87,
       "szer": 5.7,
+      "poczatkowo": false,
       "cien": true
     },
     "bombka-yellow": {
@@ -36,6 +38,7 @@
       "x": 71,
       "y": 79,
       "szer": 7,
+      "poczatkowo": false,
       "cien": true
     },
     "bombka-blue": {
@@ -45,6 +48,7 @@
       "x": 83,
       "y": 86,
       "szer": 7,
+      "poczatkowo": false,
       "cien": true
     },
     "wiewiorka": {
@@ -55,7 +59,7 @@
       "y": 71,
       "szer": 13,
       "poczatkowo": false,
-      "dotykalny": true,
+      "dotykalny": false,
       "cien": true
     },
     "snieg-ziemia": {
@@ -116,28 +120,28 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "podworko",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
           "tekst": "Cześć! Jestem Mumbo! Zobacz, małe ślady na śniegu!"
         }
       ],
-      "poza": "wave",
+      "poza": "wave"
+    },
+    {
+      "scena": "podworko",
+      "postac": "mumbo",
       "ustaw": {
         "pokaz": [
           "wiewiorka"
         ],
         "ukryj": [],
         "swieci": []
-      }
-    },
-    {
+      },
       "typ": "kwestia",
-      "scena": "podworko",
-      "postac": "mumbo",
       "mowa": [
         {
           "jez": "pl",
@@ -147,9 +151,9 @@
       "poza": "surprised"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -172,7 +176,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -183,13 +187,20 @@
       "dowolnyDotyk": true
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "bombka-red"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż czerwoną bombkę!"
+          "tekst": "Pomożesz mi odnaleźć bombki? Widzisz gdzieś czerwoną bombkę?"
         }
       ],
       "cel": "bombka-red",
@@ -208,7 +219,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -218,9 +229,16 @@
       "efekt": "zbierz"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "bombka-green"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -243,7 +261,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -253,9 +271,16 @@
       "efekt": "zbierz"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "bombka-yellow"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -278,7 +303,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -288,9 +313,16 @@
       "efekt": "zbierz"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "podworko",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "bombka-blue"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -313,7 +345,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, powiedz:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -323,9 +355,9 @@
       "efekt": "zbierz"
     },
     {
-      "typ": "kwestia",
       "scena": "podworko",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",

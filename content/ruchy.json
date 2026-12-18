@@ -1,0 +1,370 @@
+{
+ "mumbo/blue": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/cookie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/green": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-brawo": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-czerwony": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-niebieski": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-zielony": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 1060,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-kolor-zolty": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-pierniczek": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 2180,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-snieg": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-czesc-jestem-mumbo-zobacz-male-slady-na-sniegu": [
+  {
+   "od": 0,
+   "klip": "wave"
+  },
+  {
+   "od": 1970,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-dobra-proba": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-hurra": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-hurra-wszystkie-bombki-wrocily-wiewiorka-macha-nam-ogonkiem-": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 3560,
+   "klip": "talk"
+  },
+  {
+   "od": 6040,
+   "klip": "celebrate"
+  }
+ ],
+ "mumbo/pl-och-psotna-wiewiorka-bawila-sie-naszymi-bombkami-i-porozrzuc": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-pokaz-czerwona-bombke": [
+  {
+   "od": 0,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-pokaz-niebieska-bombke": [
+  {
+   "od": 0,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-pokaz-zielona-bombke": [
+  {
+   "od": 0,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-pokaz-zolta-bombke": [
+  {
+   "od": 0,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-sprobujmy-jeszcze-raz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-super": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-swietnie": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-zimno-pokaz-gdzie-jest-snieg": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1520,
+   "klip": "point"
+  }
+ ],
+ "mumbo/red": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/snow": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/yellow": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/bell": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/gift": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/merry-christmas": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-brawo": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-brawo-to-jest-choinka": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 960,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-brawo-to-jest-dzwonek": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 1000,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-brawo-to-jest-gwiazdka": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-brawo-to-jest-prezent": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 1000,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-cos-sie-blyszczy-pokaz-gwiazdke": [
+  {
+   "od": 0,
+   "klip": "surprised"
+  },
+  {
+   "od": 2230,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-czesc-jestem-pip": [
+  {
+   "od": 0,
+   "klip": "wave"
+  },
+  {
+   "od": 1200,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-dobra-proba": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-hurra": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-jutro-wigilia-a-nasza-choinka-jest-jeszcze-ciemna-rozswietli": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 4420,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-patrz-choinka-swieci-dziekuje-za-pomoc-oto-twoja-naklejka": [
+  {
+   "od": 0,
+   "klip": "point"
+  },
+  {
+   "od": 2860,
+   "klip": "celebrate"
+  }
+ ],
+ "pip/pl-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-pokaz-gdzie-jest-choinka": [
+  {
+   "od": 0,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-pokaz-prezent": [
+  {
+   "od": 0,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-slysze-dzwoneczek-pokaz-dzwonek": [
+  {
+   "od": 0,
+   "klip": "listen"
+  },
+  {
+   "od": 2260,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-sprobujmy-jeszcze-raz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-super": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-swietnie": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-wesolych-swiat-po-angielsku-to": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/star": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ]
+}

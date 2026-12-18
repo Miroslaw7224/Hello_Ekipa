@@ -1,0 +1,442 @@
+{
+  "id": "bajka-kuchnia",
+  "tytul": "Piernikowe pojazdy Mumbo",
+  "sceny": {
+    "kuchnia": {
+      "tlo": "/tla/kuchnia.jpg",
+      "postac": "mumbo",
+      "postacX": 22,
+      "postacWys": 62,
+      "snieg": false
+    }
+  },
+  "przedmioty": {
+    "stolnica": {
+      "scena": "kuchnia",
+      "obraz": "/przedmioty/stolnica.png",
+      "podpis": "stół z ciastem",
+      "x": 54,
+      "y": 74,
+      "szer": 28,
+      "dotykalny": false
+    },
+    "pierniczek-auto": {
+      "scena": "kuchnia",
+      "obraz": "/przedmioty/pierniczek-auto.png",
+      "podpis": "pierniczek",
+      "x": 34,
+      "y": 90,
+      "szer": 10,
+      "poczatkowo": false,
+      "cien": false
+    },
+    "pierniczek-pociag": {
+      "scena": "kuchnia",
+      "obraz": "/przedmioty/pierniczek-pociag.png",
+      "podpis": "pierniczek",
+      "x": 44.5,
+      "y": 90,
+      "szer": 10,
+      "poczatkowo": false,
+      "cien": false
+    },
+    "pierniczek-lodka": {
+      "scena": "kuchnia",
+      "obraz": "/przedmioty/pierniczek-lodka.png",
+      "podpis": "pierniczek",
+      "x": 55,
+      "y": 90,
+      "szer": 10,
+      "poczatkowo": false,
+      "cien": false
+    },
+    "pierniczek-samolot": {
+      "scena": "kuchnia",
+      "obraz": "/przedmioty/pierniczek-samolot.png",
+      "podpis": "pierniczek",
+      "x": 65.5,
+      "y": 90,
+      "szer": 10,
+      "poczatkowo": false,
+      "cien": false
+    },
+    "pierniczek-autobus": {
+      "scena": "kuchnia",
+      "obraz": "/przedmioty/pierniczek-autobus.png",
+      "podpis": "pierniczek",
+      "x": 76,
+      "y": 90,
+      "szer": 10,
+      "poczatkowo": false,
+      "cien": false
+    },
+    "piec": {
+      "scena": "kuchnia",
+      "podpis": "piec",
+      "x": 81,
+      "y": 55,
+      "szer": 18,
+      "wys": 28,
+      "strefa": true,
+      "dotykalny": false
+    },
+    "pierniczek": {
+      "scena": "kuchnia",
+      "obraz": "/przedmioty/pierniczek.png",
+      "podpis": "pierniczek ludzik",
+      "x": 72,
+      "y": 76,
+      "szer": 10,
+      "poczatkowo": false,
+      "cien": true
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cześć! Jestem Mumbo! Witaj w mojej kuchni!"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Za chwilę przyjdą goście! Upieczemy pierniczki, które jeżdżą i latają!"
+        }
+      ]
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-auto"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pierwszy pierniczek, wygląda jak auto! Widzisz go?"
+        }
+      ],
+      "cel": "pierniczek-auto",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest auto."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "car"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "car!"
+        }
+      ],
+      "efekt": "piec"
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-pociag"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Drugi pierniczek to pociąg, gdzie on jest?"
+        }
+      ],
+      "cel": "pierniczek-pociag",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! Tu jest pociąg."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "train"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "train!"
+        }
+      ],
+      "efekt": "piec"
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-lodka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż pierniczek, który wygląda jak łódka!"
+        }
+      ],
+      "cel": "pierniczek-lodka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest łódka."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "boat"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "boat!"
+        }
+      ],
+      "efekt": "piec"
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-samolot"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż pierniczek, który wygląda jak samolot!"
+        }
+      ],
+      "cel": "pierniczek-samolot",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest samolot."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "plane"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "plane!"
+        }
+      ],
+      "efekt": "piec"
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek-autobus"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Został nam ostatni pierniczek, który wygląda jak autobus!"
+        }
+      ],
+      "cel": "pierniczek-autobus",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest autobus."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "bus"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "bus!"
+        }
+      ],
+      "efekt": "piec"
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "pierniczek"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Wszystkie pierniczki są upieczone! Zobacz, jak jadą w paradzie!"
+        }
+      ],
+      "poza": "celebrate"
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Mam ochotę na pierniczka! Ojej, jeden ucieka! Złap go!"
+        }
+      ],
+      "cel": "pierniczek",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo! To jest pierniczek."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "cookie"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "cookie!"
+        }
+      ],
+      "efekt": "parada"
+    },
+    {
+      "scena": "kuchnia",
+      "postac": "mumbo",
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Hurra! Goście mogą przychodzić. Oto Twoja naklejka!"
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-pierniczki.png"
+    }
+  ]
+}
