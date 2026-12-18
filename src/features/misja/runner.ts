@@ -1,4 +1,5 @@
-import { slowoKroku, type Efekt, type Krok, type Misja, type Mowa, type Postac, type Poza } from "@/contexts/bc_missions/schemas";
+import type { Wpis } from "@/lib/ruchy/dobierzRuchy";
+import { skutekWidoczne, slowoKroku, widoczneNaStarcie, zastosujUstawWidoczne, type Efekt, type Krok, type Misja, type Mowa, type Postac, type Poza } from "@/contexts/bc_missions/schemas";
 
 export const BEZCZYNNOSC_MS = 7000;
 export const OKNO_SLUCHANIA_MS = 4000;
@@ -9,6 +10,8 @@ export interface Stan {
   scena: string;
   poza: Partial<Record<Postac, Poza>>;
   mowi: Postac | null;
+  /** Harmonogram klipów mówiącej postaci dla bieżącego segmentu głosu; n rośnie z każdym segmentem. */
+  ruchy: { n: number; plan: Wpis[] | null; startMs: number } | null;
   widoczne: string[];
   swieci: string[];
   mruga: string | null;
@@ -49,9 +52,8 @@ export function stanPoczatkowy(m: Misja): Stan {
     scena: pierwsza,
     poza: {},
     mowi: null,
-    widoczne: Object.entries(m.przedmioty)
-      .filter(([, p]) => p.poczatkowo)
-      .map(([id]) => id),
+    ruchy: null,
+    widoczne: widoczneNaStarcie(m),
     swieci: [],
     mruga: null,
     slucha: false,
@@ -71,7 +73,7 @@ function ustawNa(s: Stan, k: Krok): Partial<Stan> {
   const u = k.ustaw;
   if (!u) return {};
   return {
-    widoczne: [...s.widoczne.filter((id) => !u.ukryj.includes(id)), ...u.pokaz.filter((id) => !s.widoczne.includes(id))],
+    widoczne: zastosujUstawWidoczne(s.widoczne, u),
     swieci: [...new Set([...s.swieci, ...u.swieci])],
   };
 }
@@ -83,11 +85,8 @@ function zastosujUstaw(io: Io, k: Krok) {
 /** Trwały skutek zaliczonego kroku „znajdź i powiedz”: zebrany przedmiot znika, przeniesiony staje na miejscu docelowym (to, co normalnie robi nagroda po animacji). */
 function skutekKroku(s: Stan, k: Krok): Partial<Stan> {
   if (k.typ !== "znajdz_i_powiedz") return {};
-  const { cel, dokad } = k;
-  if (k.efekt === "zbierz") return { widoczne: s.widoczne.filter((id) => id !== cel), zebrane: [...s.zebrane, { id: cel, dokad }] };
-  const przenosi = dokad && (k.efekt === "leci" || k.efekt === "spada" || k.efekt === "wzlot" || k.efektOdDotyku);
-  if (przenosi) return { widoczne: [...s.widoczne.filter((id) => id !== cel && id !== dokad), dokad] };
-  return {};
+  const widoczne = skutekWidoczne(s.widoczne, k);
+  return k.efekt === "zbierz" ? { widoczne, zebrane: [...s.zebrane, { id: k.cel, dokad: k.dokad }] } : { widoczne };
 }
 
 /** Stan sceny tak, jakby kroki przed `od` już się odbyły (start od wybranej planszy). */
@@ -154,8 +153,10 @@ async function petlaMowy(io: Io, m: Misja, k: Krok, licznik: { n: number }) {
   if (!io.mikrofon()) {
     await io.pauza(PAUZA_PO_KWESTII_MS);
     io.stan({ slucha: true });
+    ustawPoze(io, k.postac, "scan");
     await io.sluchaj(OKNO_BEZ_MIKROFONU_MS);
     io.stan({ slucha: false });
+    ustawPoze(io, k.postac, "idle");
     await nagroda(io, m, k, false, licznik);
     return;
   }
@@ -163,9 +164,11 @@ async function petlaMowy(io: Io, m: Misja, k: Krok, licznik: { n: number }) {
     if (io.przerwano()) return;
     await io.pauza(PAUZA_PO_KWESTII_MS);
     io.stan({ slucha: true });
+    ustawPoze(io, k.postac, "scan");
     io.zdarzenie?.("okno");
     const wynik = await io.sluchaj(OKNO_SLUCHANIA_MS);
     io.stan({ slucha: false });
+    ustawPoze(io, k.postac, "idle");
     if (wynik.uslyszano) return nagroda(io, m, k, true, licznik, wynik.sila);
     if (proba === 1) {
       ustawPoze(io, k.postac, "oops");

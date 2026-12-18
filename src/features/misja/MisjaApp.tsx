@@ -2,6 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Misja } from "@/contexts/bc_missions/schemas";
 import { Dzwiek } from "@/lib/audio/dzwiek";
+import { planDla } from "@/lib/ruchy/dobierzRuchy";
+import ruchy from "@/content/ruchy.json";
 import { PanelMikrofonu } from "./PanelMikrofonu";
 import { Scena } from "./Scena";
 import { Obraz } from "./Obraz";
@@ -200,7 +202,9 @@ export function MisjaApp({
       mow: async (postac, mowa) => {
         if (!aktualny()) return;
         setStan((s) => ({ ...s, mowi: postac }));
-        await d.mow(postac, mowa);
+        await d.mow(postac, mowa, (seg, startMs) => {
+          if (aktualny()) setStan((s) => ({ ...s, ruchy: { n: (s.ruchy?.n ?? 0) + 1, plan: planDla(ruchy, seg.rola, seg.jez, seg.tekst), startMs } }));
+        });
         if (aktualny()) setStan((s) => ({ ...s, mowi: null }));
       },
       stan: (z) => {

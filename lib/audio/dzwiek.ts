@@ -7,6 +7,9 @@ import { wczytajProg } from "./prog";
 type Rola = "pip" | "mumbo";
 type AC = typeof AudioContext;
 
+/** Wołane, gdy zaczyna się głos jednego segmentu; `startMs` = ile ciszy z początku nagrania pominięto. */
+export type NaSegment = (seg: { rola: Rola; jez: Jezyk; tekst: string }, startMs: number) => void;
+
 export interface OpcjeDzwieku {
   /** Tryb testów: kwestie kończą się od razu, okna słuchania są krótkie. */
   szybko?: boolean;
@@ -169,7 +172,7 @@ export class Dzwiek {
   }
 
   /** Mówi wypowiedź segment po segmencie (polski i angielski mogą się przeplatać). */
-  async mow(rola: Rola, mowa: { jez: Jezyk; tekst: string }[]): Promise<void> {
+  async mow(rola: Rola, mowa: { jez: Jezyk; tekst: string }[], naSegment?: NaSegment): Promise<void> {
     if (this.opcje.szybko) return new Promise((r) => setTimeout(r, 30));
     if (this.cisza) {
       const znaki = mowa.reduce((s, seg) => s + seg.tekst.length, 0);
@@ -178,11 +181,11 @@ export class Dzwiek {
     const g = this.generacja;
     for (const seg of mowa) {
       if (g !== this.generacja) return;
-      await this.mowSegment(rola, seg.jez, seg.tekst);
+      await this.mowSegment(rola, seg.jez, seg.tekst, naSegment);
     }
   }
 
-  private mowSegment(rola: Rola, jez: Jezyk, tekst: string): Promise<void> {
+  private mowSegment(rola: Rola, jez: Jezyk, tekst: string, naSegment?: NaSegment): Promise<void> {
     return new Promise<void>((resolve) => {
       let koniec = false;
       let zegar: ReturnType<typeof setTimeout> | undefined;
@@ -197,7 +200,7 @@ export class Dzwiek {
         zegar = setTimeout(fin, ms);
       };
       ustawZegar(2500 + tekst.length * 110);
-      this.graj(rola, jez, tekst, fin, ustawZegar).catch(fin);
+      this.graj(rola, jez, tekst, fin, ustawZegar, naSegment).catch(fin);
     });
   }
 
@@ -207,6 +210,7 @@ export class Dzwiek {
     tekst: string,
     fin: () => void,
     ustawZegar: (ms: number) => void,
+    naSegment?: NaSegment,
   ): Promise<void> {
     const buf = await this.pobierzMp3(sciezkaGlosuZRoli(rola, tekst, jez));
     if (buf && this.ctx) {
@@ -218,8 +222,10 @@ export class Dzwiek {
       const g = granicaMowy(Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i)), buf.sampleRate);
       ustawZegar((g.do - g.od) * 1000 + 800);
       zrodlo.start(0, g.od, g.do - g.od);
+      naSegment?.({ rola, jez, tekst }, g.od * 1000);
       return;
     }
+    naSegment?.({ rola, jez, tekst }, 0);
     this.syntezator(rola, jez, tekst, fin);
   }
 

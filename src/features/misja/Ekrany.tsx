@@ -86,8 +86,8 @@ export function EkranGlowny({ naGraj, bajki, ukonczone, cisza, przelaczCisze, ot
   return (
     <div className="ramka" data-testid="ekran-glowny" style={{ background: "url(/tla/glowna.jpg) center / cover" }}>
       <div style={{ position: "absolute", inset: 0 }}>
-        <Postac postac="pip" poza="wave" mowi={false} x={17} wys={64} />
-        <Postac postac="mumbo" poza="wave" mowi={false} x={83} wys={60} />
+        <Postac postac="pip" poza="wave" mowi={false} ruchy={null} x={17} wys={64} />
+        <Postac postac="mumbo" poza="wave" mowi={false} ruchy={null} x={83} wys={60} />
       </div>
       <GwiazdkaPostepu bajki={bajki} ukonczone={ukonczone} />
       <Klodka otworz={otworzRodzica} />

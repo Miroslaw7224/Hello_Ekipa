@@ -259,6 +259,11 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
                   <div style={{ position: "absolute", left: "8%", right: "8%", bottom: "-4%", height: "16%", borderRadius: "50%", background: "radial-gradient(ellipse, rgba(10,20,50,0.55), rgba(10,20,50,0) 70%)" }} />
                 )}
                 {p.obraz && <Obraz src={p.obraz} alt={p.podpis} />}
+                {!p.obraz && p.zastepczy && (
+                  <div data-testid={"zastepczy-" + id} style={{ width: "100%", aspectRatio: "1", border: "0.5vmin dashed #fff", borderRadius: "12%", background: "rgba(255,255,255,0.25)", color: "#fff", fontWeight: 700, fontSize: "min(2.6vw, 3.4dvh)", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", padding: "6%", textShadow: "0 1px 3px rgba(0,0,0,0.7)" }}>
+                    {p.podpis}
+                  </div>
+                )}
                 {edycja && (
                   <div
                     data-testid={"uchwyt-" + id}
@@ -271,7 +276,7 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
           );
         })}
         {postacieSceny(scena).map((p) => (
-          <Postac key={stan.scena + p.postac} postac={p.postac} poza={stan.poza[p.postac] ?? "idle"} mowi={stan.mowi === p.postac} x={p.x} wys={p.wys} />
+          <Postac key={stan.scena + p.postac} postac={p.postac} poza={stan.poza[p.postac] ?? "idle"} mowi={stan.mowi === p.postac} ruchy={stan.mowi === p.postac ? stan.ruchy : null} x={p.x} wys={p.wys} />
         ))}
         {stan.iskry && misja.przedmioty[stan.iskry.id]?.scena === stan.scena && (
           <Iskry key={"iskry" + stan.iskry.n} x={misja.przedmioty[stan.iskry.id].x} y={misja.przedmioty[stan.iskry.id].y} />
