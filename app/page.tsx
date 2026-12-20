@@ -14,5 +14,5 @@ export default async function Strona({
     BAJKI.map(async (id) => doDto(await wczytajMisje(id))),
   );
   const { szybko } = await searchParams;
-  return <MisjaApp misje={misje} szybko={szybko === "1"} />;
+  return <MisjaApp misje={misje} szybko={process.env.NODE_ENV !== "production" && szybko === "1"} />;
 }
