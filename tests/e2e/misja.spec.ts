@@ -102,22 +102,14 @@ test("pasek u góry: w bajce samo stuknięcie nie wychodzi, przytrzymanie 1 s wr
   await page.mouse.up();
 });
 
-/** Tryb dev: przytrzymanie rogu (3 s) otwiera ekran rodzica, tam wpisuje się kod. */
-async function wlaczDev(page: Page, kod: string) {
-  const b = (await page.getByTestId("bramka-rodzica").boundingBox())!;
-  await page.mouse.move(b.x + 10, b.y + 10);
-  await page.mouse.down();
-  await page.waitForTimeout(3300);
-  await page.mouse.up();
-  await page.getByTestId("kod-dev").fill(kod);
-  await page.getByTestId("kod-dev-ok").click();
+/** Tryb dev: przycisk DEV u góry ekranu (jest tylko lokalnie, na produkcji go nie ma). */
+async function wlaczDev(page: Page) {
+  await page.getByTestId("przycisk-dev").dispatchEvent("pointerdown");
+  await expect(page.getByTestId("przycisk-dev")).toContainText("wł.");
 }
 
-test("tryb dev: bez kodu nie ma panelu, a zły kod go nie włącza", async ({ page }) => {
+test("tryb dev: bez przycisku DEV nie ma panelu", async ({ page }) => {
   await page.goto("/?szybko=1");
-  await wlaczDev(page, "1234");
-  await expect(page.getByTestId("panel-mikrofonu")).toBeVisible(); // zły kod: ekran rodzica zostaje
-  await page.getByText("Zamknij").click();
   await page.getByTestId("graj").click();
   await page.getByTestId("temat-swieta").click();
   await page.getByTestId("start-sanie").click();
@@ -125,9 +117,9 @@ test("tryb dev: bez kodu nie ma panelu, a zły kod go nie włącza", async ({ pa
   await expect(page.getByTestId("panel-dev")).toHaveCount(0);
 });
 
-test("tryb dev: po kodzie 7242 skok do ostatniego kroku Sań pokazuje naklejkę bez klikania przedmiotów", async ({ page }) => {
+test("tryb dev: po włączeniu skok do ostatniego kroku Sań pokazuje naklejkę bez klikania przedmiotów", async ({ page }) => {
   await page.goto("/?szybko=1");
-  await wlaczDev(page, "7242");
+  await wlaczDev(page);
   await page.getByTestId("graj").click();
   await page.getByTestId("temat-swieta").click();
   await page.getByTestId("start-sanie").click();
@@ -138,7 +130,7 @@ test("tryb dev: po kodzie 7242 skok do ostatniego kroku Sań pokazuje naklejkę 
 
 test("tryb dev: z włączonym „pomijaj” bajka sama dochodzi do końca", async ({ page }) => {
   await page.goto("/?szybko=1");
-  await wlaczDev(page, "7242");
+  await wlaczDev(page);
   await page.getByTestId("graj").click();
   await page.getByTestId("temat-swieta").click();
   await page.getByTestId("start-sanie").click();
@@ -147,7 +139,7 @@ test("tryb dev: z włączonym „pomijaj” bajka sama dochodzi do końca", asyn
 
 test("postęp: ukończona bajka zapala gwiazdkę na ekranie wyboru i licznik na ekranie głównym", async ({ page }) => {
   await page.goto("/?szybko=1");
-  await wlaczDev(page, "7242");
+  await wlaczDev(page);
   await page.getByTestId("graj").click();
   await page.getByTestId("temat-swieta").click();
   await expect(page.getByTestId("postep-bajka-sanie")).toHaveAttribute("data-ukonczona", "false");

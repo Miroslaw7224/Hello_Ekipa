@@ -70,8 +70,11 @@ describe("widoczność w krokach i nagrania", () => {
   });
   it("brak mp3 zgłasza false, a istniejące true", () => {
     const m = misjaSchema.parse(czytaj(kopia()));
+    const k = m.kroki[1];
+    if (k.typ !== "kwestia") throw new Error("krok 1 to nie kwestia");
+    k.mowa = [{ jez: "pl", tekst: "Tego nagrania nie ma" }];
     const n = sprawdzNagrania(m);
     expect(n["pip|pl|Cześć! Jestem Pip!"]).toBe(true);
-    expect(Object.values(n).some((v) => v === false)).toBe(true);
+    expect(n["pip|pl|Tego nagrania nie ma"]).toBe(false);
   });
 });

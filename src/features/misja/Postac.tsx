@@ -1,8 +1,9 @@
 "use client";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
 import type { Postac as TPostac, Poza } from "@/contexts/bc_missions/schemas";
 import { Obraz } from "./Obraz";
 import { PostacWideo } from "./PostacWideo";
+import { PipKukielka } from "./PipKukielka";
 import type { Stan } from "./runner";
 
 /** Poza → plik wideo (bez rozszerzenia). Wszystkie pozy mają wideo, żeby postać nie przeskakiwała między filmem a obrazkiem; zwykły obrazek idle.png jest tylko zapasem, gdy wideo nie działa. */
@@ -28,7 +29,15 @@ interface Props {
   wys: number;
 }
 
+/** Pip to kukiełka; ?kukielka=0 w adresie wraca do starych klipów wideo (do porównania). */
+const nicNieSubskrybuj = () => () => undefined;
+function useKukielka(postac: TPostac): boolean {
+  const wAdresie = useSyncExternalStore(nicNieSubskrybuj, () => new URLSearchParams(location.search).get("kukielka") !== "0", () => true);
+  return postac === "pip" && wAdresie;
+}
+
 export function Postac({ postac, poza, mowi, ruchy, x, wys }: Props) {
+  const kukielka = useKukielka(postac);
   const [alt, setAlt] = useState(false);
   const [bladWidea, setBladWidea] = useState(false);
   const gadaPoIdle = mowi && poza === "idle";
@@ -56,25 +65,35 @@ export function Postac({ postac, poza, mowi, ruchy, x, wys }: Props) {
   }, [gada, ruchy]);
   useEffect(() => () => setKlipPlanu(null), [mowi]);
   const plikWidea = bladWidea ? undefined : poza2 === "idle" && idle2 ? "idle2" : gada ? (klipPlanu ?? "talk") : WIDEO[postac][poza2];
-  // Przy zmianie pozy poprzednie wideo zostaje pod spodem, aż nowe narysuje pierwszą klatkę (bez mrugnięcia i znikania postaci).
-  const [warstwy, setWarstwy] = useState<{ akt?: string; popr?: string }>({ akt: plikWidea });
-  if (warstwy.akt !== plikWidea) setWarstwy({ akt: plikWidea, popr: warstwy.akt });
-  const zdejmijPoprzednie = useCallback(() => setWarstwy((w) => (w.popr ? { ...w, popr: undefined } : w)), []);
+  // Przy zmianie pozy pod spodem zostaje ostatnie wideo, które NARYSOWAŁO klatkę (`gotowy`), aż nowe narysuje swoją pierwszą.
+  // Nie poprzednie z kolei: przy szybkiej zmianie klipów poprzedni mógł jeszcze się ładować, a postać zniknęłaby choćby na ułamek sekundy.
+  const [warstwy, setWarstwy] = useState<{ akt?: string; popr?: string; gotowy?: string }>({ akt: plikWidea });
+  if (warstwy.akt !== plikWidea) setWarstwy({ akt: plikWidea, gotowy: warstwy.gotowy, popr: warstwy.gotowy });
+  // Gotowość zgłasza sama warstwa (po nazwie): liczy się tylko ta, która jest teraz aktualna i naprawdę narysowała klatkę.
+  const zdejmijPoprzednie = useCallback((zrodlo: string) => setWarstwy((w) => (w.akt && zrodlo.endsWith("/" + w.akt) && (w.popr || w.gotowy !== w.akt) ? { ...w, popr: undefined, gotowy: w.akt } : w)), []);
+  // Pliki wideo tej postaci ładujemy z góry, żeby zmiana klipu nie czekała na sieć.
+  useEffect(() => {
+    if (kukielka) return;
+    for (const k of new Set([...Object.values(WIDEO[postac]), "idle2", "think", "point", "listen"])) void fetch(`/postacie/${postac}/${k}.mp4`).catch(() => undefined);
+  }, [postac, kukielka]);
   const naBladWidea = useCallback(() => setBladWidea(true), []);
   const widoczna: Poza = gadaPoIdle ? (alt ? "idle" : "talk") : poza;
   const klasa = widoczna === "idle" || widoczna === "talk" ? "anim-oddech" : poza === "happy" ? "anim-happy" : poza === "oops" ? "anim-oops" : "";
   return (
     <div className="postac anim-wejscie" style={{ left: x + "%", height: wys + "%", zIndex: 85 }} data-testid={"postac-" + postac}>
-      {plikWidea ? (
+      {kukielka ? (
+        <div style={{ position: "absolute", bottom: "-2%", left: "50%", transform: "translateX(-50%)", height: SKALA_WIDEA * 100 + "%" }}>
+          <PipKukielka poza={poza} mowi={mowi} ruchy={ruchy} />
+        </div>
+      ) : plikWidea ? (
         <>
-          {warstwy.popr && warstwy.popr !== plikWidea && (
-            <div style={{ position: "absolute", bottom: "-2%", left: "50%", transform: "translateX(-50%)", height: SKALA_WIDEA * 100 + "%" }}>
-              <PostacWideo key={warstwy.popr} zrodlo={`/postacie/${postac}/${warstwy.popr}`} naBlad={naBladWidea} />
+          {/* Jedna lista warstw w stałej kolejności (po nazwie): klip, który był aktualny, a staje się „spodem”, zostaje tym samym elementem
+              (bez ponownego ładowania), więc jego klatka nie znika ani na chwilę. Aktualny klip leży wyżej (z-index). */}
+          {[...new Set([warstwy.popr, plikWidea].filter((n): n is string => !!n))].sort().map((nazwa) => (
+            <div key={nazwa} style={{ position: "absolute", bottom: "-2%", left: "50%", transform: "translateX(-50%)", height: SKALA_WIDEA * 100 + "%", zIndex: nazwa === plikWidea ? 2 : 1 }}>
+              <PostacWideo zrodlo={`/postacie/${postac}/${nazwa}`} naBlad={naBladWidea} naGotowe={zdejmijPoprzednie} />
             </div>
-          )}
-          <div style={{ position: "absolute", bottom: "-2%", left: "50%", transform: "translateX(-50%)", height: SKALA_WIDEA * 100 + "%" }}>
-            <PostacWideo key={plikWidea} zrodlo={`/postacie/${postac}/${plikWidea}`} naBlad={naBladWidea} naGotowe={zdejmijPoprzednie} />
-          </div>
+          ))}
         </>
       ) : (
         <div key={poza === "happy" || poza === "oops" ? poza : "stala"} className={klasa} style={{ height: "100%" }}>

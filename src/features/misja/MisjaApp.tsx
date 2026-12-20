@@ -1,6 +1,6 @@
 "use client";
-import { useEffect, useMemo, useRef, useState } from "react";
-import type { Misja } from "@/contexts/bc_missions/schemas";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { tekstMowy, type Misja } from "@/contexts/bc_missions/schemas";
 import { Dzwiek } from "@/lib/audio/dzwiek";
 import { planDla } from "@/lib/ruchy/dobierzRuchy";
 import ruchy from "@/content/ruchy.json";
@@ -9,6 +9,10 @@ import { Scena } from "./Scena";
 import { Obraz } from "./Obraz";
 import { EkranGlowny, RzadPostepu, WyborTematyki } from "./Ekrany";
 import { PanelDev } from "./PanelDev";
+import { NakladkaUwag } from "./NakladkaUwag";
+import { DEV_DOSTEPNY } from "./trybDev";
+import { pauzujStrone } from "./pauzaStrony";
+import { ZegarMowy } from "./zegarMowy";
 import { PasekGorny } from "./PasekGorny";
 import { stanOdKroku, uruchomMisje, type Io, type Stan } from "./runner";
 import { usePostep } from "./usePostep";
@@ -123,7 +127,7 @@ export function MisjaApp({
   misje: Misja[];
   szybko?: boolean;
 }) {
-  // Tryb deweloperski włącza się kodem w ekranie dla rodzica (przytrzymanie rogu); po odświeżeniu strony wyłącza się.
+  // Tryb deweloperski: przycisk DEV u góry, tylko lokalnie (DEV_DOSTEPNY); na produkcji go nie ma. Po odświeżeniu strony wyłącza się.
   const [dev, setDevStan] = useState(false);
   const devRef = useRef(false);
   const ustawDev = (v: boolean) => {
@@ -149,6 +153,22 @@ export function MisjaApp({
     } else setKomunikatEdycji("błąd zapisu");
   };
   const dzwiek = useRef<Dzwiek | null>(null);
+  const zegarMowy = useCallback(() => dzwiek.current?.pozycjaMowy() ?? null, []);
+  // Pauza deweloperska (pasek DEV i nakładka uwag): dźwięk, wideo i animacje stają; null = bajka gra.
+  const wznowStrone = useRef<(() => void) | null>(null);
+  const [pauza, setPauza] = useState(false);
+  const ustawPauze = (v: boolean) => {
+    if (v === !!wznowStrone.current) return;
+    if (v) {
+      dzwiek.current?.pauzaDev();
+      wznowStrone.current = pauzujStrone();
+    } else {
+      wznowStrone.current?.();
+      wznowStrone.current = null;
+      dzwiek.current?.koniecPauzyDev();
+    }
+    setPauza(v);
+  };
   const dotyk = useRef<((id: string | null) => void) | null>(null);
   const przerwano = useRef(false);
   const [faza, setFaza] = useState<"glowna" | "tematy" | "przygody" | "gra">("glowna");
@@ -261,6 +281,7 @@ export function MisjaApp({
 
   /** Przerywa bieg bajki (mowę, oczekiwanie na dotyk) i unieważnia go. */
   const przerwijBieg = () => {
+    ustawPauze(false);
     bieg.current++;
     dzwiek.current?.zatrzymaj();
     dotyk.current?.(null);
@@ -296,13 +317,14 @@ export function MisjaApp({
     <>
       <div className="obrot" aria-hidden>
         📱↻
-      </div>{dev && faza !== "gra" && (
-        <div
-          data-testid="znacznik-dev"
-          style={{ position: "fixed", top: 8, left: "50%", transform: "translateX(-50%)", zIndex: 106, background: "rgba(61,220,132,0.85)", color: "black", fontWeight: 700, padding: "0.4vmin 1.6vmin", borderRadius: 999, fontSize: "2.4vmin", pointerEvents: "none" }}
+      </div>{DEV_DOSTEPNY && (
+        <button
+          data-testid="przycisk-dev"
+          onPointerDown={() => ustawDev(!dev)}
+          style={{ position: "fixed", top: 8, left: "50%", transform: "translateX(-50%)", zIndex: 121, background: dev ? "rgba(61,220,132,0.9)" : "rgba(0,0,0,0.45)", color: dev ? "black" : "white", fontWeight: 700, padding: "0.4vmin 1.6vmin", borderRadius: 999, fontSize: "2.2vmin", border: "1px solid rgba(255,255,255,0.5)" }}
         >
-          DEV włączony
-        </div>
+          DEV {dev ? "wł." : "wył."}
+        </button>
       )}
       {(faza === "przygody" || faza === "gra") && (
         <PasekGorny
@@ -329,8 +351,19 @@ export function MisjaApp({
           komunikat={komunikatEdycji}
         />
       )}
+      {dev && faza === "gra" && (
+        <NakladkaUwag
+          pauza={pauza}
+          ustawPauze={ustawPauze}
+          krok={krok}
+          liczbaKrokow={misja.kroki.length}
+          opisKroku={(i) => { const k = misja.kroki[i]; if (!k) return ""; const m = k.typ === "kwestia" ? k.mowa : k.polecenie; return `krok ${i + 1}/${misja.kroki.length} · ${k.scena} · ${tekstMowy(m).slice(0, 60)}`; }}
+          skocz={skocz}
+          kontekst={() => ({ misja: misja.id, krok, trescKroku: misja.kroki[krok], mowi: stan.mowi, scena: misja.kroki[krok]?.scena, planRuchow: stan.ruchy ?? null, adres: location.href })}
+        />
+      )}
       {panel && (
-        <PanelMikrofonu dzwiek={dz()} zamknij={() => setPanel(false)} dev={dev} ustawDev={ustawDev} />
+        <PanelMikrofonu dzwiek={dz()} zamknij={() => setPanel(false)} />
       )}
       {faza === "glowna" ? (
         <EkranGlowny naGraj={() => setFaza("tematy")} bajki={misje.map((m) => ({ id: m.id, tytul: m.tytul }))} ukonczone={ukonczone} cisza={cisza} przelaczCisze={przelaczCisze} otworzRodzica={() => setPanel(true)} />
@@ -358,6 +391,7 @@ export function MisjaApp({
         </div>
       ) : (
         <>
+          <ZegarMowy.Provider value={zegarMowy}>
           <Scena
             misja={misjaWidok}
             edycja={edycja && dev ? { zmien: (id, zmiana) => setPozycje((z) => ({ ...z, [id]: { ...z[id], ...zmiana } })) } : undefined}
@@ -371,6 +405,7 @@ export function MisjaApp({
               setFaza("przygody");
             }}
           />
+          </ZegarMowy.Provider>
           {!mikOk && (
             <div
               title="mikrofon nie działa"

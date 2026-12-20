@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { usunZielen } from "./zielony-ekran";
+import { usunTlo } from "./zielony-ekran";
 
 interface Props {
   /** Ścieżka bez rozszerzenia, np. /postacie/mumbo/idle (są pliki .mp4 i .webm). */
@@ -8,7 +8,7 @@ interface Props {
   /** Wołane, gdy wideo nie działa (brak pliku, brak kodeka): wtedy pokazujemy zwykły obrazek. */
   naBlad: () => void;
   /** Wołane raz, gdy pierwsza klatka jest już narysowana (wtedy można zdjąć poprzednie wideo spod spodu). */
-  naGotowe?: () => void;
+  naGotowe?: (zrodlo: string) => void;
 }
 
 /** Wideo z zielonym tłem rysowane na canvasie z przezroczystością (działa też w Safari, bez alfa w pliku). */
@@ -39,10 +39,10 @@ export function PostacWideo({ zrodlo, naBlad, naGotowe }: Props) {
         }
         ctx.drawImage(v, 0, 0, c.width, c.height);
         const klatka = ctx.getImageData(0, 0, c.width, c.height);
-        usunZielen(klatka.data, c.width);
+        usunTlo(klatka.data, c.width);
         ctx.putImageData(klatka, 0, 0);
         setGotowe(true);
-        naGotowe?.();
+        naGotowe?.(zrodlo);
       }
       id = requestAnimationFrame(rysuj);
     };
@@ -65,7 +65,7 @@ export function PostacWideo({ zrodlo, naBlad, naGotowe }: Props) {
         <source src={zrodlo + ".mp4"} type="video/mp4" />
         <source src={zrodlo + ".webm"} type="video/webm" onError={naBlad} />
       </video>
-      <canvas ref={plotno} data-testid="wideo-postaci" style={{ height: "100%", width: "auto", display: "block", opacity: gotowe ? 1 : 0, filter: "drop-shadow(0 6px 6px rgba(0,0,0,0.4))" }} />
+      <canvas ref={plotno} data-testid="wideo-postaci" data-zrodlo={zrodlo} style={{ height: "100%", width: "auto", display: "block", opacity: gotowe ? 1 : 0, filter: "drop-shadow(0 6px 6px rgba(0,0,0,0.4))" }} />
     </>
   );
 }
