@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Projekt: Ekipa Hello (aplikacja do nauki angielskiego dla dzieci 5–6 lat). Karta projektu: `~/projects/Brain_7224/NEXUS/Vault/Projects/ekipa-hello/index.md`. Plan ogólny: `docs/plan.md`; szablon kolejności i wyglądu scen bajki (czytaj przed nową bajką lub zmianą scen): `docs/szablon-kolejnosci-bajki.md`; spec i plan etapu 1: `docs/superpowers/`; animacja Pipa (warstwy see-through, kukiełka, stan i decyzje): `docs/pip-animacja-warstwy.md`.
+Projekt: Ekipa Hello (aplikacja do nauki angielskiego dla dzieci 5–6 lat). Karta projektu: `~/projects/Brain_7224/NEXUS/Vault/Projects/ekipa-hello/index.md`. Plan ogólny: `docs/plan.md`; szablon kolejności i wyglądu scen bajki (czytaj przed nową bajką lub zmianą scen): `docs/szablon-kolejnosci-bajki.md`; spec i plan etapu 1: `docs/superpowers/`; animacja postaci (kukiełka 2D): przed animacją Mumbo lub nowej postaci czytaj `docs/animacja-postaci-przepis.md`, stan Pipa: `docs/pip-animacja-warstwy.md`.
 
 - Stack: Next.js 16 + React 19 + TypeScript, Tailwind 4, Zod 4, Vitest, Playwright. Układ jak w Monolith: `contexts/bc_*` (pięć plików), UI w `src/features/`, UI importuje z kontekstu tylko `schemas`; pilnuje tego `tests/unit/architecture.static.test.ts` (zmiany testu osobnym commitem).
 - Komendy: `npm run dev` (port 3200), `npm run test:run`, `npm run lint`, `npx tsc --noEmit`, `npx playwright test`, `npm run grafiki`.
