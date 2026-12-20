@@ -1021,216 +1021,216 @@
  "pip/pl-brawo-to-jest-choinka": [
   {
    "s": "Brawo!",
-   "od": 170,
-   "do": 960
+   "od": 80,
+   "do": 500
   },
   {
    "s": "To",
-   "od": 960,
-   "do": 1490
+   "od": 760,
+   "do": 820
   },
   {
    "s": "jest",
-   "od": 1490,
-   "do": 1700
+   "od": 860,
+   "do": 1020
   },
   {
-   "s": "choinka.",
-   "od": 1700,
-   "do": 2880
+   "s": "choinka",
+   "od": 1060,
+   "do": 1540
   }
  ],
  "pip/pl-brawo-to-jest-dzwonek": [
   {
    "s": "Brawo!",
-   "od": 210,
-   "do": 1000
+   "od": 80,
+   "do": 440
   },
   {
    "s": "To",
-   "od": 1000,
-   "do": 1310
+   "od": 540,
+   "do": 620
   },
   {
    "s": "jest",
-   "od": 1310,
-   "do": 1640
+   "od": 640,
+   "do": 800
   },
   {
-   "s": "dzwonek!",
-   "od": 1640,
-   "do": 2740
+   "s": "dzwonek",
+   "od": 820,
+   "do": 1200
   }
  ],
  "pip/pl-brawo-to-jest-gwiazdka": [
   {
    "s": "Brawo!",
-   "od": 170,
-   "do": 790
+   "od": 80,
+   "do": 360
   },
   {
    "s": "To",
-   "od": 790,
-   "do": 1310
+   "od": 520,
+   "do": 580
   },
   {
    "s": "jest",
-   "od": 1310,
-   "do": 1460
+   "od": 620,
+   "do": 740
   },
   {
-   "s": "gwiazdka!",
-   "od": 1460,
-   "do": 2680
+   "s": "gwiazdka",
+   "od": 780,
+   "do": 1200
   }
  ],
  "pip/pl-brawo-to-jest-prezent": [
   {
    "s": "Brawo!",
-   "od": 170,
-   "do": 1000
+   "od": 80,
+   "do": 500
   },
   {
    "s": "To",
-   "od": 1000,
-   "do": 1520
+   "od": 680,
+   "do": 740
   },
   {
    "s": "jest",
-   "od": 1520,
-   "do": 1600
+   "od": 780,
+   "do": 920
   },
   {
-   "s": "prezent!",
-   "od": 1600,
-   "do": 2600
+   "s": "prezent",
+   "od": 960,
+   "do": 1380
   }
  ],
  "pip/pl-brawo": [
   {
-   "s": "BRAVO!",
-   "od": 180,
-   "do": 1240
+   "s": "Bravo!",
+   "od": 200,
+   "do": 480
   }
  ],
  "pip/pl-cos-sie-blyszczy-pokaz-gwiazdke": [
   {
    "s": "Coś",
-   "od": 220,
-   "do": 420
+   "od": 200,
+   "do": 360
   },
   {
    "s": "się",
-   "od": 420,
-   "do": 840
+   "od": 400,
+   "do": 520
   },
   {
-   "s": "błyszczy!",
-   "od": 840,
-   "do": 2230
+   "s": "błyszczy.",
+   "od": 560,
+   "do": 1060
   },
   {
    "s": "Pokaż",
-   "od": 2230,
-   "do": 2610
+   "od": 1340,
+   "do": 1620
   },
   {
-   "s": "gwiazdkę!",
-   "od": 2610,
-   "do": 3460
+   "s": "gwiazdkę",
+   "od": 1680,
+   "do": 2160
   }
  ],
  "pip/pl-czesc-jestem-pip": [
   {
-   "s": "Cześć!",
-   "od": 40,
-   "do": 1200
+   "s": "Cześć,",
+   "od": 120,
+   "do": 480
   },
   {
-   "s": "Jestem",
-   "od": 1200,
-   "do": 2190
+   "s": "jestem",
+   "od": 580,
+   "do": 840
   },
   {
-   "s": "Pip.",
-   "od": 2190,
-   "do": 2800
+   "s": "Pip",
+   "od": 880,
+   "do": 1140
   }
  ],
  "pip/pl-dobra-proba": [
   {
    "s": "Dobra",
-   "od": 60,
-   "do": 450
+   "od": 200,
+   "do": 500
   },
   {
-   "s": "próba.",
-   "od": 450,
-   "do": 1200
+   "s": "próba",
+   "od": 560,
+   "do": 840
   }
  ],
  "pip/pl-hurra": [
   {
-   "s": "Hurra!",
-   "od": 150,
-   "do": 2440
+   "s": "Hoorah!",
+   "od": 220,
+   "do": 520
   }
  ],
  "pip/pl-jutro-wigilia-a-nasza-choinka-jest-jeszcze-ciemna-rozswietli": [
   {
    "s": "Jutro",
-   "od": 70,
-   "do": 500
+   "od": 200,
+   "do": 480
   },
   {
    "s": "Wigilia,",
-   "od": 500,
-   "do": 1390
+   "od": 520,
+   "do": 1040
   },
   {
    "s": "a",
-   "od": 1390,
-   "do": 1530
+   "od": 1160,
+   "do": 1200
   },
   {
    "s": "nasza",
-   "od": 1530,
-   "do": 2040
+   "od": 1240,
+   "do": 1480
   },
   {
-   "s": "foinka",
-   "od": 2040,
-   "do": 2640
+   "s": "choinka",
+   "od": 1520,
+   "do": 1880
   },
   {
    "s": "jest",
-   "od": 2640,
-   "do": 3040
+   "od": 1920,
+   "do": 2100
   },
   {
    "s": "jeszcze",
-   "od": 3040,
-   "do": 3780
+   "od": 2140,
+   "do": 2380
   },
   {
    "s": "ciemna.",
-   "od": 3780,
-   "do": 4420
+   "od": 2440,
+   "do": 2800
   },
   {
-   "s": "Rozsztyjmy",
-   "od": 4420,
-   "do": 5630
+   "s": "Rozświetlimy",
+   "od": 3020,
+   "do": 3720
   },
   {
    "s": "ją",
-   "od": 5630,
-   "do": 5870
+   "od": 3780,
+   "do": 3900
   },
   {
-   "s": "czarami!",
-   "od": 5870,
-   "do": 7140
+   "s": "czarami",
+   "od": 3940,
+   "do": 4440
   }
  ],
  "pip/pl-o-nie-zniknely-bombki-z-choinki": [
@@ -1268,48 +1268,48 @@
  "pip/pl-patrz-choinka-swieci-dziekuje-za-pomoc-oto-twoja-naklejka": [
   {
    "s": "Patrz,",
-   "od": 70,
-   "do": 1100
+   "od": 180,
+   "do": 460
   },
   {
    "s": "choinka",
-   "od": 1100,
-   "do": 1540
+   "od": 540,
+   "do": 880
   },
   {
    "s": "świeci.",
-   "od": 1540,
-   "do": 2860
+   "od": 940,
+   "do": 1300
   },
   {
    "s": "Dziękuję",
-   "od": 2860,
-   "do": 3180
+   "od": 1520,
+   "do": 1860
   },
   {
    "s": "za",
-   "od": 3180,
-   "do": 3280
+   "od": 1900,
+   "do": 1980
   },
   {
    "s": "pomoc.",
-   "od": 3280,
-   "do": 3940
+   "od": 2040,
+   "do": 2340
   },
   {
    "s": "Oto",
-   "od": 3940,
-   "do": 4400
+   "od": 2520,
+   "do": 2660
   },
   {
    "s": "twoja",
-   "od": 4400,
-   "do": 4820
+   "od": 2720,
+   "do": 2920
   },
   {
-   "s": "naklejka.",
-   "od": 4820,
-   "do": 6080
+   "s": "naklejka",
+   "od": 2960,
+   "do": 3360
   }
  ],
  "pip/pl-patrz-gwiazdka-sie-zapalila": [
@@ -1337,47 +1337,47 @@
  "pip/pl-po-angielsku": [
   {
    "s": "Po",
-   "od": 400,
-   "do": 440
+   "od": 200,
+   "do": 300
   },
   {
-   "s": "angielsku?",
-   "od": 440,
-   "do": 2440
+   "s": "angielsku",
+   "od": 340,
+   "do": 900
   }
  ],
  "pip/pl-pokaz-gdzie-jest-choinka": [
   {
-   "s": "Pokaż,",
-   "od": 140,
-   "do": 600
+   "s": "Pokaż",
+   "od": 220,
+   "do": 480
   },
   {
    "s": "gdzie",
-   "od": 600,
-   "do": 1110
+   "od": 540,
+   "do": 720
   },
   {
    "s": "jest",
-   "od": 1110,
-   "do": 1390
+   "od": 740,
+   "do": 900
   },
   {
-   "s": "choinka.",
-   "od": 1390,
-   "do": 2300
+   "s": "choinka",
+   "od": 940,
+   "do": 1360
   }
  ],
  "pip/pl-pokaz-prezent": [
   {
    "s": "Pokaż",
-   "od": 240,
-   "do": 470
+   "od": 100,
+   "do": 300
   },
   {
-   "s": "prezent.",
-   "od": 470,
-   "do": 1200
+   "s": "prezent",
+   "od": 340,
+   "do": 680
   }
  ],
  "pip/pl-powiedz-jeszcze-raz": [
@@ -1421,9 +1421,9 @@
  ],
  "pip/pl-powiedz": [
   {
-   "s": "Podjesz.",
-   "od": 120,
-   "do": 560
+   "s": "Powiedz",
+   "od": 200,
+   "do": 600
   }
  ],
  "pip/pl-powiedzmy-razem": [
@@ -1485,47 +1485,47 @@
  "pip/pl-slysze-dzwoneczek-pokaz-dzwonek": [
   {
    "s": "Słyszę",
-   "od": 80,
-   "do": 480
+   "od": 200,
+   "do": 580
   },
   {
    "s": "dzwoneczek.",
-   "od": 480,
-   "do": 1580
+   "od": 620,
+   "do": 1240
   },
   {
-   "s": "Polkaż",
-   "od": 2260,
-   "do": 2340
+   "s": "Pokaż",
+   "od": 1340,
+   "do": 1700
   },
   {
-   "s": "dzwonek.",
-   "od": 2340,
-   "do": 3400
+   "s": "dzwonek",
+   "od": 1720,
+   "do": 2300
   }
  ],
  "pip/pl-sprobujmy-jeszcze-raz": [
   {
    "s": "Spróbujmy",
-   "od": 90,
-   "do": 770
+   "od": 180,
+   "do": 680
   },
   {
    "s": "jeszcze",
-   "od": 770,
-   "do": 1390
+   "od": 700,
+   "do": 960
   },
   {
-   "s": "raz!",
-   "od": 1390,
-   "do": 1960
+   "s": "raz",
+   "od": 1000,
+   "do": 1260
   }
  ],
  "pip/pl-super": [
   {
-   "s": "Super!",
-   "od": 60,
-   "do": 460
+   "s": "Super",
+   "od": 240,
+   "do": 600
   }
  ],
  "pip/pl-swietna-robota-druzyno-oto-twoja-naklejka": [
@@ -1562,36 +1562,36 @@
  ],
  "pip/pl-swietnie": [
   {
-   "s": "Świetnie!",
-   "od": 70,
-   "do": 800
+   "s": "Świetnie",
+   "od": 200,
+   "do": 640
   }
  ],
  "pip/pl-wesolych-swiat-po-angielsku-to": [
   {
    "s": "Wesołych",
-   "od": 160,
-   "do": 770
+   "od": 200,
+   "do": 560
   },
   {
    "s": "Świąt",
-   "od": 770,
-   "do": 1430
+   "od": 600,
+   "do": 860
   },
   {
    "s": "po",
-   "od": 1430,
-   "do": 1430
+   "od": 900,
+   "do": 960
   },
   {
    "s": "angielsku",
-   "od": 1430,
-   "do": 2290
+   "od": 1000,
+   "do": 1480
   },
   {
-   "s": "to...",
-   "od": 2290,
-   "do": 4100
+   "s": "to",
+   "od": 1560,
+   "do": 1700
   }
  ],
  "pip/pl-wow-znalazles-wszystkie-bombki-ozdobmy-choinke": [
@@ -2546,9 +2546,9 @@
  ],
  "pip/bell": [
   {
-   "s": "Bell",
-   "od": 200,
-   "do": 1240
+   "s": "Belle",
+   "od": 120,
+   "do": 460
   }
  ],
  "pip/everybody-say-merry-christmas": [
@@ -2597,9 +2597,9 @@
  ],
  "pip/gift": [
   {
-   "s": "Gift.",
+   "s": "Gift",
    "od": 100,
-   "do": 520
+   "do": 540
   }
  ],
  "pip/good-try": [
@@ -2801,13 +2801,13 @@
  "pip/merry-christmas": [
   {
    "s": "Merry",
-   "od": 90,
-   "do": 870
+   "od": 80,
+   "do": 300
   },
   {
    "s": "Christmas!",
-   "od": 870,
-   "do": 2200
+   "od": 360,
+   "do": 920
   }
  ],
  "pip/oh-no-the-christmas-balls-are-gone": [
@@ -2871,14 +2871,9 @@
  ],
  "pip/star": [
   {
-   "s": "Thank",
-   "od": 50,
-   "do": 350
-  },
-  {
-   "s": "you.",
-   "od": 350,
-   "do": 29980
+   "s": "Star",
+   "od": 140,
+   "do": 540
   }
  ],
  "pip/super": [
@@ -3191,6 +3186,18 @@
    "s": "Tree!",
    "od": 3360,
    "do": 3940
+  }
+ ],
+ "pip/christmas-tree": [
+  {
+   "s": "Christmas",
+   "od": 40,
+   "do": 420
+  },
+  {
+   "s": "tree",
+   "od": 480,
+   "do": 740
   }
  ]
 }

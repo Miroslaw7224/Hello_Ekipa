@@ -115,12 +115,6 @@
    "klip": "think"
   }
  ],
- "mumbo/pl-pokaz-czerwona-bombke": [
-  {
-   "od": 0,
-   "klip": "point"
-  }
- ],
  "mumbo/pl-pokaz-niebieska-bombke": [
   {
    "od": 0,
@@ -197,6 +191,12 @@
    "klip": "talk"
   }
  ],
+ "pip/christmas-tree": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
  "pip/gift": [
   {
    "od": 0,
@@ -219,20 +219,12 @@
   {
    "od": 0,
    "klip": "happy"
-  },
-  {
-   "od": 960,
-   "klip": "point"
   }
  ],
  "pip/pl-brawo-to-jest-dzwonek": [
   {
    "od": 0,
    "klip": "happy"
-  },
-  {
-   "od": 1000,
-   "klip": "point"
   }
  ],
  "pip/pl-brawo-to-jest-gwiazdka": [
@@ -245,10 +237,6 @@
   {
    "od": 0,
    "klip": "happy"
-  },
-  {
-   "od": 1000,
-   "klip": "point"
   }
  ],
  "pip/pl-cos-sie-blyszczy-pokaz-gwiazdke": [
@@ -257,7 +245,7 @@
    "klip": "surprised"
   },
   {
-   "od": 2230,
+   "od": 1340,
    "klip": "point"
   }
  ],
@@ -265,10 +253,6 @@
   {
    "od": 0,
    "klip": "wave"
-  },
-  {
-   "od": 1200,
-   "klip": "talk"
   }
  ],
  "pip/pl-dobra-proba": [
@@ -289,7 +273,7 @@
    "klip": "talk"
   },
   {
-   "od": 4420,
+   "od": 3020,
    "klip": "think"
   }
  ],
@@ -299,7 +283,7 @@
    "klip": "point"
   },
   {
-   "od": 2860,
+   "od": 1520,
    "klip": "celebrate"
   }
  ],
@@ -333,7 +317,7 @@
    "klip": "listen"
   },
   {
-   "od": 2260,
+   "od": 1340,
    "klip": "point"
   }
  ],

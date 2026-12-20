@@ -5,6 +5,8 @@ const nextConfig = {
   outputFileTracingIncludes: { "/api/missions/*": ["./content/missions/**/*.json"] },
   async headers() {
     // Pliki gry się nie zmieniają po wdrożeniu, więc przeglądarka może je trzymać długo.
+    // Lokalnie (dev) bez tego: podmienione klipy i nagrania muszą być widoczne od razu po odświeżeniu.
+    if (process.env.NODE_ENV !== "production") return [];
     return [
           {
                 "source": "/postacie/:path*",

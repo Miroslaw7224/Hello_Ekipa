@@ -25,6 +25,14 @@ export class Dzwiek {
   private bufor: Float32Array<ArrayBuffer> | null = null;
   private strumien: MediaStream | null = null;
   private zrodlo: AudioBufferSourceNode | null = null;
+  /** Bieżące nagranie mowy (zegar dla ust i gestów kukiełki); null, gdy nikt nie mówi z mp3. */
+  private mowa: { klucz: string; startCtx: number; odSek: number } | null = null;
+
+  /** Pozycja w nagraniu mowy (ms od początku pliku) albo null. Stoi razem z pauzą (suspend), bo liczy z czasu AudioContext. */
+  pozycjaMowy(): { klucz: string; ms: number } | null {
+    if (!this.mowa || !this.ctx) return null;
+    return { klucz: this.mowa.klucz, ms: Math.round((this.ctx.currentTime - this.mowa.startCtx + this.mowa.odSek) * 1000) };
+  }
   readonly detektor: DetektorGlosu;
   mikrofonDziala = false;
   /** Przycisk głośnika: bez dźwięku efektów i głosu (tekst bajki dalej płynie swoim tempem). */
@@ -161,8 +169,35 @@ export class Dzwiek {
     if (nazwa === "magia") ton(300, 1500, 0, 0.7, "triangle", 0.15);
   }
 
+  private wstrzymany = false;
+  /** Zegar bezpieczeństwa bieżącego segmentu mowy: w pauzie stoi, żeby kwestia nie „skończyła się” sama w trakcie pauzy. */
+  private bezpiecznik: { ustaw: (ms: number) => void; koniec: number; pozostalo?: number } | null = null;
+  private zatrzymajZegar: (() => void) | null = null;
+
+  /** Pauza deweloperska: zatrzymuje cały dźwięk (głos, efekty, mowę syntezatora) w miejscu. */
+  pauzaDev(): void {
+    if (this.wstrzymany) return;
+    this.wstrzymany = true;
+    void this.ctx?.suspend().catch(() => undefined);
+    if ("speechSynthesis" in window) window.speechSynthesis.pause();
+    if (this.bezpiecznik) {
+      this.zatrzymajZegar?.();
+      this.bezpiecznik.pozostalo = Math.max(0, this.bezpiecznik.koniec - Date.now());
+    }
+  }
+
+  koniecPauzyDev(): void {
+    if (!this.wstrzymany) return;
+    this.wstrzymany = false;
+    void this.ctx?.resume().catch(() => undefined);
+    if ("speechSynthesis" in window) window.speechSynthesis.resume();
+    const b = this.bezpiecznik;
+    if (b?.pozostalo !== undefined) b.ustaw(b.pozostalo);
+  }
+
   zatrzymaj(): void {
     this.generacja++;
+    this.mowa = null;
     try {
       this.zrodlo?.stop();
     } catch {
@@ -197,7 +232,10 @@ export class Dzwiek {
       };
       const ustawZegar = (ms: number) => {
         clearTimeout(zegar);
-        zegar = setTimeout(fin, ms);
+        this.bezpiecznik = { ustaw: ustawZegar, koniec: Date.now() + ms };
+        if (!this.wstrzymany) zegar = setTimeout(fin, ms);
+        else this.bezpiecznik.pozostalo = ms;
+        this.zatrzymajZegar = () => clearTimeout(zegar);
       };
       ustawZegar(2500 + tekst.length * 110);
       this.graj(rola, jez, tekst, fin, ustawZegar, naSegment).catch(fin);
@@ -212,16 +250,21 @@ export class Dzwiek {
     ustawZegar: (ms: number) => void,
     naSegment?: NaSegment,
   ): Promise<void> {
-    const buf = await this.pobierzMp3(sciezkaGlosuZRoli(rola, tekst, jez));
+    const klucz = sciezkaGlosuZRoli(rola, tekst, jez);
+    const buf = await this.pobierzMp3(klucz);
     if (buf && this.ctx) {
       const zrodlo = this.ctx.createBufferSource();
       zrodlo.buffer = buf;
       zrodlo.connect(this.ctx.destination);
-      zrodlo.onended = fin;
+      zrodlo.onended = () => {
+        if (this.zrodlo === zrodlo) this.mowa = null;
+        fin();
+      };
       this.zrodlo = zrodlo;
       const g = granicaMowy(Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i)), buf.sampleRate);
       ustawZegar((g.do - g.od) * 1000 + 800);
       zrodlo.start(0, g.od, g.do - g.od);
+      this.mowa = { klucz, startCtx: this.ctx.currentTime, odSek: g.od };
       naSegment?.({ rola, jez, tekst }, g.od * 1000);
       return;
     }

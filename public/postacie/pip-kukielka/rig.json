@@ -1,0 +1,132 @@
+{
+  "rozmiar": [
+    540,
+    540
+  ],
+  "kadr": {
+    "skala": 0.43776,
+    "dx": 86.44,
+    "dy": 49.18
+  },
+  "czesci": [
+    {
+      "id": "tulow",
+      "plik": "tulow.png",
+      "rodzic": null,
+      "staw": [
+        465,
+        991
+      ],
+      "kolejnosc": 5
+    },
+    {
+      "id": "ogon",
+      "plik": "ogon.png",
+      "rodzic": "tulow",
+      "staw": [
+        560,
+        760
+      ],
+      "kolejnosc": 1
+    },
+    {
+      "id": "nogi",
+      "plik": "nogi.png",
+      "rodzic": null,
+      "staw": [
+        465,
+        991
+      ],
+      "kolejnosc": 2
+    },
+    {
+      "id": "lapa",
+      "warianty": {
+        "dol": "lapa-dol.png",
+        "gora": "lapa-gora.png",
+        "swieto": "lapa-swieto.png"
+      },
+      "katWariantu": {
+        "dol": 0,
+        "gora": 120
+      },
+      "rodzic": "tulow",
+      "staw": [
+        370,
+        500
+      ],
+      "kolejnosc": 3
+    },
+    {
+      "id": "prawa",
+      "warianty": {
+        "zwykla": "reka-prawa.png",
+        "swieto": "reka-prawa-swieto.png",
+        "brak": "pusta.png",
+        "wskazuje": "reka-prawa-wskazuje.png"
+      },
+      "rodzic": "tulow",
+      "staw": [
+        545,
+        505
+      ],
+      "kolejnosc": 4
+    },
+    {
+      "id": "przod",
+      "warianty": {
+        "brak": "pusta.png",
+        "mysli": "lapa-mysli.png"
+      },
+      "rodzic": "tulow",
+      "staw": [
+        650,
+        500
+      ],
+      "kolejnosc": 9
+    },
+    {
+      "id": "glowa",
+      "plik": "glowa.png",
+      "rodzic": "tulow",
+      "staw": [
+        465,
+        420
+      ],
+      "kolejnosc": 6
+    },
+    {
+      "id": "oczy",
+      "warianty": {
+        "otwarte": "pusta.png",
+        "zamkniete": "oczy-mrug.png",
+        "radosc": "oczy-radosc.png",
+        "zdziwienie": "oczy-zdziwienie.png"
+      },
+      "rodzic": "glowa",
+      "staw": [
+        465,
+        420
+      ],
+      "kolejnosc": 7
+    },
+    {
+      "id": "usta",
+      "warianty": {
+        "X": "pusta.png",
+        "A": "pusta.png",
+        "B": "usta-B.png",
+        "C": "usta-C.png",
+        "D": "usta-D.png",
+        "E": "usta-E.png",
+        "F": "usta-F.png"
+      },
+      "rodzic": "glowa",
+      "staw": [
+        465,
+        420
+      ],
+      "kolejnosc": 8
+    }
+  ]
+}

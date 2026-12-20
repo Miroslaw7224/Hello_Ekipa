@@ -3,12 +3,9 @@ import { useEffect, useRef, useState } from "react";
 import type { Dzwiek } from "@/lib/audio/dzwiek";
 import { wczytajProg, zapiszProg } from "@/lib/audio/prog";
 
-/** Kod włączający tryb deweloperski. To tylko zawada dla dziecka, nie zabezpieczenie: kod jest w kodzie strony. */
-export const KOD_DEV = "7242";
 
 /** Ekran dla rodzica: pasek głośności na żywo i próg, zapisywany w pamięci przeglądarki tego iPada. */
-export function PanelMikrofonu({ dzwiek, zamknij, dev, ustawDev }: { dzwiek: Dzwiek; zamknij: () => void; dev: boolean; ustawDev: (v: boolean) => void }) {
-  const [kod, setKod] = useState("");
+export function PanelMikrofonu({ dzwiek, zamknij }: { dzwiek: Dzwiek; zamknij: () => void }) {
   const [prog, setProg] = useState(() => wczytajProg(localStorage));
   const [dziala, setDziala] = useState(dzwiek.mikrofonDziala);
   const pasek = useRef<HTMLDivElement>(null);
@@ -52,31 +49,6 @@ export function PanelMikrofonu({ dzwiek, zamknij, dev, ustawDev }: { dzwiek: Dzw
         Próg (czerwona kreska): {prog.toFixed(3)} · szczyt: {szczyt.toFixed(3)}. Powiedz „tree” głośno: pasek ma przejść za kreskę, a w ciszy zostać przed nią.
       </p>
       <input type="range" min={0.005} max={0.2} step={0.005} value={prog} onChange={(e) => zmien(Number(e.target.value))} style={{ width: "100%", marginBottom: 20 }} />
-      <div style={{ marginBottom: 20 }} data-testid="sekcja-dev">
-        <h3 style={{ fontSize: 20, marginBottom: 8 }}>Tryb deweloperski</h3>
-        {dev ? (
-          <button data-testid="dev-wylacz" style={{ background: "#555", padding: "10px 18px", borderRadius: 10 }} onClick={() => ustawDev(false)}>
-            Włączony. Wyłącz
-          </button>
-        ) : (
-          <div style={{ display: "flex", gap: 8 }}>
-            <input data-testid="kod-dev" type="password" inputMode="numeric" placeholder="kod" value={kod} onChange={(e) => setKod(e.target.value)} style={{ color: "black", background: "white", border: "2px solid #ffd54a", padding: "8px 12px", borderRadius: 8, width: 140, fontSize: 20 }} />
-            <button
-              data-testid="kod-dev-ok"
-              style={{ background: "#2d6cdf", padding: "10px 18px", borderRadius: 10 }}
-              onClick={() => {
-                if (kod === KOD_DEV) {
-                  ustawDev(true);
-                  zamknij();
-                }
-                setKod("");
-              }}
-            >
-              Włącz
-            </button>
-          </div>
-        )}
-      </div>
       <button style={{ background: "#555", padding: "10px 18px", borderRadius: 10 }} onClick={zamknij}>
         Zamknij
       </button>

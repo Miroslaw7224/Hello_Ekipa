@@ -114,9 +114,10 @@ img {
   30% { transform: rotate(-5deg); }
   65% { transform: rotate(4deg); }
 }
+/* .postac jest wyśrodkowana przez translateX(-50%): wjazd kończy się w tym samym miejscu, bez skoku po animacji */
 @keyframes wejscie {
-  from { transform: translateX(-90vw); }
-  to { transform: translateX(0); }
+  from { transform: translateX(calc(-50% - 90vw)); }
+  to { transform: translateX(-50%); }
 }
 @keyframes mruga {
   0%, 100% { transform: scale(1); filter: brightness(1); }
@@ -301,4 +302,11 @@ img {
     background: #0b1530;
     font-size: 25vw;
   }
+}
+
+/* Pauza nakładki uwag (tryb deweloperski): stają wszystkie animacje CSS. */
+.dev-pauza *,
+.dev-pauza *::before,
+.dev-pauza *::after {
+  animation-play-state: paused !important;
 }

@@ -9,3 +9,7 @@ test-results/
 playwright-report/
 *.tsbuildinfo
 next-env.d.ts
+# uwagi z nakładki deweloperskiej (kadry, komentarze)
+/uwagi/
+# stare wersje nagrań, klipów i warstw (tylko lokalnie)
+/archiwum/
