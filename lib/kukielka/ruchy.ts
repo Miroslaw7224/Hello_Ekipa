@@ -7,18 +7,24 @@ const smooth = (t: number) => {
 };
 const sin = Math.sin;
 
-/** Kąt łapy uniesionej do machania (rysunek z wave.mp4, zob. katWariantu w rig.json). */
-const KAT_MACHANIA = 120;
+/** Kąt łapy uniesionej do machania: rysunek „gora” ma 104° (rig.json). Machanie wychyla łapę tylko o 3–9° ponad niego: w dół odsłania dziurę między ramieniem a szelką, a ponad ok. +9° widać dolny brzeg obciętego boku (obetnij_bok.py). */
+const KAT_MACHANIA = 107;
+const WYCHYL_MACHANIA = 3;
 
+/** Machanie: łapa unosi się do ~KAT_MACHANIA, potem kołysze się o ±wychyl stopni. */
+const machanie =
+  (wychyl: number): Ruch =>
+  (t) => {
+    const r = smooth(t / 700);
+    const wejscie = smooth((t - 400) / 700); // kołysanie rozkręca się powoli
+    const faza = ((t - 400) / 1000) * 2 * Math.PI * 1.3; // ok. 1,3 machnięcia na sekundę
+    return { lapa: { kat: KAT_MACHANIA * r + wychyl * sin(faza) * wejscie }, glowa: { kat: -3 * r } } as Poza;
+  };
 /** Gesty ciała. Kąt łapy: 0 = zwisa, dodatni = w górę na zewnątrz (łapa z lewej strony obrazka). */
 const GESTY = {
   stanie: ((t) => ({ glowa: { kat: 1.5 * sin(t / 1400) }, lapa: { kat: 1.5 * sin(t / 1700) } })) as Ruch,
   mowienie: ((t) => ({ glowa: { kat: 2.5 * sin(t / 520) + 1.2 * sin(t / 1100), y: 1.2 * sin(t / 380) }, lapa: { kat: 2 * sin(t / 900) } })) as Ruch,
-  machanie: ((t) => {
-    const r = smooth(t / 700);
-    const fala = t > 500 ? 10 * sin(((t - 500) / 1000) * 2 * Math.PI * 2) * Math.min((t - 500) / 300, 1) : 0;
-    return { lapa: { kat: KAT_MACHANIA * r + fala }, glowa: { kat: -3 * r } };
-  }) as Ruch,
+  machanie: machanie(WYCHYL_MACHANIA),
   /** W prawo, na choinkę; samą łapę wysuwa lapaWskazujaca (płynnie w obie strony). */
   wskazanie: ((t) => ({ glowa: { kat: 2 * smooth(t / 500) } })) as Ruch,
   zadowolenie: ((t) => ({ glowa: { kat: 3 * sin(t / 350) * smooth(t / 300) }, oczy: { wariant: "radosc" }, ogon: { kat: 6 * sin(t / 180) } })) as Ruch,
@@ -32,7 +38,20 @@ const GESTY = {
 export type NazwaRuchu = keyof typeof GESTY;
 
 /** Domyślne rysunki. Każdy ruch je podaje, inaczej mikser trzyma rysunek poprzedniego ruchu do końca przejścia (dwie prawe łapy naraz). */
-const DOMYSLNE: Poza = { prawa: { wariant: "zwykla" }, przod: { wariant: "brak" }, oczy: { wariant: "otwarte" }, usta: { wariant: "X" } };
+const DOMYSLNE: Poza = { prawa: { wariant: "zwykla" }, przod: { wariant: "brak" }, oczy: { wariant: "otwarte" }, usta: { wariant: "X" }, lapaS: { wariant: "brak" }, prawaS: { wariant: "brak" } };
+
+/** Klatki arkusza machania (Pip: ręka wyginana w Blenderze) idą w rytmie 12 na sekundę, jak w kreskówce. */
+export const KLATKA_MACHANIA_MS = 1000 / 12;
+
+/**
+ * Numer klatki arkusza machania albo null (zwykła łapa). `uniesienie` to postęp unoszenia w klatkach (0..unoszenie), `petlaMs` czas od
+ * dojścia ręki na górę: wtedy kręci się pętla machania.
+ */
+export function klatkaMachania(uniesienie: number, petlaMs: number | null, n: { unoszenie: number; petla: number }): number | null {
+  if (uniesienie <= 0) return null;
+  if (uniesienie < n.unoszenie || petlaMs === null) return Math.min(n.unoszenie, Math.ceil(uniesienie)) - 1;
+  return n.unoszenie + (Math.floor(petlaMs / KLATKA_MACHANIA_MS) % n.petla);
+}
 
 export const RUCHY = Object.fromEntries(
   Object.entries(GESTY).map(([nazwa, gest]) => [nazwa, ((t) => ({ ...DOMYSLNE, ...gest(t) })) as Ruch]),
@@ -50,9 +69,16 @@ export function zKlipu(klip: string): NazwaRuchu {
   return "mowienie";
 }
 
-/** Choinka to jedyna rzecz, którą Pip pokazuje łapą (stoi po prawej); przy innych kwestiach zwykłe mówienie. */
+/** Każda postać pokazuje łapą jedną rzecz w bajce (stoi po prawej): Pip choinkę, Mumbo wiewiórkę; przy innych kwestiach zwykłe mówienie. */
 export function tylkoNaChoinke(ruch: NazwaRuchu, klucz: string | undefined): NazwaRuchu {
-  return ruch === "wskazanie" && !klucz?.includes("choinka") ? "mowienie" : ruch;
+  const cel = klucz?.startsWith("/glosy/mumbo/") ? "psotna-wiewiorka" : "choinka";
+  return ruch === "wskazanie" && !klucz?.includes(cel) ? "mowienie" : ruch;
+}
+
+/** Czy wysunąć łapę: ruch wskazania albo zdziwienie, gdy plan nagrania każe wskazać dozwoloną rzecz (mina zdziwienia zostaje). */
+export function czyWskazuje(biezacy: NazwaRuchu, klip: string | undefined, klucz: string | undefined): boolean {
+  if (biezacy === "wskazanie") return true;
+  return biezacy === "zdziwienie" && !!klip && tylkoNaChoinke(zKlipu(klip), klucz) === "wskazanie";
 }
 
 const WYSUW_MS = 250;
@@ -75,6 +101,20 @@ export function lapyRadosci(u: number, tMs: number): { lapa: Poza[string]; prawa
   if (u <= 0) return null;
   const kat = KAT_RADOSCI * (1 - smooth(u)) + 4 * sin(tMs / 180) * u * u;
   return { lapa: { wariant: "swieto", kat: -kat }, prawa: { wariant: "swieto", kat } };
+}
+
+/** Rig z osobnymi rysunkami łap co kilkanaście stopni (Mumbo): kąt pozy to elewacja łapy, rysunek wybiera rozwiazWarianty. */
+
+/** Prawa łapa wskazująca: elewacja w prawo od 0 do `katPunktu` (ujemny: w górę przeciwnie do ruchu wskazówek). */
+export function lapaWskazujacaKatowa(u: number, katPunktu: number): Poza[string] | null {
+  return u > 0 ? { kat: katPunktu * smooth(u) } : null;
+}
+
+/** Radość z rysunkami co kilkanaście stopni: łapy z zestawu „S” unoszą się od 0 do `elewacja`; zwykłe łapy znikają na ten czas. */
+export function lapyRadosciKatowe(u: number, tMs: number, elewacja: number): Poza | null {
+  if (u <= 0) return null;
+  const e = elewacja * smooth(u) + 4 * sin(tMs / 180) * u * u;
+  return { lapa: { wariant: "brak" }, prawa: { wariant: "brak" }, lapaS: { kat: e }, prawaS: { kat: -e } };
 }
 
 const OKRES_ODDECHU = 3500;

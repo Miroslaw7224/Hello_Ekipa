@@ -1,0 +1,180 @@
+{
+  "rozmiar": [
+    540,
+    540
+  ],
+  "kadr": {
+    "skala": 0.42304,
+    "dx": 85.25,
+    "dy": 58.69
+  },
+  "czesci": [
+    {
+      "id": "tulow",
+      "plik": "tulow.png",
+      "rodzic": null,
+      "staw": [
+        484,
+        1003
+      ],
+      "kolejnosc": 5
+    },
+    {
+      "id": "nogi",
+      "plik": "nogi.png",
+      "rodzic": null,
+      "staw": [
+        484,
+        1003
+      ],
+      "kolejnosc": 2
+    },
+    {
+      "id": "lapa",
+      "warianty": {
+        "dol": "lapa-dol.png",
+        "w30": "lapa-w30.png",
+        "w60": "lapa-w60.png",
+        "w90": "lapa-w90.png",
+        "gora": "lapa-gora.png",
+        "trzyma": "lapa-trzyma.png",
+        "brak": "pusta.png"
+      },
+      "katWariantu": {
+        "dol": 0,
+        "w30": 13,
+        "w60": 22,
+        "w90": 64,
+        "gora": 104
+      },
+      "rodzic": "tulow",
+      "staw": [
+        353,
+        480
+      ],
+      "kolejnosc": 3
+    },
+    {
+      "id": "lapaS",
+      "warianty": {
+        "c40": "lapaS-c40.png",
+        "c80": "lapaS-c80.png",
+        "c120": "lapaS-c120.png",
+        "swieto": "lapaS-swieto.png",
+        "brak": "pusta.png"
+      },
+      "katWariantu": {
+        "c40": 19,
+        "c80": 77,
+        "c120": 96,
+        "swieto": 106
+      },
+      "rodzic": "tulow",
+      "staw": [
+        353,
+        480
+      ],
+      "kolejnosc": 3.1
+    },
+    {
+      "id": "prawa",
+      "warianty": {
+        "zwykla": "reka-prawa-zwykla.png",
+        "p30": "reka-prawa-p30.png",
+        "p60": "reka-prawa-p60.png",
+        "wskazuje": "reka-prawa-wskazuje.png",
+        "brak": "pusta.png"
+      },
+      "katWariantu": {
+        "zwykla": 0,
+        "p30": -8,
+        "p60": -46,
+        "wskazuje": -70
+      },
+      "rodzic": "tulow",
+      "staw": [
+        593,
+        480
+      ],
+      "kolejnosc": 4
+    },
+    {
+      "id": "prawaS",
+      "warianty": {
+        "c40": "prawaS-c40.png",
+        "c80": "prawaS-c80.png",
+        "c120": "prawaS-c120.png",
+        "swieto": "prawaS-swieto.png",
+        "brak": "pusta.png"
+      },
+      "katWariantu": {
+        "c40": -21,
+        "c80": -76,
+        "c120": -91,
+        "swieto": -100
+      },
+      "rodzic": "tulow",
+      "staw": [
+        593,
+        480
+      ],
+      "kolejnosc": 4.1
+    },
+    {
+      "id": "przod",
+      "warianty": {
+        "brak": "pusta.png",
+        "mysli": "lapa-mysli.png"
+      },
+      "rodzic": "tulow",
+      "staw": [
+        593,
+        480
+      ],
+      "kolejnosc": 9
+    },
+    {
+      "id": "glowa",
+      "plik": "glowa.png",
+      "rodzic": "tulow",
+      "staw": [
+        468,
+        403
+      ],
+      "kolejnosc": 6
+    },
+    {
+      "id": "oczy",
+      "warianty": {
+        "otwarte": "pusta.png",
+        "zamkniete": "oczy-mrug.png",
+        "radosc": "oczy-radosc.png",
+        "zdziwienie": "oczy-zdziwienie.png"
+      },
+      "rodzic": "glowa",
+      "staw": [
+        468,
+        403
+      ],
+      "kolejnosc": 7
+    },
+    {
+      "id": "usta",
+      "warianty": {
+        "X": "pusta.png",
+        "A": "pusta.png",
+        "B": "usta-B.png",
+        "C": "usta-C.png",
+        "D": "usta-D.png",
+        "E": "usta-E.png",
+        "F": "usta-F.png"
+      },
+      "rodzic": "glowa",
+      "staw": [
+        468,
+        403
+      ],
+      "kolejnosc": 8
+    }
+  ]
+}

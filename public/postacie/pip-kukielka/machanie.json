@@ -1,0 +1,15 @@
+{
+  "plik": "machanie.png",
+  "ukryj": [
+    "lapa",
+    "prawa"
+  ],
+  "x": 47,
+  "y": 266,
+  "w": 745,
+  "h": 507,
+  "skala": 0.75,
+  "kolumny": 8,
+  "unoszenie": 14,
+  "petla": 12
+}

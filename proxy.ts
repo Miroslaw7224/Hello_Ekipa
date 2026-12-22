@@ -5,6 +5,8 @@ import { konfiguracja, sciezkaOtwarta, sprawdzSesje } from "@/contexts/bc_logowa
 export async function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
   if (sciezkaOtwarta(pathname)) return NextResponse.next();
+  // Redakcja (osobna aplikacja na tym komputerze) woła edytor z serwera, więc nie ma ciasteczka; tylko poza produkcją.
+  if (process.env.NODE_ENV !== "production" && /^\/api\/missions\/[^/]+\/edycja$/.test(pathname)) return NextResponse.next();
   const k = konfiguracja();
   if (!k) {
     // Na produkcji brak ustawień = zamknięte; lokalnie praca bez logowania.

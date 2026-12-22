@@ -1,20 +1,21 @@
 "use client";
 import { useContext, useEffect, useRef, useState } from "react";
-import { macierze, razy, rigSchema, rozwiazWarianty, type Macierz, type Rig } from "@/lib/kukielka/kinematyka";
+import { macierze, przenikanie, razy, rigSchema, rozwiazWarianty, type Macierz, type Rig } from "@/lib/kukielka/kinematyka";
 import { Mikser } from "@/lib/kukielka/mikser";
 import { dodaj } from "@/lib/kukielka/poza";
-import { Mruganie, oddech, RUCHY, tylkoNaChoinke, usta, wysuniecie, lapaWskazujaca, lapyRadosci, zKlipu, type CzasyUst, type NazwaRuchu } from "@/lib/kukielka/ruchy";
-import type { Poza as PozaGry } from "@/contexts/bc_missions/schemas";
+import { Mruganie, oddech, RUCHY, tylkoNaChoinke, usta, wysuniecie, lapaWskazujaca, lapaWskazujacaKatowa, klatkaMachania, KLATKA_MACHANIA_MS, lapyRadosci, lapyRadosciKatowe, zKlipu, czyWskazuje, type CzasyUst, type NazwaRuchu } from "@/lib/kukielka/ruchy";
+import type { Postac, Poza as PozaGry } from "@/contexts/bc_missions/schemas";
+import type { Poza as PozaCzesci } from "@/lib/kukielka/poza";
+import { DEV_DOSTEPNY, HISTORIA_KLATEK } from "./trybDev";
 import type { Stan } from "./runner";
 import { ZegarMowy } from "./zegarMowy";
 
-const KATALOG = "/postacie/pip-kukielka/";
-
 type Zaladowana = { rig: Rig; obrazy: Record<string, HTMLImageElement>; czasy: CzasyUst };
 /** Rig i obrazki ładowane raz na moduł: zmiana sceny odmontowuje postać, a ponowne wejście nie czeka i nie miga. */
-let zaladowana: Promise<Zaladowana> | null = null;
-function zaladuj(): Promise<Zaladowana> {
-  zaladowana ??= (async () => {
+const zaladowane: Partial<Record<Postac, Promise<Zaladowana>>> = {};
+function zaladuj(postac: Postac): Promise<Zaladowana> {
+  const KATALOG = `/postacie/${postac}-kukielka/`;
+  zaladowane[postac] ??= (async () => {
     const rig = rigSchema.parse(await (await fetch(KATALOG + "rig.json")).json());
     const pliki = new Set(rig.czesci.flatMap((c) => [c.plik, ...Object.values(c.warianty ?? {})].filter((p): p is string => !!p)));
     const obrazy: Record<string, HTMLImageElement> = {};
@@ -29,7 +30,7 @@ function zaladuj(): Promise<Zaladowana> {
     const czasy = (await (await fetch(KATALOG + "usta.json")).json()) as CzasyUst;
     return { rig, obrazy, czasy };
   })();
-  return zaladowana;
+  return zaladowane[postac];
 }
 
 /** Łapa ruchoma: obraca się w górę i po drodze przechodzi przez rysunki: opuszczona, w połowie, uniesiona (rig.json). */
@@ -42,10 +43,10 @@ function ruchPozy(poza: PozaGry): NazwaRuchu {
 }
 
 /**
- * Pip jako kukiełka (próba, etap 1): części z rig.json rysowane na canvasie, z mikserem ruchów, oddechem, mruganiem
+ * Postać jako kukiełka: części z rig.json rysowane na canvasie, z mikserem ruchów, oddechem, mruganiem
  * i ustami z nagrania (usta.json + zegar mowy). Gesty z planu ruchów też czyta z zegara mowy, więc pauza dźwięku zatrzymuje wszystko razem.
  */
-export function PipKukielka({ poza, mowi, ruchy }: { poza: PozaGry; mowi: boolean; ruchy: Stan["ruchy"] }) {
+export function PipKukielka({ postac, poza, mowi, ruchy }: { postac: Postac; poza: PozaGry; mowi: boolean; ruchy: Stan["ruchy"] }) {
   const plotno = useRef<HTMLCanvasElement>(null);
   const zegar = useContext(ZegarMowy);
   const props = useRef({ poza, mowi, ruchy, zegar });
@@ -57,7 +58,7 @@ export function PipKukielka({ poza, mowi, ruchy }: { poza: PozaGry; mowi: boolea
   useEffect(() => {
     let stop = false;
     let id = 0;
-    void zaladuj().then(({ rig, obrazy, czasy }) => {
+    void zaladuj(postac).then(({ rig, obrazy, czasy }) => {
       const c = plotno.current;
       const ctx = c?.getContext("2d");
       if (stop || !c || !ctx) return;
@@ -68,6 +69,52 @@ export function PipKukielka({ poza, mowi, ruchy }: { poza: PozaGry; mowi: boolea
       const k = rig.kadr ?? { skala: 1, dx: 0, dy: 0 };
       const baza: Macierz = [k.skala * GESTOSC, 0, 0, k.skala * GESTOSC, k.dx * GESTOSC, k.dy * GESTOSC];
       const kolejnosc = [...rig.czesci].sort((a, b) => a.kolejnosc - b.kolejnosc);
+      const historia: PozaCzesci[] = []; // gotowe pozy ostatnich klatek (tylko lokalnie): w pauzie można po nich przewijać
+      const rysuj = (pozaKlatki: PozaCzesci) => {
+        const m = macierze(rig, pozaKlatki);
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.clearRect(0, 0, c.width, c.height);
+        for (const cz of kolejnosc) {
+          const mies = przenikanie(cz, pozaKlatki);
+          if (mies && cz.warianty) {
+            for (const d of mies) {
+              const img = obrazy[cz.warianty[d.wariant]];
+              if (!img) continue;
+              ctx.globalAlpha = d.alfa;
+              ctx.setTransform(...razy(baza, macierze(rig, { ...pozaKlatki, [cz.id]: { ...pozaKlatki[cz.id], wariant: d.wariant, kat: d.kat } })[cz.id]));
+              ctx.drawImage(img, 0, 0);
+            }
+            ctx.globalAlpha = 1;
+            continue;
+          }
+          const wariant = pozaKlatki[cz.id]?.wariant;
+          const plik = cz.plik ?? (cz.warianty && (cz.warianty[wariant ?? ""] ?? Object.values(cz.warianty)[0]));
+          const img = plik ? obrazy[plik] : undefined;
+          if (!img) continue;
+          ctx.setTransform(...razy(baza, m[cz.id]));
+          if (cz.arkusz) {
+            // jedna klatka arkusza („k<numer>”) w swojej ramce kadru warstw; bez numeru część jest pusta
+            if (!wariant?.startsWith("k")) continue;
+            const n = Number(wariant.slice(1));
+            const a = cz.arkusz;
+            const sw = Math.round(a.w * (a.skala ?? 1)); // komórka arkusza bywa zapisana w mniejszej skali (limit rozmiaru obrazu w Safari)
+            const sh = Math.round(a.h * (a.skala ?? 1));
+            ctx.drawImage(img, (n % a.kolumny) * sw, Math.floor(n / a.kolumny) * sh, sw, sh, a.x, a.y, a.w, a.h);
+            continue;
+          }
+          ctx.drawImage(img, 0, 0);
+        }
+      };
+      // Rig z zestawami rysunków co kilkanaście stopni (Mumbo): łapy wybierane po kącie, bez obrotu o 100°
+      // gesty z arkusza klatek (Pip: ręka wyginana siatką z kośćmi w OpenToonz, bez cięcia); część nazywa się tak jak ruch, który ją włącza
+      const czesciArkusza = rig.czesci.filter((c) => c.arkusz);
+      const stanArkusza = czesciArkusza.map(() => ({ uniesienie: 0, petlaOd: null as number | null })); // postęp unoszenia w klatkach, czas dojścia na górę
+      const radoscZArkusza = czesciArkusza.some((c) => c.id === "radosc");
+      const wskazanieZArkusza = czesciArkusza.some((c) => c.id === "wskazywanie"); // wskazująca ręka z tej samej bazy co machanie i radość
+      const katowe = rig.czesci.some((c) => c.id === "lapaS"); // radość z rysunkami co kilkanaście stopni
+      const wskazanieKatowe = !!rig.czesci.find((c) => c.id === "prawa")?.katWariantu; // wskazanie z rysunkami co kilkanaście stopni (Mumbo); Pip ma jeden rysunek wskazującej ręki
+      const katWskazania = Math.min(0, ...Object.values(rig.czesci.find((c) => c.id === "prawa")?.katWariantu ?? {}));
+      const katRadosci = Math.max(0, ...Object.values(rig.czesci.find((c) => c.id === "lapaS")?.katWariantu ?? {}));
       const mikser = new Mikser(RUCHY.stanie, 0);
       const mrug = new Mruganie(Math.random);
       let t = 0;
@@ -82,11 +129,22 @@ export function PipKukielka({ poza, mowi, ruchy }: { poza: PozaGry; mowi: boolea
         id = requestAnimationFrame(klatka);
         const dt = Math.min(50, teraz - ostatni);
         ostatni = teraz;
-        if (document.documentElement.classList.contains("dev-pauza")) return;
+        const el = document.documentElement;
+        if (el.classList.contains("dev-pauza")) {
+          // przewijanie pozy w pauzie: pokazujemy zapamiętaną klatkę sprzed N klatek, symulacja stoi
+          const wstecz = Number(el.dataset.pozaWstecz ?? 0);
+          if (wstecz > 0 && historia.length) {
+            rysuj(historia[Math.max(0, historia.length - 1 - wstecz)]);
+            return;
+          }
+          // przewinięcie kwestii: rysujemy jeszcze 0,6 s, żeby widać było nowe miejsce
+          if (Date.now() - Number(el.dataset.przewin ?? 0) > 600) return;
+        }
         t += dt;
         const p = props.current;
         const mowa = p.mowi ? p.zegar() : null;
         let nazwa: NazwaRuchu = ruchPozy(p.poza);
+        let klip: string | undefined;
         if (p.mowi) {
           const plan = p.ruchy?.plan ?? [{ od: 0, klip: "talk" }];
           if (p.ruchy && p.ruchy.n !== planN) {
@@ -95,6 +153,7 @@ export function PipKukielka({ poza, mowi, ruchy }: { poza: PozaGry; mowi: boolea
           }
           const ms = mowa ? mowa.ms : (p.ruchy?.startMs ?? 0) + (t - mowaOd);
           const aktywny = [...plan].reverse().find((w) => w.od <= ms) ?? plan[0];
+          klip = aktywny.klip;
           if (nazwa === "stanie" || p.poza === "happy") nazwa = tylkoNaChoinke(zKlipu(aktywny.klip), mowa?.klucz);
         }
         if (nazwa !== biezacy) {
@@ -104,28 +163,51 @@ export function PipKukielka({ poza, mowi, ruchy }: { poza: PozaGry; mowi: boolea
         const pozaRuchu = dodaj(mikser.poza(t), oddech(t));
         // oczy i usta to osobne łatki na tej samej głowie, więc mrugnięcie nie zamyka ust w pół słowa
         const wolna = pozaRuchu.prawa?.wariant === "zwykla"; // nie zajęta myśleniem ani radością
-        wysunieta = wolna ? wysuniecie(wysunieta, biezacy === "wskazanie", dt) : 0;
-        const wskazujaca = lapaWskazujaca(wysunieta);
+        wysunieta = wolna && !wskazanieZArkusza ? wysuniecie(wysunieta, czyWskazuje(biezacy, klip, mowa?.klucz), dt) : 0;
+        const wskazujaca = wskazanieKatowe ? lapaWskazujacaKatowa(wysunieta, katWskazania) : lapaWskazujaca(wysunieta);
         if (wolna && wskazujaca) pozaRuchu.prawa = wskazujaca;
+        // po wyborze rysunku z kąta: radość podmienia obie łapy
+        uniesione = wolna ? wysuniecie(uniesione, biezacy === "radosc", dt) : 0;
+        if (katowe && !radoscZArkusza) Object.assign(pozaRuchu, lapyRadosciKatowe(uniesione, t, katRadosci));
         // mrugnięcie i usta z nagrania mają pierwszeństwo przed miną z ruchu
         if (mrug.oczy(t) === "zamkniete") pozaRuchu.oczy = { wariant: "zamkniete" };
         if (mowa) pozaRuchu.usta = { wariant: usta(czasy, mowa) };
         const pozaKlatki = rozwiazWarianty(rig, pozaRuchu);
-        // po wyborze rysunku z kąta: radość podmienia obie łapy
-        uniesione = wolna ? wysuniecie(uniesione, biezacy === "radosc", dt) : 0;
-        const radosne = lapyRadosci(uniesione, t);
-        if (radosne) Object.assign(pozaKlatki, radosne);
-        const m = macierze(rig, pozaKlatki);
-        ctx.setTransform(1, 0, 0, 1, 0, 0);
-        ctx.clearRect(0, 0, c.width, c.height);
-        for (const cz of kolejnosc) {
-          const wariant = pozaKlatki[cz.id]?.wariant;
-          const plik = cz.plik ?? (cz.warianty && (cz.warianty[wariant ?? ""] ?? Object.values(cz.warianty)[0]));
-          const img = plik ? obrazy[plik] : undefined;
-          if (!img) continue;
-          ctx.setTransform(...razy(baza, m[cz.id]));
-          ctx.drawImage(img, 0, 0);
+        let gestWidoczny = false;
+        czesciArkusza.forEach((cz, i) => {
+          // unoszenie, pętla gestu i opuszczanie to klatki arkusza; ciało (oddech, głowa, ogon, mruganie) rusza się dalej jak zwykle
+          const a = cz.arkusz!;
+          if (a.spoczynek) return; // spoczynek rysujemy niżej, gdy żaden gest nie zastępuje rąk
+          const s = stanArkusza[i];
+          const aktywny = cz.id === "wskazywanie" ? czyWskazuje(biezacy, klip, mowa?.klucz) : biezacy === cz.id;
+          s.uniesienie = Math.min(a.unoszenie, Math.max(0, s.uniesienie + (aktywny ? dt : -dt) / KLATKA_MACHANIA_MS));
+          s.petlaOd = aktywny && s.uniesienie >= a.unoszenie ? (s.petlaOd ?? t) : null;
+          const k = klatkaMachania(s.uniesienie, s.petlaOd === null ? null : t - s.petlaOd, a);
+          pozaKlatki[cz.id] = { wariant: k === null ? "brak" : "k" + k };
+          // rysunki, które arkusz zastępuje (np. zwykłe łapy), znikają, dopóki gest jest widoczny
+          if (k !== null) {
+            gestWidoczny = true;
+            for (const id of a.ukryj ?? ["lapa"]) pozaKlatki[id] = { ...pozaKlatki[id], wariant: "brak" };
+          }
+        });
+        czesciArkusza.forEach((cz) => {
+          // ręka w spoczynku pochodzi z tej samej bazy co gesty (pierwsza klatka unoszenia), więc start gestu pasuje do ciała co do piksela;
+          // prawa ręka ustępuje starym rysunkom wskazywania i myślenia (dopóki one nie mają własnej bazy)
+          const a = cz.arkusz!;
+          if (!a.spoczynek) return;
+          const pokaz = !gestWidoczny && (cz.id !== "spoczynek_p" || pozaKlatki.prawa?.wariant === "zwykla");
+          pozaKlatki[cz.id] = { wariant: pokaz ? "k0" : "brak" };
+          if (pokaz) for (const id of a.ukryj ?? ["lapa"]) pozaKlatki[id] = { ...pozaKlatki[id], wariant: "brak" };
+        });
+        if (!katowe && !radoscZArkusza) {
+          const radosne = lapyRadosci(uniesione, t);
+          if (radosne) Object.assign(pozaKlatki, radosne);
         }
+        if (DEV_DOSTEPNY) {
+          historia.push(pozaKlatki);
+          if (historia.length > HISTORIA_KLATEK) historia.shift();
+        }
+        rysuj(pozaKlatki);
       };
       setGotowa(true);
       id = requestAnimationFrame(klatka);
@@ -134,12 +216,12 @@ export function PipKukielka({ poza, mowi, ruchy }: { poza: PozaGry; mowi: boolea
       stop = true;
       cancelAnimationFrame(id);
     };
-  }, []);
+  }, [postac]);
 
   return (
     <canvas
       ref={plotno}
-      data-testid="kukielka-pip"
+      data-testid={"kukielka-" + postac}
       style={{ height: "100%", width: "auto", display: "block", opacity: gotowa ? 1 : 0, filter: "drop-shadow(0 6px 6px rgba(0,0,0,0.4))" }}
     />
   );

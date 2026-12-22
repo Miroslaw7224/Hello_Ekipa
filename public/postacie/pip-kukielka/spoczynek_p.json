@@ -1,0 +1,15 @@
+{
+  "plik": "spoczynek_p.png",
+  "ukryj": [
+    "prawa"
+  ],
+  "x": 512,
+  "y": 447,
+  "w": 280,
+  "h": 326,
+  "skala": 1.0,
+  "kolumny": 1,
+  "unoszenie": 1,
+  "petla": 1,
+  "spoczynek": true
+}

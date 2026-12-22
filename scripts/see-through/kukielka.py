@@ -7,23 +7,20 @@ import os
 import sys
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
+from wspolne import Kadr
+
 B, U = sys.argv[1], sys.argv[2]
+DODATKOWE = sys.argv[3:]  # katalogi z pozami pośrednimi rąk (pip_wave_60/90, pip_celebrate_50/90)
 OUT = 'public/postacie/pip-kukielka/'
 N = 1024
-L = lambda p, n: Image.open(os.path.join(B, p, n + '.png')).convert('RGBA')
+katalog_pozy = lambda p: next((b for b in [*DODATKOWE, B] if os.path.isdir(os.path.join(b, p))), B)
+ma_poze = lambda p: os.path.isdir(os.path.join(katalog_pozy(p), p))
+L = lambda p, n: Image.open(os.path.join(katalog_pozy(p), p, n + '.png')).convert('RGBA')
 zapisz = lambda im, n: im.save(OUT + n + '.png', optimize=True)
 
 
-def nowy_kadr(sciezka):
-    """Oryginał z Flow 2720x1530 -> układ warstw (ten sam prostokąt co crop.py, dopełniony do kwadratu)."""
-    c = Image.open(sciezka).convert('RGB').crop((760, 40, 2080, 1500))
-    k = Image.new('RGB', (1460, 1460), 'white')
-    k.paste(c, (70, 0))
-    return k.resize((N, N), Image.LANCZOS)
-
-
-def punkt(x, y):
-    return (round((x - 690) * N / 1460), round((y - 40) * N / 1460))
+KADR = Kadr((760, 40, 2080, 1500))
+nowy_kadr, latka = KADR.obraz, KADR.latka
 
 
 def reka(p, lewa, oryginal):
@@ -89,18 +86,6 @@ def glowa():
     return src
 
 
-def latka(obraz, wzor, pola, obrys):
-    """Tylko piksele różne od głowy bazowej, w podanych polach (współrzędne oryginału) i wewnątrz głowy."""
-    d = ImageChops.difference(obraz, wzor).convert('L').point(lambda v: 255 if v > 18 else 0)
-    m = Image.new('L', d.size, 0)
-    for x0, y0, x1, y1 in pola:
-        pole = punkt(x0, y0) + punkt(x1, y1)
-        m.paste(d.crop(pole), pole[:2])
-    wynik = obraz.convert('RGBA')
-    wynik.putalpha(ImageChops.multiply(m.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(1)), obrys))
-    return wynik
-
-
 NADGARSTEK = (737, 440)
 g = glowa()
 obrys = g.getchannel('A').filter(ImageFilter.MinFilter(7))
@@ -145,9 +130,57 @@ mysli = reka('pip_think_lapa', False, 'pip_think_lapa').getchannel('A').filter(I
 przod = nowy_kadr('/mnt/c/Blender/pip_think_lapa.jpg').convert('RGBA')
 przod.putalpha(mysli.filter(ImageFilter.GaussianBlur(0.7)))
 zapisz(przod, 'lapa-mysli')
-for nazwa, p, o in (('dol', 'pip_mrugniecie', 'pip_mrugniecie'), ('gora', 'pip_baza', 'pip_wave'),
-                    ('swieto', 'pip_celebrate', 'pip_celebrate')):
+POZY_LAPY = [('dol', 'pip_mrugniecie', 'pip_mrugniecie'), ('gora', 'pip_baza', 'pip_wave'), ('swieto', 'pip_celebrate', 'pip_celebrate')]
+if ma_poze('pip_wave_60'):  # pozy pośrednie: bez nich podmiana dol ↔ gora przy 60° daje skok (zob. uwagi animacje-2d)
+    POZY_LAPY += [('w60', 'pip_wave_60', 'pip_wave_60'), ('w90', 'pip_wave_90', 'pip_wave_90')]
+for nazwa, p, o in POZY_LAPY:
     zapisz(reka(p, True, o), 'lapa-' + nazwa)
+
+
+def elewacja_lapy(plik):
+    """Kąt łapy: 0 = zwisa pionowo, rośnie w górę na zewnątrz (z środka ciężkości maski względem barku)."""
+    a = Image.open(OUT + plik).convert('RGBA').getchannel('A').point(lambda v: 255 if v > 128 else 0)
+    pts = [(x, y) for y in range(N) for x in range(N) if a.getpixel((x, y)) and x < 370]
+    cx, cy = sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
+    return math.degrees(math.atan2(370 - cx, cy - 500))
+
+
+KATY_LAPY = {k: elewacja_lapy(f'lapa-{k}.png') for k, _, _ in POZY_LAPY if k != 'swieto'}
+KATY_LAPY = {k: round(v - KATY_LAPY['dol'], 1) for k, v in KATY_LAPY.items()}
+if ma_poze('pip_wave_60'):
+    przesuniecie = 107 - KATY_LAPY['gora']
+    KATY_LAPY['gora'] = 107  # = KAT_MACHANIA w lib/kukielka/ruchy.ts: u góry machanie rysuje ten rysunek bez obrotu
+print('kąty lewej ręki (względem opuszczonej):', KATY_LAPY)
+
+# Radość: osobne rysunki obu rąk co kilkadziesiąt stopni (jak u Mumbo: lapaS i prawaS), kąt mierzony z maski względem ręki zwisającej.
+RADOSC = [('c50', 'pip_celebrate_50'), ('c90', 'pip_celebrate_90')] if ma_poze('pip_celebrate_50') else []
+WAR_S, KAT_S = {'lapaS': {}, 'prawaS': {}}, {'lapaS': {}, 'prawaS': {}}
+
+
+def elewacja_prawej(plik):
+    a = Image.open(OUT + plik).convert('RGBA').getchannel('A').point(lambda v: 255 if v > 128 else 0)
+    pts = [(x, y) for y in range(N) for x in range(N) if a.getpixel((x, y)) and x > 545]
+    cx, cy = sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
+    return -math.degrees(math.atan2(cx - 545, cy - 505))
+
+
+if RADOSC:
+    baza_lewa, baza_prawa = elewacja_lapy('lapa-dol.png'), elewacja_prawej('reka-prawa.png')
+    for k, p in RADOSC + [('swieto', 'pip_celebrate')]:
+        if k != 'swieto':
+            zapisz(reka(p, True, p), 'lapaS-' + k)
+            zapisz(reka(p, False, p), 'prawaS-' + k)
+        pl = 'lapaS-' + k if k != 'swieto' else 'lapa-swieto'
+        pp = 'prawaS-' + k if k != 'swieto' else 'reka-prawa-swieto'
+        WAR_S['lapaS'][k], WAR_S['prawaS'][k] = pl + '.png', pp + '.png'
+        KAT_S['lapaS'][k] = round(elewacja_lapy(pl + '.png') - baza_lewa, 1)
+        KAT_S['prawaS'][k] = round(elewacja_prawej(pp + '.png') - baza_prawa, 1)
+    print('kąty radości:', KAT_S)
+
+
+# Machanie: klatki całej, niepociętej ręki wyginanej w Blenderze siatką z kośćmi (arkusz z arkusz_machania.py);
+# cięcie rysunku w łokciu i nadgarstku dawało widoczne szwy konturu.
+GESTY_ARKUSZE = [(g, json.load(open(OUT + g + '.json'))) for g in ('machanie', 'radosc', 'wskazywanie', 'spoczynek_l', 'spoczynek_p') if os.path.exists(OUT + g + '.json')]
 
 # Kadr gry 540x540: Pip 415 px wysokości, stopy w (290, 483).
 czubek = g.getchannel('A').getbbox()[1]
@@ -156,7 +189,7 @@ skala = 415 / (dol - czubek)
 STOPY = [(stopy_x0 + stopy_x1) // 2, dol]
 SZYJA, BARK, NASADA = [465, 420], [370, 500], [560, 760]
 czesc = lambda i, rodzic, staw, kolejnosc, **reszta: {'id': i, **reszta, 'rodzic': rodzic, 'staw': staw, 'kolejnosc': kolejnosc}
-lapka = {k: f'lapa-{k}.png' for k in ('dol', 'gora', 'swieto')}
+lapka = {**{k: f'lapa-{k}.png' for k, _, _ in POZY_LAPY}, 'brak': 'pusta.png'}
 rig = {
     'rozmiar': [540, 540],
     'kadr': {'skala': round(skala, 5), 'dx': round(290 - skala * STOPY[0], 2), 'dy': round(483 - skala * STOPY[1], 2)},
@@ -164,7 +197,10 @@ rig = {
         czesc('tulow', None, STOPY, 5, plik='tulow.png'),
         czesc('ogon', 'tulow', NASADA, 1, plik='ogon.png'),
         czesc('nogi', None, STOPY, 2, plik='nogi.png'),
-        czesc('lapa', 'tulow', BARK, 3, warianty=lapka, katWariantu={'dol': 0, 'gora': 120}),
+        czesc('lapa', 'tulow', BARK, 3, warianty=lapka, katWariantu=KATY_LAPY if ma_poze('pip_wave_60') else {'dol': 0, 'gora': 120}),
+        *([czesc('lapaS', 'tulow', BARK, 3.1, warianty={**WAR_S['lapaS'], 'brak': 'pusta.png'}, katWariantu=KAT_S['lapaS']),
+           czesc('prawaS', 'tulow', [545, 505], 4.1, warianty={**WAR_S['prawaS'], 'brak': 'pusta.png'}, katWariantu=KAT_S['prawaS'])] if RADOSC else []),
+        *[czesc(g, 'tulow', BARK, 3.02 + 0.001 * i, plik=m['plik'], arkusz={k: v for k, v in m.items() if k != 'plik'}) for i, (g, m) in enumerate(GESTY_ARKUSZE)],
         czesc('prawa', 'tulow', [545, 505], 4, warianty={'zwykla': 'reka-prawa.png', 'swieto': 'reka-prawa-swieto.png', 'brak': 'pusta.png', 'wskazuje': 'reka-prawa-wskazuje.png'}),
         czesc('przod', 'tulow', [650, 500], 9, warianty={'brak': 'pusta.png', 'mysli': 'lapa-mysli.png'}),
         czesc('glowa', 'tulow', SZYJA, 6, plik='glowa.png'),

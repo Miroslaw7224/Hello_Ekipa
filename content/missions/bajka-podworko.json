@@ -6,7 +6,7 @@
       "tlo": "/tla/podworko.jpg",
       "postac": "mumbo",
       "postacX": 25,
-      "postacWys": 62,
+      "postacWys": 64,
       "snieg": true
     }
   },
@@ -55,8 +55,8 @@
       "scena": "podworko",
       "obraz": "/przedmioty/wiewiorka.png",
       "podpis": "wiewiórka",
-      "x": 89,
-      "y": 71,
+      "x": 88.1,
+      "y": 69.7,
       "szer": 13,
       "poczatkowo": false,
       "dotykalny": false,
@@ -361,7 +361,7 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Hurra! Wszystkie bombki wróciły! Wiewiórka macha nam ogonkiem. Oto Twoja naklejka!"
+          "tekst": "Hurra! Wszystkie bombki wróciły! Oto Twoja naklejka!"
         }
       ],
       "poza": "celebrate",
