@@ -62,7 +62,9 @@ Nie zamawiaj póz „w połowie ruchu”: ruch robi obrót rysunku od dołu. Prz
 - Strażnik poleceń blokuje `mv` z gwiazdką na ścieżkach domowych: przenoś pliki pojedynczo, ścieżkami od `~/`.
 - Lokalna gra wymaga logowania (dane podaje użytkownik; nie zapisuj ich w plikach).
 
-## Co w kodzie jest jeszcze tylko pod Pipa (zrób przed Mumbo)
+## Co w kodzie jest jeszcze tylko pod Pipa
+
+Stan 2026-12-20: `usta.py` ma ustawienia per postać, wspólne funkcje są w `wspolne.py`, Mumbo składa `kukielka_mumbo.py`. Pod Pipa zostały `nagraj.py`, komponent i `ruchy.ts`. Lista sprzed Mumbo:
 
 - `kukielka.py`: nazwy `pip_*`, prostokąt wycięcia, ramki oczu i ust, wielokąt szyi, stawy barków, nadgarstek i pasek zegarka, ścieżka wyjścia.
 - `usta.py`, `nagraj.py`: te same ramki i tylko `public/glosy/pip`.

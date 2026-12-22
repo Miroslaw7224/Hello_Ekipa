@@ -34,82 +34,82 @@
  "mumbo/pl-brawo-to-jest-kolor-czerwony": [
   {
    "s": "Brawo!",
-   "od": 160,
-   "do": 670
+   "od": 0,
+   "do": 760
   },
   {
    "s": "To",
-   "od": 670,
-   "do": 1270
+   "od": 1160,
+   "do": 1380
   },
   {
    "s": "jest",
-   "od": 1270,
-   "do": 1500
+   "od": 1380,
+   "do": 1680
   },
   {
    "s": "kolor",
-   "od": 1500,
+   "od": 1680,
    "do": 2180
   },
   {
-   "s": "czerwony.",
+   "s": "czerwony!",
    "od": 2180,
-   "do": 3320
+   "do": 2900
   }
  ],
  "mumbo/pl-brawo-to-jest-kolor-niebieski": [
   {
    "s": "Brawo!",
-   "od": 80,
-   "do": 760
+   "od": 0,
+   "do": 740
   },
   {
    "s": "To",
-   "od": 760,
-   "do": 1320
+   "od": 1140,
+   "do": 1380
   },
   {
    "s": "jest",
-   "od": 1320,
-   "do": 1330
+   "od": 1380,
+   "do": 1760
   },
   {
    "s": "kolor",
-   "od": 1330,
-   "do": 1860
+   "od": 1760,
+   "do": 2340
   },
   {
-   "s": "niebieski.",
-   "od": 1860,
-   "do": 3000
+   "s": "niebieski!",
+   "od": 2340,
+   "do": 3120
   }
  ],
  "mumbo/pl-brawo-to-jest-kolor-zielony": [
   {
    "s": "Brawo!",
-   "od": 160,
-   "do": 1060
+   "od": 0,
+   "do": 780
   },
   {
    "s": "To",
-   "od": 1060,
-   "do": 1170
+   "od": 1160,
+   "do": 1400
   },
   {
    "s": "jest",
-   "od": 1170,
-   "do": 1740
+   "od": 1400,
+   "do": 1720
   },
   {
    "s": "kolor",
-   "od": 1740,
-   "do": 1910
+   "od": 1720,
+   "do": 2280
   },
   {
    "s": "zielony.",
-   "od": 1910,
-   "do": 2780
+   "od": 2280,
+   "do": 2880
   }
  ],
  "mumbo/pl-brawo-to-jest-kolor-zloty": [
@@ -142,28 +142,28 @@
  "mumbo/pl-brawo-to-jest-kolor-zolty": [
   {
    "s": "Brawo!",
-   "od": 170,
-   "do": 860
+   "od": 0,
+   "do": 780
   },
   {
    "s": "To",
-   "od": 860,
-   "do": 1630
+   "od": 1160,
+   "do": 1400
   },
   {
    "s": "jest",
-   "od": 1630,
-   "do": 1790
+   "od": 1400,
+   "do": 1660
   },
   {
    "s": "kolor",
-   "od": 1790,
-   "do": 2550
+   "od": 1660,
+   "do": 2160
   },
   {
    "s": "żółty!",
-   "od": 2550,
-   "do": 3360
+   "od": 2160,
+   "do": 2800
   }
  ],
  "mumbo/pl-brawo-to-jest-mleko": [
@@ -213,23 +213,23 @@
  "mumbo/pl-brawo-to-jest-snieg": [
   {
    "s": "Brawo!",
-   "od": 80,
-   "do": 770
+   "od": 0,
+   "do": 820
   },
   {
    "s": "To",
-   "od": 770,
-   "do": 1320
+   "od": 1160,
+   "do": 1480
   },
   {
    "s": "jest",
-   "od": 1320,
-   "do": 1510
+   "od": 1480,
+   "do": 1800
   },
   {
    "s": "śnieg!",
-   "od": 1510,
-   "do": 2520
+   "od": 1800,
+   "do": 2580
   }
  ],
  "mumbo/pl-brawo-to-jest-wiewiorka": [
@@ -273,63 +273,63 @@
  ],
  "mumbo/pl-brawo": [
   {
-   "s": "Brawo!",
-   "od": 70,
-   "do": 700
+   "s": "Bravo!",
+   "od": 0,
+   "do": 680
   }
  ],
  "mumbo/pl-czesc-jestem-mumbo-zobacz-male-slady-na-sniegu": [
   {
-   "s": "Cześć,",
-   "od": 40,
-   "do": 670
+   "s": "Cześć!",
+   "od": 0,
+   "do": 680
   },
   {
-   "s": "jestem",
-   "od": 670,
-   "do": 1230
+   "s": "Jestem",
+   "od": 800,
+   "do": 1200
   },
   {
-   "s": "Mambo.",
-   "od": 1230,
-   "do": 1970
+   "s": "Mumbo!",
+   "od": 1280,
+   "do": 2080
   },
   {
    "s": "Zobacz,",
-   "od": 1970,
-   "do": 2750
+   "od": 2320,
+   "do": 3120
   },
   {
    "s": "małe",
-   "od": 2750,
-   "do": 3170
+   "od": 3280,
+   "do": 3520
   },
   {
    "s": "ślady",
-   "od": 3170,
-   "do": 3530
+   "od": 3600,
+   "do": 4000
   },
   {
    "s": "na",
-   "od": 3530,
-   "do": 3710
+   "od": 4080,
+   "do": 4160
   },
   {
-   "s": "śniegu.",
-   "od": 3710,
-   "do": 4540
+   "s": "śniegu!",
+   "od": 4240,
+   "do": 5040
   }
  ],
  "mumbo/pl-dobra-proba": [
   {
    "s": "Dobra",
-   "od": 60,
-   "do": 410
+   "od": 0,
+   "do": 640
   },
   {
-   "s": "próba.",
-   "od": 410,
-   "do": 1080
+   "s": "próba!",
+   "od": 720,
+   "do": 1600
   }
  ],
  "mumbo/pl-hurra-wiewiorka-uciekla-a-bombki-sa-nasze-mniam-czuje-pierni": [
@@ -444,8 +444,8 @@
  "mumbo/pl-hurra": [
   {
    "s": "Hurra!",
-   "od": 220,
-   "do": 2000
+   "od": 0,
+   "do": 1040
   }
  ],
  "mumbo/pl-kto-tam-jest-pokaz-wiewiorke": [
@@ -583,64 +583,84 @@
  ],
  "mumbo/pl-och-psotna-wiewiorka-bawila-sie-naszymi-bombkami-i-porozrzuc": [
   {
-   "s": "Och,",
-   "od": 50,
-   "do": 510
+   "s": "Och!",
+   "od": 0,
+   "do": 560
   },
   {
-   "s": "psotna",
-   "od": 510,
-   "do": 1160
+   "s": "Psotna",
+   "od": 880,
+   "do": 1360
   },
   {
    "s": "wiewiórka",
-   "od": 1160,
-   "do": 2160
+   "od": 1440,
+   "do": 2080
   },
   {
    "s": "bawiła",
    "od": 2160,
-   "do": 2710
+   "do": 2480
   },
   {
    "s": "się",
-   "od": 2710,
-   "do": 2930
+   "od": 2560,
+   "do": 2680
   },
   {
    "s": "naszymi",
-   "od": 2930,
-   "do": 3530
+   "od": 2720,
+   "do": 3040
   },
   {
    "s": "bombkami",
-   "od": 3530,
-   "do": 4260
+   "od": 3200,
+   "do": 3680
   },
   {
    "s": "i",
-   "od": 4260,
-   "do": 4590
+   "od": 3920,
+   "do": 4000
   },
   {
    "s": "porozrzucała",
-   "od": 4590,
-   "do": 5300
+   "od": 4080,
+   "do": 4800
   },
   {
    "s": "je",
-   "od": 5300,
-   "do": 5490
+   "od": 4880,
+   "do": 4960
   },
   {
    "s": "po",
-   "od": 5490,
-   "do": 5630
+   "od": 5040,
+   "do": 5120
   },
   {
    "s": "śniegu.",
-   "od": 5630,
-   "do": 6440
+   "od": 5280,
+   "do": 5880
+  },
+  {
+   "s": "Pomóż",
+   "od": 6080,
+   "do": 6480
+  },
+  {
+   "s": "mi",
+   "od": 6520,
+   "do": 6560
+  },
+  {
+   "s": "je",
+   "od": 6640,
+   "do": 6720
+  },
+  {
+   "s": "zebrać!",
+   "od": 6800,
+   "do": 7680
   }
  ],
  "mumbo/pl-pierniczki-i-mleko-sa-juz-w-moim-food-trucku-pokaz-food-truc": [
@@ -730,13 +750,13 @@
  "mumbo/pl-po-angielsku": [
   {
    "s": "Po",
-   "od": 50,
-   "do": 630
+   "od": 0,
+   "do": 240
   },
   {
-   "s": "angielsku",
-   "od": 630,
-   "do": 1840
+   "s": "angielsku:",
+   "od": 320,
+   "do": 1440
   }
  ],
  "mumbo/pl-pokaz-czerwona-bombke": [
@@ -771,18 +791,18 @@
  "mumbo/pl-pokaz-niebieska-bombke": [
   {
    "s": "Pokaż",
-   "od": 40,
-   "do": 390
+   "od": 0,
+   "do": 480
   },
   {
    "s": "niebieską",
-   "od": 390,
-   "do": 1090
+   "od": 640,
+   "do": 1280
   },
   {
-   "s": "bombkę.",
-   "od": 1090,
-   "do": 1840
+   "s": "bombkę!",
+   "od": 1360,
+   "do": 2240
   }
  ],
  "mumbo/pl-pokaz-pierniczka": [
@@ -800,18 +820,18 @@
  "mumbo/pl-pokaz-zielona-bombke": [
   {
    "s": "Pokaż",
-   "od": 40,
-   "do": 650
+   "od": 0,
+   "do": 480
   },
   {
    "s": "zieloną",
-   "od": 650,
-   "do": 1560
+   "od": 640,
+   "do": 1120
   },
   {
-   "s": "bombkę.",
-   "od": 1560,
-   "do": 2740
+   "s": "bombkę!",
+   "od": 1280,
+   "do": 2080
   }
  ],
  "mumbo/pl-pokaz-zlota-bombke": [
@@ -834,18 +854,18 @@
  "mumbo/pl-pokaz-zolta-bombke": [
   {
    "s": "Pokaż",
-   "od": 60,
-   "do": 650
+   "od": 0,
+   "do": 560
   },
   {
    "s": "żółtą",
-   "od": 650,
-   "do": 1300
+   "od": 640,
+   "do": 1120
   },
   {
-   "s": "bombkę.",
-   "od": 1300,
-   "do": 2480
+   "s": "bombkę!",
+   "od": 1200,
+   "do": 2000
   }
  ],
  "mumbo/pl-powiedz-glosno": [
@@ -896,9 +916,9 @@
  ],
  "mumbo/pl-powiedz": [
   {
-   "s": "Powiedz.",
-   "od": 90,
-   "do": 540
+   "s": "Powiedz:",
+   "od": 0,
+   "do": 960
   }
  ],
  "mumbo/pl-raz-dwa-trzy-powiedz": [
@@ -925,38 +945,33 @@
  ],
  "mumbo/pl-sprobujmy-jeszcze-raz": [
   {
-   "s": "Spróbuj",
-   "od": 70,
-   "do": 700
-  },
-  {
-   "s": "me",
-   "od": 700,
-   "do": 900
+   "s": "Spróbujmy",
+   "od": 0,
+   "do": 720
   },
   {
    "s": "jeszcze",
-   "od": 900,
-   "do": 1600
+   "od": 880,
+   "do": 1280
   },
   {
-   "s": "raz.",
-   "od": 1600,
-   "do": 1980
+   "s": "raz!",
+   "od": 1360,
+   "do": 2080
   }
  ],
  "mumbo/pl-super": [
   {
    "s": "Super!",
-   "od": 110,
-   "do": 2000
+   "od": 0,
+   "do": 1040
   }
  ],
  "mumbo/pl-swietnie": [
   {
-   "s": "Świetnie.",
-   "od": 70,
-   "do": 860
+   "s": "Świetnie!",
+   "od": 0,
+   "do": 1120
   }
  ],
  "mumbo/pl-wiewiorka-trzyma-bombke-jakiego-jest-koloru-pokaz-taka-sama": [
@@ -993,29 +1008,29 @@
  ],
  "mumbo/pl-zimno-pokaz-gdzie-jest-snieg": [
   {
-   "s": "Zimno.",
-   "od": 60,
-   "do": 840
+   "s": "Zimno!",
+   "od": 0,
+   "do": 700
   },
   {
-   "s": "Pokaż,",
-   "od": 1520,
-   "do": 1590
+   "s": "Pokaż",
+   "od": 980,
+   "do": 1600
   },
   {
    "s": "gdzie",
-   "od": 1590,
-   "do": 1920
+   "od": 1600,
+   "do": 1960
   },
   {
    "s": "jest",
-   "od": 1920,
+   "od": 1960,
    "do": 2280
   },
   {
-   "s": "śnieg.",
+   "s": "śnieg!",
    "od": 2280,
-   "do": 3040
+   "do": 2860
   }
  ],
  "pip/pl-brawo-to-jest-choinka": [
@@ -1628,9 +1643,9 @@
  ],
  "mumbo/blue": [
   {
-   "s": "Blue,",
-   "od": 150,
-   "do": 720
+   "s": "blue!",
+   "od": 0,
+   "do": 600
   }
  ],
  "mumbo/cookie-and-milk": [
@@ -1719,9 +1734,9 @@
  ],
  "mumbo/green": [
   {
-   "s": "Green.",
-   "od": 90,
-   "do": 1900
+   "s": "green!",
+   "od": 0,
+   "do": 600
   }
  ],
  "mumbo/hello-i-m-mumbo-look-little-footprints-in-the-snow": [
@@ -1888,9 +1903,9 @@
  ],
  "mumbo/red": [
   {
-   "s": "Red.",
-   "od": 90,
-   "do": 500
+   "s": "red!",
+   "od": 0,
+   "do": 600
   }
  ],
  "mumbo/say-it-again-cookie-and-milk": [
@@ -1964,9 +1979,9 @@
  ],
  "mumbo/snow": [
   {
-   "s": "Snow.",
-   "od": 400,
-   "do": 1000
+   "s": "snow!",
+   "od": 0,
+   "do": 600
   }
  ],
  "mumbo/someone-ran-away-look-balls-in-the-snow": [
@@ -2258,9 +2273,9 @@
  ],
  "mumbo/yellow": [
   {
-   "s": "Yellow.",
-   "od": 470,
-   "do": 1440
+   "s": "yellow!",
+   "od": 0,
+   "do": 600
   }
  ],
  "mumbo/yes-blue-say-it-with-me-blue": [
@@ -3198,6 +3213,85 @@
    "s": "tree",
    "od": 480,
    "do": 740
+  }
+ ],
+ "mumbo/pl-pomozesz-mi-odnalezc-bombki-widzisz-gdzies-czerwona-bombke": [
+  {
+   "s": "Pomożesz",
+   "od": 0,
+   "do": 480
+  },
+  {
+   "s": "mi",
+   "od": 560,
+   "do": 640
+  },
+  {
+   "s": "odnaleźć",
+   "od": 760,
+   "do": 1240
+  },
+  {
+   "s": "bombki?",
+   "od": 1280,
+   "do": 2120
+  },
+  {
+   "s": "Widzisz",
+   "od": 2400,
+   "do": 2800
+  },
+  {
+   "s": "gdzieś",
+   "od": 2840,
+   "do": 3120
+  },
+  {
+   "s": "czerwoną",
+   "od": 3200,
+   "do": 3680
+  },
+  {
+   "s": "bombkę?",
+   "od": 3760,
+   "do": 4560
+  }
+ ],
+ "mumbo/pl-hurra-wszystkie-bombki-wrocily-oto-twoja-naklejka": [
+  {
+   "s": "Hurra!",
+   "od": 0,
+   "do": 720
+  },
+  {
+   "s": "Wszystkie",
+   "od": 960,
+   "do": 1520
+  },
+  {
+   "s": "bombki",
+   "od": 1600,
+   "do": 2000
+  },
+  {
+   "s": "wróciły!",
+   "od": 2200,
+   "do": 2720
+  },
+  {
+   "s": "Oto",
+   "od": 3120,
+   "do": 3440
+  },
+  {
+   "s": "Twoja",
+   "od": 3560,
+   "do": 3760
+  },
+  {
+   "s": "naklejka!",
+   "od": 3840,
+   "do": 4800
   }
  ]
 }

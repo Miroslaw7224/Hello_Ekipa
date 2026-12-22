@@ -1,7 +1,8 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { tekstMowy, type Misja } from "@/contexts/bc_missions/schemas";
 import { pierwszyKrokSceny } from "./runner";
+import { HISTORIA_KLATEK } from "./trybDev";
 
 function opis(m: Misja, i: number): string {
   const k = m.kroki[i];
@@ -16,6 +17,9 @@ export function PanelDev({
   pomijaj,
   ustawPomijaj,
   skocz,
+  przewin,
+  pauza,
+  ustawPauze,
   edycja,
   ustawEdycje,
   zmienione,
@@ -27,6 +31,9 @@ export function PanelDev({
   pomijaj: boolean;
   ustawPomijaj: (v: boolean) => void;
   skocz: (i: number) => void;
+  przewin: (sek: number) => void;
+  pauza: boolean;
+  ustawPauze: (v: boolean) => void;
   edycja: boolean;
   ustawEdycje: (v: boolean) => void;
   zmienione: number;
@@ -34,6 +41,29 @@ export function PanelDev({
   komunikat: string;
 }) {
   const [otwarty, setOtwarty] = useState(true);
+  const [skok, setSkok] = useState(1); // przewijanie kwestii: sekundy na jedno stuknięcie
+  // Przewijanie pozy w pauzie: ile klatek wstecz od chwili zatrzymania (0 = bieżąca); kukiełka czyta to z atrybutu strony.
+  const [wstecz, setWstecz] = useState(0);
+  const idzDo = (n: number) => {
+    const v = Math.max(0, Math.min(HISTORIA_KLATEK - 1, Math.round(n)));
+    if (!pauza) ustawPauze(true); // przewijanie pozy zatrzymuje bajkę w tym miejscu
+    document.documentElement.dataset.pozaWstecz = String(v);
+    setWstecz(v);
+  };
+  const biezaca = pauza ? wstecz : 0; // po wznowieniu bajki (MisjaApp czyści atrybut) zaczynamy od żywej klatki
+  useEffect(() => {
+    const klawisz = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLElement && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+      if (e.shiftKey && e.key === "ArrowLeft") return idzDo(biezaca + skok * 60);
+      if (e.shiftKey && e.key === "ArrowRight") return idzDo(biezaca - skok * 60);
+      if (e.key === "," || e.key === "<") return idzDo(biezaca + 1);
+      if (e.key === "." || e.key === ">") return idzDo(biezaca - 1);
+      if (e.key === "ArrowLeft") przewin(-skok);
+      if (e.key === "ArrowRight") przewin(skok);
+    };
+    window.addEventListener("keydown", klawisz);
+    return () => window.removeEventListener("keydown", klawisz);
+  });
   const ostatni = misja.kroki.length - 1;
   const przycisk = {
     fontSize: "2.2vmin",
@@ -99,6 +129,43 @@ export function PanelDev({
       </div>
       {otwarty && (
         <>
+          <div style={{ display: "flex", gap: 6, alignItems: "center" }} title="Przewija bieżącą kwestię (strzałki ← →); działa też w pauzie">
+            <button data-testid="dev-wstecz-sek" style={przycisk} onPointerDown={() => przewin(-skok)}>
+              ⏪ {skok} s
+            </button>
+            <button data-testid="dev-naprzod-sek" style={przycisk} onPointerDown={() => przewin(skok)}>
+              {skok} s ⏩
+            </button>
+            {[0.5, 1, 2].map((s) => (
+              <button key={s} data-testid={"dev-skok-" + s} style={{ ...przycisk, background: s === skok ? "rgba(255,213,74,0.45)" : przycisk.background }} onPointerDown={() => setSkok(s)}>
+                {s}
+              </button>
+            ))}
+          </div>
+          <div style={{ display: "flex", gap: 6, alignItems: "center", flexWrap: "wrap" }} title="Przewijanie pozy: zatrzymuje bajkę i cofa postać po zapamiętanych klatkach (ok. 15 s). Klawisze: , i . = klatka, Shift+← → = skok">
+            <button data-testid="dev-poza-wstecz-s" style={przycisk} onPointerDown={() => idzDo(biezaca + skok * 60)}>
+              ◀◀ {skok} s
+            </button>
+            <button data-testid="dev-poza-wstecz" style={przycisk} onPointerDown={() => idzDo(biezaca + 1)}>
+              ◀ kl.
+            </button>
+            <button data-testid="dev-poza-naprzod" style={przycisk} onPointerDown={() => idzDo(biezaca - 1)}>
+              kl. ▶
+            </button>
+            <button data-testid="dev-poza-naprzod-s" style={przycisk} onPointerDown={() => idzDo(biezaca - skok * 60)}>
+              {skok} s ▶▶
+            </button>
+            <input
+              data-testid="dev-poza-suwak"
+              type="range"
+              min={0}
+              max={HISTORIA_KLATEK - 1}
+              value={HISTORIA_KLATEK - 1 - biezaca}
+              onChange={(e) => idzDo(HISTORIA_KLATEK - 1 - Number(e.target.value))}
+              style={{ flex: 1, minWidth: "12vmin" }}
+            />
+            <span style={{ fontSize: "1.8vmin" }}>{pauza ? `−${biezaca} kl. (≈${(biezaca / 60).toFixed(2)} s)` : "poza: żywa"}</span>
+          </div>
           <label style={{ display: "flex", gap: 6, alignItems: "center" }}>
             <input
               data-testid="dev-pomijaj"

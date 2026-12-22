@@ -6,7 +6,7 @@
       "tlo": "/tla/kuchnia.jpg",
       "postac": "mumbo",
       "postacX": 22,
-      "postacWys": 62,
+      "postacWys": 64,
       "snieg": false
     }
   },
@@ -24,8 +24,8 @@
       "scena": "kuchnia",
       "obraz": "/przedmioty/pierniczek-auto.png",
       "podpis": "pierniczek",
-      "x": 34,
-      "y": 90,
+      "x": 42.2,
+      "y": 85,
       "szer": 10,
       "poczatkowo": false,
       "cien": false
@@ -34,8 +34,8 @@
       "scena": "kuchnia",
       "obraz": "/przedmioty/pierniczek-pociag.png",
       "podpis": "pierniczek",
-      "x": 44.5,
-      "y": 90,
+      "x": 91.5,
+      "y": 85.5,
       "szer": 10,
       "poczatkowo": false,
       "cien": false
@@ -44,8 +44,8 @@
       "scena": "kuchnia",
       "obraz": "/przedmioty/pierniczek-lodka.png",
       "podpis": "pierniczek",
-      "x": 55,
-      "y": 90,
+      "x": 57.2,
+      "y": 52.5,
       "szer": 10,
       "poczatkowo": false,
       "cien": false
@@ -54,8 +54,8 @@
       "scena": "kuchnia",
       "obraz": "/przedmioty/pierniczek-samolot.png",
       "podpis": "pierniczek",
-      "x": 65.5,
-      "y": 90,
+      "x": 72.9,
+      "y": 28.5,
       "szer": 10,
       "poczatkowo": false,
       "cien": false
@@ -64,8 +64,8 @@
       "scena": "kuchnia",
       "obraz": "/przedmioty/pierniczek-autobus.png",
       "podpis": "pierniczek",
-      "x": 76,
-      "y": 90,
+      "x": 6.2,
+      "y": 81.1,
       "szer": 10,
       "poczatkowo": false,
       "cien": false
@@ -84,8 +84,8 @@
       "scena": "kuchnia",
       "obraz": "/przedmioty/pierniczek.png",
       "podpis": "pierniczek ludzik",
-      "x": 72,
-      "y": 76,
+      "x": 72.4,
+      "y": 75.1,
       "szer": 10,
       "poczatkowo": false,
       "cien": true

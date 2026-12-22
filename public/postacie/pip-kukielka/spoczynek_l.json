@@ -1,0 +1,15 @@
+{
+  "plik": "spoczynek_l.png",
+  "ukryj": [
+    "lapa"
+  ],
+  "x": 144,
+  "y": 448,
+  "w": 277,
+  "h": 318,
+  "skala": 1.0,
+  "kolumny": 1,
+  "unoszenie": 1,
+  "petla": 1,
+  "spoczynek": true
+}

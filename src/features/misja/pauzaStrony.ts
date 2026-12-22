@@ -21,6 +21,7 @@ export function pauzujStrone(): () => void {
   return () => {
     document.removeEventListener("play", blokuj, true);
     document.documentElement.classList.remove("dev-pauza");
+    delete document.documentElement.dataset.pozaWstecz; // koniec przewijania pozy: znów żywa klatka
     for (const v of doWznowienia) if (v.isConnected) void v.play().catch(() => undefined);
   };
 }

@@ -44,11 +44,16 @@
       "warianty": {
         "dol": "lapa-dol.png",
         "gora": "lapa-gora.png",
-        "swieto": "lapa-swieto.png"
+        "swieto": "lapa-swieto.png",
+        "w60": "lapa-w60.png",
+        "w90": "lapa-w90.png",
+        "brak": "pusta.png"
       },
       "katWariantu": {
-        "dol": 0,
-        "gora": 120
+        "dol": 0.0,
+        "gora": 107,
+        "w60": 24.6,
+        "w90": 66.0
       },
       "rodzic": "tulow",
       "staw": [
@@ -56,6 +61,166 @@
         500
       ],
       "kolejnosc": 3
+    },
+    {
+      "id": "lapaS",
+      "warianty": {
+        "c50": "lapaS-c50.png",
+        "c90": "lapaS-c90.png",
+        "swieto": "lapa-swieto.png",
+        "brak": "pusta.png"
+      },
+      "katWariantu": {
+        "c50": 27.6,
+        "c90": 72.0,
+        "swieto": 109.0
+      },
+      "rodzic": "tulow",
+      "staw": [
+        370,
+        500
+      ],
+      "kolejnosc": 3.1
+    },
+    {
+      "id": "prawaS",
+      "warianty": {
+        "c50": "prawaS-c50.png",
+        "c90": "prawaS-c90.png",
+        "swieto": "reka-prawa-swieto.png",
+        "brak": "pusta.png"
+      },
+      "katWariantu": {
+        "c50": -23.1,
+        "c90": -63.8,
+        "swieto": -96.6
+      },
+      "rodzic": "tulow",
+      "staw": [
+        545,
+        505
+      ],
+      "kolejnosc": 4.1
+    },
+    {
+      "id": "machanie",
+      "plik": "machanie.png",
+      "arkusz": {
+        "ukryj": [
+          "lapa",
+          "prawa"
+        ],
+        "x": 47,
+        "y": 266,
+        "w": 745,
+        "h": 507,
+        "skala": 0.75,
+        "kolumny": 8,
+        "unoszenie": 14,
+        "petla": 12
+      },
+      "rodzic": "tulow",
+      "staw": [
+        370,
+        500
+      ],
+      "kolejnosc": 3.02
+    },
+    {
+      "id": "radosc",
+      "plik": "radosc.png",
+      "arkusz": {
+        "ukryj": [
+          "lapa",
+          "prawa"
+        ],
+        "x": 46,
+        "y": 238,
+        "w": 842,
+        "h": 535,
+        "skala": 0.75,
+        "kolumny": 8,
+        "unoszenie": 14,
+        "petla": 12
+      },
+      "rodzic": "tulow",
+      "staw": [
+        370,
+        500
+      ],
+      "kolejnosc": 3.021
+    },
+    {
+      "id": "wskazywanie",
+      "plik": "wskazywanie.png",
+      "arkusz": {
+        "ukryj": [
+          "lapa",
+          "prawa"
+        ],
+        "x": 144,
+        "y": 353,
+        "w": 737,
+        "h": 464,
+        "skala": 0.75,
+        "kolumny": 8,
+        "unoszenie": 14,
+        "petla": 12
+      },
+      "rodzic": "tulow",
+      "staw": [
+        370,
+        500
+      ],
+      "kolejnosc": 3.022
+    },
+    {
+      "id": "spoczynek_l",
+      "plik": "spoczynek_l.png",
+      "arkusz": {
+        "ukryj": [
+          "lapa"
+        ],
+        "x": 144,
+        "y": 448,
+        "w": 277,
+        "h": 318,
+        "skala": 1.0,
+        "kolumny": 1,
+        "unoszenie": 1,
+        "petla": 1,
+        "spoczynek": true
+      },
+      "rodzic": "tulow",
+      "staw": [
+        370,
+        500
+      ],
+      "kolejnosc": 3.023
+    },
+    {
+      "id": "spoczynek_p",
+      "plik": "spoczynek_p.png",
+      "arkusz": {
+        "ukryj": [
+          "prawa"
+        ],
+        "x": 512,
+        "y": 447,
+        "w": 280,
+        "h": 326,
+        "skala": 1.0,
+        "kolumny": 1,
+        "unoszenie": 1,
+        "petla": 1,
+        "spoczynek": true
+      },
+      "rodzic": "tulow",
+      "staw": [
+        370,
+        500
+      ],
+      "kolejnosc": 3.024
     },
     {
       "id": "prawa",

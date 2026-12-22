@@ -56,9 +56,9 @@ test("ekran startu daje wybór przygody: pokój z Pipem albo podwórko z Mumbo",
   await expect(page.getByTestId("start-podworko")).toBeVisible();
   await page.getByTestId("start-podworko").click();
   await expect(page.getByTestId("scena-podworko")).toBeVisible();
-  // Postać gra wideo na płótnie (kontener nie ma własnej szerokości, więc sprawdzamy płótno).
+  // Postać to kukiełka na płótnie (kontener nie ma własnej szerokości, więc sprawdzamy płótno).
   await expect(page.getByTestId("postac-mumbo")).toBeAttached();
-  await expect(page.getByTestId("wideo-postaci").first()).toBeVisible();
+  await expect(page.getByTestId("kukielka-mumbo")).toBeVisible();
 });
 
 test("po 3 s przytrzymania w rogu otwiera się test mikrofonu", async ({ page }) => {

@@ -29,15 +29,15 @@ interface Props {
   wys: number;
 }
 
-/** Pip to kukiełka; ?kukielka=0 w adresie wraca do starych klipów wideo (do porównania). */
+/** Pip i Mumbo to kukiełki; ?kukielka=0 w adresie wraca do starych klipów wideo (do porównania). */
 const nicNieSubskrybuj = () => () => undefined;
-function useKukielka(postac: TPostac): boolean {
+function useKukielka(): boolean {
   const wAdresie = useSyncExternalStore(nicNieSubskrybuj, () => new URLSearchParams(location.search).get("kukielka") !== "0", () => true);
-  return postac === "pip" && wAdresie;
+  return wAdresie;
 }
 
 export function Postac({ postac, poza, mowi, ruchy, x, wys }: Props) {
-  const kukielka = useKukielka(postac);
+  const kukielka = useKukielka();
   const [alt, setAlt] = useState(false);
   const [bladWidea, setBladWidea] = useState(false);
   const gadaPoIdle = mowi && poza === "idle";
@@ -83,7 +83,7 @@ export function Postac({ postac, poza, mowi, ruchy, x, wys }: Props) {
     <div className="postac anim-wejscie" style={{ left: x + "%", height: wys + "%", zIndex: 85 }} data-testid={"postac-" + postac}>
       {kukielka ? (
         <div style={{ position: "absolute", bottom: "-2%", left: "50%", transform: "translateX(-50%)", height: SKALA_WIDEA * 100 + "%" }}>
-          <PipKukielka poza={poza} mowi={mowi} ruchy={ruchy} />
+          <PipKukielka postac={postac} poza={poza} mowi={mowi} ruchy={ruchy} />
         </div>
       ) : plikWidea ? (
         <>

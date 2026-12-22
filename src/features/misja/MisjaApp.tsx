@@ -168,6 +168,10 @@ export function MisjaApp({
     }
     setPauza(v);
   };
+  /** Tryb deweloperski: przewija bieżącą kwestię; w pauzie kukiełka rysuje się jeszcze chwilę, żeby pokazać nowe miejsce. */
+  const przewin = (sek: number) => {
+    if (dzwiek.current?.przewin(sek)) document.documentElement.dataset.przewin = String(Date.now());
+  };
   const dotyk = useRef<((id: string | null) => void) | null>(null);
   const przerwano = useRef(false);
   const [faza, setFaza] = useState<"glowna" | "tematy" | "przygody" | "gra">("glowna");
@@ -343,6 +347,9 @@ export function MisjaApp({
             setPomijaj(v);
           }}
           skocz={skocz}
+          przewin={przewin}
+          pauza={pauza}
+          ustawPauze={ustawPauze}
           edycja={edycja}
           ustawEdycje={setEdycja}
           zmienione={Object.keys(pozycje).length}

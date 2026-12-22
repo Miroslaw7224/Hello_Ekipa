@@ -3,6 +3,7 @@ import { granicaMowy } from "./ciszaBrzegowa";
 import { stworzDetektor, type DetektorGlosu } from "./detektorGlosu";
 import { oknoSluchania, type WynikOkna } from "./oknoSluchania";
 import { wczytajProg } from "./prog";
+import { pozycjaPoPrzewinieciu } from "./przewin";
 
 type Rola = "pip" | "mumbo";
 type AC = typeof AudioContext;
@@ -27,6 +28,8 @@ export class Dzwiek {
   private zrodlo: AudioBufferSourceNode | null = null;
   /** Bieżące nagranie mowy (zegar dla ust i gestów kukiełki); null, gdy nikt nie mówi z mp3. */
   private mowa: { klucz: string; startCtx: number; odSek: number } | null = null;
+  /** Segment mowy z mp3, który właśnie gra (dla przewijania w trybie deweloperskim). */
+  private segment: { buf: AudioBuffer; od: number; do: number; klucz: string; fin: () => void; ustawZegar: (ms: number) => void } | null = null;
 
   /** Pozycja w nagraniu mowy (ms od początku pliku) albo null. Stoi razem z pauzą (suspend), bo liczy z czasu AudioContext. */
   pozycjaMowy(): { klucz: string; ms: number } | null {
@@ -198,6 +201,7 @@ export class Dzwiek {
   zatrzymaj(): void {
     this.generacja++;
     this.mowa = null;
+    this.segment = null;
     try {
       this.zrodlo?.stop();
     } catch {
@@ -253,23 +257,54 @@ export class Dzwiek {
     const klucz = sciezkaGlosuZRoli(rola, tekst, jez);
     const buf = await this.pobierzMp3(klucz);
     if (buf && this.ctx) {
-      const zrodlo = this.ctx.createBufferSource();
-      zrodlo.buffer = buf;
-      zrodlo.connect(this.ctx.destination);
-      zrodlo.onended = () => {
-        if (this.zrodlo === zrodlo) this.mowa = null;
-        fin();
-      };
-      this.zrodlo = zrodlo;
       const g = granicaMowy(Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i)), buf.sampleRate);
-      ustawZegar((g.do - g.od) * 1000 + 800);
-      zrodlo.start(0, g.od, g.do - g.od);
-      this.mowa = { klucz, startCtx: this.ctx.currentTime, odSek: g.od };
+      this.segment = { buf, od: g.od, do: g.do, klucz, fin, ustawZegar };
+      this.odtworz(this.segment, g.od);
       naSegment?.({ rola, jez, tekst }, g.od * 1000);
       return;
     }
     naSegment?.({ rola, jez, tekst }, 0);
     this.syntezator(rola, jez, tekst, fin);
+  }
+
+  /** Gra segment od wskazanej sekundy nagrania do końca mowy; zegar dla ust i gestów liczy od tego miejsca. */
+  private odtworz(seg: NonNullable<Dzwiek["segment"]>, odSek: number): void {
+    const ctx = this.ctx;
+    if (!ctx) return;
+    const zrodlo = ctx.createBufferSource();
+    zrodlo.buffer = seg.buf;
+    zrodlo.connect(ctx.destination);
+    zrodlo.onended = () => {
+      if (this.zrodlo === zrodlo) {
+        this.mowa = null;
+        this.segment = null;
+      }
+      seg.fin();
+    };
+    this.zrodlo = zrodlo;
+    seg.ustawZegar((seg.do - odSek) * 1000 + 800);
+    zrodlo.start(0, odSek, seg.do - odSek);
+    this.mowa = { klucz: seg.klucz, startCtx: ctx.currentTime, odSek };
+  }
+
+  /** Tryb deweloperski: przewija bieżącą kwestię o `sek` sekund (też w pauzie). Zwraca false, gdy nic z mp3 nie gra. Działa w obrębie jednego segmentu mowy. */
+  przewin(sek: number): boolean {
+    const seg = this.segment;
+    const m = this.mowa;
+    const ctx = this.ctx;
+    if (!seg || !m || !ctx) return false;
+    const nowa = pozycjaPoPrzewinieciu(ctx.currentTime - m.startCtx + m.odSek, sek, seg.od, seg.do);
+    const stare = this.zrodlo;
+    if (stare) {
+      stare.onended = null; // zatrzymanie starego źródła nie kończy kwestii
+      try {
+        stare.stop();
+      } catch {
+        /* już zatrzymane */
+      }
+    }
+    this.odtworz(seg, nowa);
+    return true;
   }
 
   private async pobierzMp3(url: string): Promise<AudioBuffer | null> {
