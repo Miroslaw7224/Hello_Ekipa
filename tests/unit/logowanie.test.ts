@@ -66,6 +66,15 @@ describe("proxy", () => {
   it("API bez logowania daje 401", async () => {
     expect((await proxy(zadanie("/api/missions/bajka-pokoj"))).status).toBe(401);
   });
+  it("lokalnie edytor bajki (Redakcja) wchodzi bez logowania, reszta nie", async () => {
+    vi.stubEnv("NODE_ENV", "development");
+    expect((await proxy(zadanie("/api/missions/bajka-pokoj/edycja"))).headers.get("x-middleware-next")).toBe("1");
+    expect((await proxy(zadanie("/api/missions/bajka-pokoj"))).status).toBe(401);
+  });
+  it("na produkcji edytor bajki wymaga logowania", async () => {
+    vi.stubEnv("NODE_ENV", "production");
+    expect((await proxy(zadanie("/api/missions/bajka-pokoj/edycja"))).status).toBe(401);
+  });
   it("z ważnym ciasteczkiem przepuszcza", async () => {
     const r = await proxy(zadanie("/", await podpiszSesje(SEKRET)));
     expect(r.headers.get("x-middleware-next")).toBe("1");

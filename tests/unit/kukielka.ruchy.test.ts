@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { Mikser } from "@/lib/kukielka/mikser";
 import { describe, expect, it } from "vitest";
-import { Mruganie, oddech, RUCHY, tylkoNaChoinke, usta, wysuniecie, lapaWskazujaca, lapyRadosci, zKlipu } from "@/lib/kukielka/ruchy";
+import { Mruganie, oddech, RUCHY, tylkoNaChoinke, usta, wysuniecie, lapaWskazujaca, lapyRadosci, lapaWskazujacaKatowa, lapyRadosciKatowe, zKlipu, czyWskazuje, klatkaMachania, KLATKA_MACHANIA_MS } from "@/lib/kukielka/ruchy";
 
 describe("kukiełka: ruchy", () => {
   it("oddech jest okresowy (3,5 s) i skończony po bardzo długim czasie", () => {
@@ -34,10 +34,22 @@ describe("kukiełka: ruchy", () => {
     expect(usta(czasy, { klucz: "/inne.mp3", ms: 100 })).toBe("X");
     expect(usta(czasy, null)).toBe("X");
   });
-  it("usta: każde nagranie Pipa ma czasy (po zmianie mp3 uruchom scripts/see-through/nagraj.py)", () => {
-    const czasy = JSON.parse(readFileSync("public/postacie/pip-kukielka/usta.json", "utf8"));
-    for (const p of readdirSync("public/glosy/pip").filter((p) => p.endsWith(".mp3")))
-      expect(czasy[`/glosy/pip/${p}`], p).toBeDefined();
+  it.each(["pip", "mumbo"])("usta: każde nagranie (%s) ma czasy (po zmianie mp3 uruchom scripts/see-through/nagraj.py)", (postac) => {
+    const czasy = JSON.parse(readFileSync(`public/postacie/${postac}-kukielka/usta.json`, "utf8"));
+    for (const p of readdirSync(`public/glosy/${postac}`).filter((p) => p.endsWith(".mp3")))
+      expect(czasy[`/glosy/${postac}/${p}`], p).toBeDefined();
+  });
+  it("Mumbo pokazuje wiewiórkę także przy zdziwionej pozie kroku, w chwili z planu nagrania", () => {
+    const klucz = "/glosy/mumbo/pl-och-psotna-wiewiorka-bawila-sie-naszymi-bombkami-i-porozrzuc.mp3";
+    const plan: { od: number; klip: string }[] = JSON.parse(readFileSync("content/ruchy.json", "utf8"))["mumbo/pl-och-psotna-wiewiorka-bawila-sie-naszymi-bombkami-i-porozrzuc"];
+    const wChwili = (ms: number) => czyWskazuje("zdziwienie", [...plan].reverse().find((w) => w.od <= ms)!.klip, klucz);
+    expect(wChwili(500)).toBe(false);
+    expect(wChwili(2000)).toBe(true);
+    expect(wChwili(3500)).toBe(false);
+  });
+  it("Mumbo wskazuje tylko wiewiórkę", () => {
+    expect(tylkoNaChoinke("wskazanie", "/glosy/mumbo/pl-och-psotna-wiewiorka-bawila-sie-naszymi-bombkami-i-porozrzuc.mp3")).toBe("wskazanie");
+    expect(tylkoNaChoinke("wskazanie", "/glosy/mumbo/pl-pokaz-zielona-bombke.mp3")).toBe("mowienie");
   });
   it("Pip wskazuje tylko przy kwestiach o choince, przy reszcie mówi bez gestu", () => {
     expect(tylkoNaChoinke("wskazanie", "/glosy/pip/pl-pokaz-gdzie-jest-choinka.mp3")).toBe("wskazanie");
@@ -95,5 +107,44 @@ describe("kukiełka: ruchy", () => {
     expect(zKlipu("celebrate")).toBe("radosc");
     expect(zKlipu("happy")).toBe("zadowolenie");
     expect(zKlipu("surprised")).toBe("zdziwienie");
+  });
+});
+
+describe("kukiełka: łapy z rysunkami co kilkanaście stopni", () => {
+  it("wskazanie idzie od 0 do kąta wskazania, płynnie", () => {
+    expect(lapaWskazujacaKatowa(0, -70)).toBeNull();
+    let poprz = 0;
+    for (let u = 0.05; u <= 1; u += 0.05) {
+      const k = lapaWskazujacaKatowa(u, -70)!.kat!;
+      expect(k).toBeLessThanOrEqual(poprz);
+      expect(Math.abs(k - poprz)).toBeLessThan(15);
+      poprz = k;
+    }
+    expect(lapaWskazujacaKatowa(1, -70)!.kat).toBeCloseTo(-70);
+  });
+  it("radość: zwykłe łapy znikają, zestaw S unosi się lustrzanie do elewacji", () => {
+    expect(lapyRadosciKatowe(0, 0, 100)).toBeNull();
+    const p = lapyRadosciKatowe(1, 0, 100)!;
+    expect(p.lapa).toEqual({ wariant: "brak" });
+    expect(p.prawa).toEqual({ wariant: "brak" });
+    expect(p.lapaS.kat).toBeCloseTo(100);
+    expect(p.prawaS.kat).toBeCloseTo(-100);
+  });
+});
+
+describe("klatkaMachania", () => {
+  const n = { unoszenie: 14, petla: 12 };
+  it("bez uniesienia: zwykła łapa", () => {
+    expect(klatkaMachania(0, null, n)).toBeNull();
+  });
+  it("unoszenie: kolejne klatki od pierwszej do ostatniej", () => {
+    expect(klatkaMachania(0.2, null, n)).toBe(0);
+    expect(klatkaMachania(7, null, n)).toBe(6);
+    expect(klatkaMachania(14, null, n)).toBe(13);
+  });
+  it("na górze: pętla machania po klatkach unoszenia, w kółko", () => {
+    expect(klatkaMachania(14, 0, n)).toBe(14);
+    expect(klatkaMachania(14, 11 * KLATKA_MACHANIA_MS + 1, n)).toBe(25);
+    expect(klatkaMachania(14, 12 * KLATKA_MACHANIA_MS + 1, n)).toBe(14);
   });
 });
