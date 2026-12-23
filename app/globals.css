@@ -234,6 +234,11 @@ img {
   75% { transform: translate(calc(var(--dx) * var(--sw) / 100), calc((var(--dy) - 6) * var(--sw) * 0.75 / 100)); animation-timing-function: ease-in; }
   100% { transform: translate(calc(var(--dx) * var(--sw) / 100), calc(var(--dy) * var(--sw) * 0.75 / 100)); }
 }
+/* prosto na miejsce, z dopasowaniem wielkości do przedmiotu docelowego (--skala) */
+@keyframes przenosi {
+  to { transform: translate(calc(var(--dx) * var(--sw) / 100), calc(var(--dy) * var(--sw) * 0.75 / 100)) scale(var(--skala)); }
+}
+.anim-przenosi { animation: przenosi 0.9s ease-in-out forwards; }
 .anim-wzlot { animation: wzlot 1.6s ease-in-out forwards; }
 .anim-lot-luk { animation: leci-luk 1.4s ease-in-out forwards; }
 .anim-spada { animation: spada 1.3s forwards; }
@@ -288,6 +293,12 @@ img {
 .anim-mruga { animation: mruga 0.9s ease-in-out infinite; }
 .anim-blysk { animation: blysk 1.4s ease-in-out infinite; }
 .anim-pojawienie { animation: pojawienie 0.5s ease-out; }
+/* przedmiot jest wyśrodkowany przez translate, więc jego pojawienie musi je zachować (inaczej przeskakuje) */
+@keyframes pojawienie-przedmiotu {
+  from { transform: translate(-50%, -50%) scale(0.3); opacity: 0; }
+  to { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+}
+.przedmiot.anim-pojawienie { animation-name: pojawienie-przedmiotu; }
 .platek { position: absolute; top: 0; background: white; border-radius: 50%; animation: sniegopad linear infinite; opacity: 0.85; }
 
 .obrot { display: none; }

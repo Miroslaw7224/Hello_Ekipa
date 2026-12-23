@@ -15,4 +15,4 @@ npm run grafiki    # wycina grafiki z Downloads/Ekipa do public/
 ```
 
 Tryb szybki do testów: `/?szybko=1`. Ekran testu mikrofonu dla rodzica: przytrzymaj lewy górny róg 3 sekundy.
-Treść bajek: `content/missions/bajka-pokoj.json` i `bajka-podworko.json` (stara, długa misja w `assets-zrodlowe/_stare/swieta-2026.json`). Podmiana grafiki = podmiana pliku w `public/`.
+Treść bajek: `content/missions/bajka-pokoj.json` i `bajka-podworko.json` (stara, długa misja w `archiwum/porzadki-2026-12-22/assets-zrodlowe/_stare/swieta-2026.json`, tylko lokalnie). Podmiana grafiki = podmiana pliku w `public/`.

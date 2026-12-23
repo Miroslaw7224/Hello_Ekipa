@@ -279,7 +279,7 @@
           "tekst": "gift!"
         }
       ],
-      "efektOdDotyku": "leci",
+      "efektOdDotyku": "przenosi",
       "dokad": "prezent-pod"
     },
     {
@@ -322,7 +322,7 @@
           "tekst": "star!"
         }
       ],
-      "efekt": "leci",
+      "efektOdDotyku": "przenosi",
       "dokad": "choinka-gwiazdka"
     },
     {
@@ -365,7 +365,7 @@
           "tekst": "bell!"
         }
       ],
-      "efekt": "leci",
+      "efektOdDotyku": "przenosi",
       "dokad": "dzwonek-1"
     },
     {

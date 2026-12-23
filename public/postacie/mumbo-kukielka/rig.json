@@ -11,7 +11,7 @@
   "czesci": [
     {
       "id": "tulow",
-      "plik": "tulow.png",
+      "plik": "tulow-czysty.png",
       "rodzic": null,
       "staw": [
         484,
@@ -21,7 +21,7 @@
     },
     {
       "id": "nogi",
-      "plik": "nogi.png",
+      "plik": "nogi-czyste.png",
       "rodzic": null,
       "staw": [
         484,
@@ -175,6 +175,86 @@
         403
       ],
       "kolejnosc": 8
+    },
+    {
+      "id": "bok",
+      "plik": "bok.png",
+      "rodzic": "tulow",
+      "staw": [
+        353,
+        480
+      ],
+      "kolejnosc": 2.9
+    },
+    {
+      "id": "machanie",
+      "plik": "machanie.png",
+      "rodzic": "tulow",
+      "staw": [
+        353,
+        480
+      ],
+      "kolejnosc": 3.02,
+      "arkusz": {
+        "ukryj": [
+          "lapa"
+        ],
+        "x": 0,
+        "y": 0,
+        "w": 515,
+        "h": 797,
+        "skala": 0.875,
+        "kolumny": 8,
+        "unoszenie": 12,
+        "petla": 12
+      }
+    },
+    {
+      "id": "radosc",
+      "plik": "radosc.png",
+      "rodzic": "tulow",
+      "staw": [
+        353,
+        480
+      ],
+      "kolejnosc": 3.021,
+      "arkusz": {
+        "ukryj": [
+          "lapa",
+          "prawa"
+        ],
+        "x": 0,
+        "y": 0,
+        "w": 949,
+        "h": 803,
+        "skala": 0.875,
+        "kolumny": 8,
+        "unoszenie": 12,
+        "petla": 12
+      }
+    },
+    {
+      "id": "wskazywanie",
+      "plik": "wskazywanie.png",
+      "rodzic": "tulow",
+      "staw": [
+        353,
+        480
+      ],
+      "kolejnosc": 3.022,
+      "arkusz": {
+        "ukryj": [
+          "prawa"
+        ],
+        "x": 510,
+        "y": 402,
+        "w": 432,
+        "h": 401,
+        "skala": 0.875,
+        "kolumny": 8,
+        "unoszenie": 11,
+        "petla": 12
+      }
     }
   ]
 }

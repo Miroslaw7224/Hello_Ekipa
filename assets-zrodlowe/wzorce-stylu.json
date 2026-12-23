@@ -1,0 +1,26 @@
+{
+  "status": "wstępny wybór",
+  "zatwierdzoneDoTreningu": false,
+  "wzorce": [
+    {
+      "plik": "public/przedmioty/choinka.png",
+      "sha256": "4b5dbf0c1b85c27a1d05c4bb29ad69ebeaab47a21e3cefe99f14a0c7dfcb1c9c",
+      "cechy": "Warstwy gałęzi, nieregularne końcówki igieł i głębokie cienie pod gałęziami."
+    },
+    {
+      "plik": "public/przedmioty/czapka-mikolaja.png",
+      "sha256": "4c2c37d92be5ee3f4f5427402eb6f3f8bffe5d3e87fcf88783adf3bce1bcef81",
+      "cechy": "Miękkie fałdy czerwonej tkaniny i drobne pociągnięcia pędzla na futerku."
+    },
+    {
+      "plik": "public/przedmioty/mikolaj-sanie-bez-czapki.png",
+      "sha256": "3d4b2157010bb7134e418f5b194ee66758f7e7aa33724c7dced2d6ab101122f4",
+      "cechy": "Czytelne sylwetki w ruchu, ciepłe kontury i złote detale sań."
+    },
+    {
+      "plik": "public/przedmioty/wiewiorka.png",
+      "sha256": "c79210d3e59edec2cb3e8b881e970b77b013f35a3a88408677e244111be7fa0a",
+      "cechy": "Wyraziste spojrzenie, zaokrąglone proporcje, rumieńce i subtelne rozjaśnienia futra."
+    }
+  ]
+}

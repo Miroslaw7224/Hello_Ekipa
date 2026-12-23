@@ -10,6 +10,7 @@ Użycie (z katalogu Ekipa_Hello, Python z PIL i numpy):
     --skala      klatki zapisane w mniejszej skali (limit Safari: canvas poniżej 16,7 mln pikseli)
     --pol        tylko lewa (l) albo prawa (p) połowa kadru (oś symetrii x=466), np. spoczynek jednej ręki
     --spoczynek  jedna klatka (r00), część rysowana, gdy żaden gest jej nie zastępuje
+    --postac     pip (domyślnie) albo mumbo (katalog wyjściowy i oś); klatki Mumbo składa mumbo_gesty.py
 """
 import argparse
 import glob
@@ -28,7 +29,10 @@ p.add_argument('--ukryj', default='lapa')
 p.add_argument('--skala', type=float, default=1.0)
 p.add_argument('--pol', choices=['l', 'p'])
 p.add_argument('--spoczynek', action='store_true')
+p.add_argument('--postac', choices=['pip', 'mumbo'], default='pip')
 a = p.parse_args()
+if a.postac == 'mumbo':
+    OUT, OS_X = 'public/postacie/mumbo-kukielka/', 473
 
 unoszenie = sorted(glob.glob(os.path.join(a.katalog, 'r[0-9][0-9].png')))
 petla = sorted(glob.glob(os.path.join(a.katalog, 'f[0-9][0-9].png')))

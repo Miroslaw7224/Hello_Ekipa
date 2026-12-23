@@ -40,17 +40,17 @@ Pip i ciemna choinka w pokoju: dziecko rozświetla ją czarami i dodaje ozdoby.
    - dziecko dotyka: `prezent`
    - **Pip** (pochwała): Brawo! To jest prezent. Po angielsku: **gift**. Powiedz: **gift!**
    - dziecko mówi słowo do mikrofonu
-   - efekt: po słowie: przedmiot skacze z radości
+   - efekt: od razu po dotknięciu: prezent przenosi się pod choinkę
 5. **Pip** (polecenie): Coś się błyszczy! Pokaż gwiazdkę!
    - dziecko dotyka: `gwiazdka`
    - **Pip** (pochwała): Brawo! To jest gwiazdka. Po angielsku: **star**. Powiedz: **star!**
    - dziecko mówi słowo do mikrofonu
-   - efekt: po słowie: przedmiot odlatuje do licznika
+   - efekt: od razu po dotknięciu: gwiazdka przenosi się na czubek choinki
 6. **Pip** (polecenie): Słyszę dzwoneczek! Pokaż dzwonek!
    - dziecko dotyka: `dzwonek`
    - **Pip** (pochwała): Brawo! To jest dzwonek. Po angielsku: **bell**. Powiedz: **bell!**
    - dziecko mówi słowo do mikrofonu
-   - efekt: po słowie: przedmiot odlatuje do licznika
+   - efekt: od razu po dotknięciu: dzwonek przenosi się na choinkę
 7. **Pip** (polecenie): Wesołych Świąt po angielsku to **Merry Christmas!**. Powiedz: **Merry Christmas!** → dziecko mówi
 8. **Pip** mówi: Patrz, choinka świeci! Dziękuję za pomoc! Oto Twoja naklejka! → *naklejka-nagroda*
 

@@ -27,3 +27,16 @@ Przepis: `animacja-postaci-przepis.md`. Wyniki see-through: `~/tools/animacje-2d
 - Składanie Mumbo to osobny skrypt, bo logika jest inna (fartuch, łapy z różnicy obrazków, brak ogona i zegarka). Skrypty importują `wspolne.py`, więc nie uruchamiać ich z `python -I`.
 - Stopklatki i arkusz ust czekają na akceptację: `C:\Blender\mumbo_stopklatki.jpg`, `mumbo_usta_arkusz.jpg`.
 - Jeszcze nie zrobione: `usta.json` i próbny film (`nagraj.py` jest pod Pipa), `PipKukielka.tsx`/`Postac.tsx`, kąty łap w `ruchy.ts` (nowy wariant `trzyma`), łyżka.
+
+## Gesty z OpenToonz (2026-12-22, pozy zaakceptowane)
+
+Machanie, radość i wskazywanie to arkusze klatek (`machanie`, `radosc`, `wskazywanie` w `rig.json`), jak u Pipa. Kodu gry nie zmieniano.
+
+Przebudowa (z katalogu repo): `~/tools/animacje-2d/see-through/.venv/bin/python scripts/see-through/mumbo_gesty.py`
+
+1. `mumbo_toonz.py [wsk]`: tekstura = obie łapy (`lapaS-c80`, `prawaS-c80`, w wariancie `wsk` prawa to `reka-prawa-wskazuje`), bark dorobiony z przekroju ramienia. **Siatkę i punkty szkieletu (9) generuje skrypt**, bez klikania w OpenToonz (kopia sceny rąk Pipa z podmienionymi ścieżkami i punktami). Siatka musi być jednym kawałkiem, inaczej OpenToonz nic nie zgina.
+2. Kąty kości są w `mumbo_gesty.py`; render przez `~/tools/opentoonz/ot.py` (24 → 12 klatek/s).
+3. Klatka arkusza = same łapy. Trzy pierwsze to istniejące rysunki (opuszczona, w połowie), dalej siatka. Łapa, która się nie rusza, zostaje oryginalnym rysunkiem.
+4. `mumbo_boki.py`: warstwy były robione pod opuszczone łapy, więc powstają `tulow-czysty.png` (bez poszarpanych boków), `bok.png` (gładki bok pod łapami) i `nogi-czyste.png` (bez pazurków). Oryginały zostają. Wywołuje to też `kukielka_mumbo.py`.
+
+Kopia kukiełki sprzed zmiany: `archiwum/mumbo-kukielka-przed-toonz-2026-12-22/` (poza repo).
