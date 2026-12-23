@@ -12,7 +12,7 @@ export const segmentSchema = z.object({ jez: z.enum(["pl", "en"]), tekst: z.stri
 export const mowaSchema = z
   .union([z.string().min(1), z.array(segmentSchema).min(1)])
   .transform((m) => (typeof m === "string" ? [{ jez: "en" as const, tekst: m }] : m));
-export const efektSchema = z.enum(["snieg", "zbierz", "skok", "podskok", "piec", "parada", "leci", "spada", "wzlot"]);
+export const efektSchema = z.enum(["snieg", "zbierz", "skok", "podskok", "piec", "parada", "leci", "spada", "wzlot", "przenosi"]);
 
 const sciezka = z.string().regex(/^\/[a-z0-9\-_/.]+$/i, "ścieżka od /public, np. /przedmioty/choinka.png");
 
@@ -84,7 +84,7 @@ export const krokSchema = z.discriminatedUnion("typ", [
     pochwala: mowaSchema,
     /** Co dzieje się na ekranie, gdy dziecko powie słowo (siła zależy od głośności). */
     efekt: efektSchema.optional(),
-    /** Efekt lotu (leci, spada, wzlot) od razu po dotknięciu celu, jeszcze przed słowem dziecka; cel leci do przedmiotu „dokad”. */
+    /** Efekt ruchu (przenosi = prosto na miejsce; leci, spada, wzlot) od razu po dotknięciu celu, jeszcze przed słowem dziecka; cel leci do przedmiotu „dokad”. */
     efektOdDotyku: efektSchema.optional(),
     /** Przy efekcie „zbierz”: przedmiot, do którego leci zebrana rzecz (np. food truck); bez tego leci do licznika. */
     dokad: z.string().optional(),
@@ -149,6 +149,15 @@ export interface WidokEdycji {
   wersja: string;
   widoczneWKroku: string[][];
   nagrania: Record<string, boolean>;
+  brakujace: BrakujaceNagranie[];
+}
+
+/** Kwestia do nagrania; `plik` liczony od katalogu gry. */
+export interface BrakujaceNagranie {
+  postac: string;
+  jez: "pl" | "en";
+  tekst: string;
+  plik: string;
 }
 
 export type MisjaDto = Misja;

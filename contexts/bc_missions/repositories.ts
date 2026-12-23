@@ -2,10 +2,11 @@ import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { misjaSchema, sciezkaGlosuZRoli, type Misja, type Pozycje } from "./schemas";
+import { misjaSchema, sciezkaGlosuZRoli, type BrakujaceNagranie, type Misja, type Pozycje } from "./schemas";
 import type { MisjaZPliku } from "./models";
 
 const KATALOG = path.join(process.cwd(), "content", "missions");
+const PUBLICZNY = path.join(process.cwd(), "public");
 
 export class BladMisji extends Error {
   constructor(
@@ -99,8 +100,34 @@ export async function zapiszKrokiPliku(
   return wersjaTresci(nowy);
 }
 
+/** Nowy plik misji z Redakcji. Nigdy nie nadpisuje istniejącego (flaga `wx`). */
+export async function utworzPlikMisji(id: string, tresc: unknown, sprawdz: (m: Misja) => string[], katalog: string = KATALOG): Promise<void> {
+  if (!/^[a-z0-9-]+$/.test(id)) throw new BladMisji("Zły identyfikator misji", 400);
+  const wynik = misjaSchema.safeParse(tresc);
+  if (!wynik.success) throw new BladMisji("Nowa bajka ma zły format: " + wynik.error.message);
+  if (wynik.data.id !== id) throw new BladMisji("Pole id nie zgadza się z adresem", 400);
+  const bledy = sprawdz(wynik.data);
+  if (bledy.length) throw new BladMisji("Nowa bajka jest niespójna: " + bledy.join("; "));
+  try {
+    await writeFile(path.join(katalog, id + ".json"), JSON.stringify(tresc, null, 2) + "\n", { encoding: "utf8", flag: "wx" });
+  } catch (e) {
+    if ((e as NodeJS.ErrnoException).code === "EEXIST") throw new BladMisji(`Bajka "${id}" już jest w grze. Zmień tytuł szkicu.`, 409);
+    throw e;
+  }
+}
+
+/** Grafiki, które jeszcze nie powstały: przedmiot staje się polem z nazwą, a scena dostaje tło zastępcze. Plik misji się nie zmienia, więc obrazek pojawi się sam, gdy trafi do katalogu. */
+export function bezBrakujacychPlikow(m: Misja, publiczny: string = PUBLICZNY): Misja {
+  const jest = (sciezka: string) => existsSync(path.join(publiczny, sciezka));
+  return {
+    ...m,
+    sceny: Object.fromEntries(Object.entries(m.sceny).map(([id, s]) => [id, jest(s.tlo) ? s : { ...s, tlo: "/tla/podworko.jpg" }])),
+    przedmioty: Object.fromEntries(Object.entries(m.przedmioty).map(([id, p]) => [id, !p.obraz || jest(p.obraz) ? p : { ...p, obraz: undefined, zastepczy: true }])),
+  };
+}
+
 /** Dla każdego głosu w misji: czy jest nagranie mp3 (klucz `rola|jez|tekst`). Gra odtwarza brakujące syntezatorem przeglądarki. */
-export function sprawdzNagrania(m: Misja, publiczny: string = path.join(process.cwd(), "public")): Record<string, boolean> {
+export function sprawdzNagrania(m: Misja, publiczny: string = PUBLICZNY): Record<string, boolean> {
   const wynik: Record<string, boolean> = {};
   const dodaj = (rola: string, mowa: { jez: "pl" | "en"; tekst: string }[]) => {
     for (const s of mowa) wynik[`${rola}|${s.jez}|${s.tekst}`] = existsSync(path.join(publiczny, sciezkaGlosuZRoli(rola, s.tekst, s.jez)));
@@ -114,4 +141,17 @@ export function sprawdzNagrania(m: Misja, publiczny: string = path.join(process.
   }
   for (const rola of ["pip", "mumbo"]) for (const f of [...m.frazy.dobrze, m.frazy.jeszczeRaz, m.frazy.powiedz, m.frazy.probowal]) dodaj(rola, f);
   return wynik;
+}
+
+/** Kwestie bez mp3 z nazwą pliku, pod którą szuka ich gra; ten sam plik (np. „car” i „car!”) tylko raz. */
+export function brakujaceNagrania(m: Misja, publiczny: string = PUBLICZNY): BrakujaceNagranie[] {
+  const poPliku = new Map<string, BrakujaceNagranie>();
+  for (const [klucz, jest] of Object.entries(sprawdzNagrania(m, publiczny))) {
+    if (jest) continue;
+    const [postac, jez, ...reszta] = klucz.split("|");
+    const tekst = reszta.join("|");
+    const plik = "public" + sciezkaGlosuZRoli(postac, tekst, jez as "pl" | "en");
+    if (!poPliku.has(plik)) poPliku.set(plik, { postac, jez: jez as "pl" | "en", tekst, plik });
+  }
+  return [...poPliku.values()];
 }

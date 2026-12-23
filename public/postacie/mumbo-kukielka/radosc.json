@@ -1,0 +1,15 @@
+{
+  "plik": "radosc.png",
+  "ukryj": [
+    "lapa",
+    "prawa"
+  ],
+  "x": 0,
+  "y": 0,
+  "w": 949,
+  "h": 803,
+  "skala": 0.875,
+  "kolumny": 8,
+  "unoszenie": 12,
+  "petla": 12
+}

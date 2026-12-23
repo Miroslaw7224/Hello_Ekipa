@@ -152,6 +152,8 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
     window.addEventListener("pointermove", ruch);
     window.addEventListener("pointerup", koniec, { once: true });
   };
+  // przedmiot, który przyleciał na miejsce, nie „pojawia się” drugi raz
+  const celeRuchu = new Set(misja.kroki.flatMap((k) => (k.typ === "znajdz_i_powiedz" && k.efektOdDotyku && k.dokad ? [k.dokad] : [])));
   return (
     <div className="ramka">
       <div
@@ -211,11 +213,13 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
           const podskakuje = stan.efekt?.nazwa === "podskok" && stan.efekt.cel === id;
           // pierniczek po „piec” reaguje po swojemu (klasa anim-r-<id>), a w „paradzie” jadą wszystkie pierniczki-pojazdy
           const reaguje = stan.efekt?.nazwa === "piec" && stan.efekt.cel === id;
-          // leci / spada / wzlot: przedmiot przesuwa się na miejsce przedmiotu docelowego (efekt.dokad)
-          const ruch = stan.efekt && ["leci", "spada", "wzlot"].includes(stan.efekt.nazwa) && stan.efekt.cel === id ? stan.efekt : null;
+          // przenosi / leci / spada / wzlot: przedmiot przesuwa się na miejsce przedmiotu docelowego (efekt.dokad)
+          const ruch = stan.efekt && ["przenosi", "leci", "spada", "wzlot"].includes(stan.efekt.nazwa) && stan.efekt.cel === id ? stan.efekt : null;
           const miejsce = ruch?.dokad ? misja.przedmioty[ruch.dokad] : undefined;
           const wParadzie = stan.efekt?.nazwa === "parada" && id.startsWith("pierniczek-");
-          const klasa = [
+          const klasaLotu = ruch && miejsce ? (ruch.nazwa === "leci" ? "anim-lot-luk" : "anim-" + ruch.nazwa) : "";
+          // lot sam: puls dotyku, błysk i mruganie są niżej w CSS i nadpisałyby jego animację
+          const klasa = klasaLotu || [
             stan.mruga === id ? "anim-mruga" : "",
             podskok?.id === id ? "anim-podskok" : "",
             stan.swieci.includes(id) && !zebrana ? "anim-blysk" : "",
@@ -224,17 +228,16 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
             podskakuje ? "anim-podskok" : "",
             reaguje ? "anim-r-" + id : "",
             wParadzie ? "anim-parada" : "",
-            ruch && miejsce ? (ruch.nazwa === "leci" ? "anim-lot-luk" : "anim-" + ruch.nazwa) : "",
           ]
             .join(" ")
             .trim();
           const oddycha = klasa === "" && p.dotykalny && p.szer <= 20;
           const dokadLotu = miejsce ?? cel;
-          const lot = dokadLotu ? ({ ["--dx" as string]: dokadLotu.x - p.x, ["--dy" as string]: dokadLotu.y - p.y, ["--bonus" as string]: ruch ? ruch.sila : 0 } as React.CSSProperties) : {};
+          const lot = dokadLotu ? ({ ["--dx" as string]: dokadLotu.x - p.x, ["--dy" as string]: dokadLotu.y - p.y, ["--bonus" as string]: ruch ? ruch.sila : 0, ["--skala" as string]: miejsce ? miejsce.szer / p.szer : 1 } as React.CSSProperties) : {};
           return (
             <div
               key={id}
-              className="przedmiot anim-pojawienie"
+              className={celeRuchu.has(id) ? "przedmiot" : "przedmiot anim-pojawienie"}
               data-testid={"przedmiot-" + id}
               data-dotykalny={p.dotykalny}
               style={{ left: p.x + "%", top: p.y + "%", width: szer + "%", zIndex: p.z ?? Math.round(p.y), ...(edycja ? { outline: "2px dashed #3ddc84", touchAction: "none", cursor: "grab", opacity: stan.widoczne.includes(id) ? 1 : 0.55 } : {}) }}

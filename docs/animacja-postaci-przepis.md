@@ -73,6 +73,10 @@ Stan 2026-12-20: `usta.py` ma ustawienia per postać, wspólne funkcje są w `ws
 
 Najmniejsza droga: ustawienia postaci (ramki, stawy, nazwy) w jednym pliku na postać, a skrypty i komponent czytają go po nazwie. Nie kopiuj skryptów dla Mumbo.
 
+## Gesty łap z OpenToonz (sprawdzone na Pipie i Mumbo)
+
+Dla następnej postaci zacznij od `scripts/see-through/mumbo_gesty.py` (opis: `mumbo-animacja-warstwy.md`, „Gesty z OpenToonz”). Potrzebne: rysunek obu łap rozłożonych na boki, czyste rysunki łap w spoczynku i tułów, który dobrze wygląda bez łap. Pozy pokaż jako stopklatki i w dużym powiększeniu (pachy, szelki, biodra) zanim trafią do gry.
+
 ## Mumbo: co już jest
 
 Są tylko klipy `assets-zrodlowe/mumbo/*.mp4` i nagrania `public/glosy/mumbo/`. Obrazków źródłowych w `C:\Blender` nie ma, więc krok 0 jest pierwszy. Klipów wideo nie tnij na części (słaba jakość).

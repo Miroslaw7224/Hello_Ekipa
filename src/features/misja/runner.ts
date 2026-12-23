@@ -120,7 +120,8 @@ async function nagroda(io: Io, m: Misja, k: Krok, uslyszano: boolean, licznik: {
   if (k.typ === "znajdz_i_powiedz") {
     const cel = k.cel;
     io.stan((s) => ({
-      iskry: { id: cel, n: (s.iskry?.n ?? 0) + 1 },
+      // przeniesiony już od dotyku: iskry tam, gdzie teraz stoi
+      iskry: { id: (k.efektOdDotyku && k.dokad) || cel, n: (s.iskry?.n ?? 0) + 1 },
       zebrane: k.efekt === "zbierz" ? [...s.zebrane, { id: cel, dokad: k.dokad }] : s.zebrane,
     }));
     if (k.efekt && k.efekt !== "zbierz") {

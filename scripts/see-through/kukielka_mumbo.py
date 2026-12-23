@@ -265,6 +265,11 @@ with open(OUT + 'rig.json', 'w') as f:
     json.dump(rig, f, indent=2)
     f.write('\n')
 
+# czyste boki i arkusze gestów z OpenToonz (mumbo_gesty.py); bez tego przebudowa by je zgubiła
+import mumbo_boki
+
+mumbo_boki.do_rig(OUT)
+
 # Stopklatki: pozy i miny złożone tak, jak rysuje gra (bez ruchu).
 POZY = [('stoi', ['lapa-dol', 'reka-prawa-zwykla'], ()), ('macha', ['lapa-gora', 'reka-prawa-zwykla'], ('usta-C',)), ('wskazuje', ['lapa-dol', 'reka-prawa-wskazuje'], ()),
         ('mysli', ['lapa-dol'], ('lapa-mysli',)), ('cieszy', ['lapaS-swieto', 'prawaS-swieto'], ('oczy-radosc', 'usta-D')),
