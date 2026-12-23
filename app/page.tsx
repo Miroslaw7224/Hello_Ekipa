@@ -8,11 +8,13 @@ const BAJKI = ["bajka-pokoj", "bajka-podworko", "bajka-kuchnia", "bajka-sanie"];
 export default async function Strona({
   searchParams,
 }: {
-  searchParams: Promise<{ szybko?: string }>;
+  searchParams: Promise<{ szybko?: string; bajka?: string }>;
 }) {
+  const { szybko, bajka } = await searchParams;
+  // ?bajka=<id> tylko lokalnie: próba nowej bajki z Redakcji, zanim trafi na listę dla dziecka
+  const lista = process.env.NODE_ENV !== "production" && bajka ? [bajka] : BAJKI;
   const misje = await Promise.all(
-    BAJKI.map(async (id) => doDto(await wczytajMisje(id))),
+    lista.map(async (id) => doDto(await wczytajMisje(id))),
   );
-  const { szybko } = await searchParams;
   return <MisjaApp misje={misje} szybko={process.env.NODE_ENV !== "production" && szybko === "1"} />;
 }

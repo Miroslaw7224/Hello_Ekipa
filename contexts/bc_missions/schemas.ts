@@ -149,6 +149,15 @@ export interface WidokEdycji {
   wersja: string;
   widoczneWKroku: string[][];
   nagrania: Record<string, boolean>;
+  brakujace: BrakujaceNagranie[];
+}
+
+/** Kwestia do nagrania; `plik` liczony od katalogu gry. */
+export interface BrakujaceNagranie {
+  postac: string;
+  jez: "pl" | "en";
+  tekst: string;
+  plik: string;
 }
 
 export type MisjaDto = Misja;

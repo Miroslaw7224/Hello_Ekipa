@@ -1,4 +1,4 @@
-import { BladMisji, sprawdzNagrania, wczytajPlikMisji, wczytajWersje, zapiszKrokiPliku, zapiszPozycjePliku } from "./repositories";
+import { bezBrakujacychPlikow, BladMisji, brakujaceNagrania, sprawdzNagrania, utworzPlikMisji, wczytajPlikMisji, wczytajWersje, zapiszKrokiPliku, zapiszPozycjePliku } from "./repositories";
 import type { MisjaZPliku } from "./models";
 import { postacieSceny, widoczneWKrokach, type Edycja, type Misja, type Pozycje, type WidokEdycji } from "./schemas";
 
@@ -42,7 +42,8 @@ export async function wczytajMisje(id: string): Promise<MisjaZPliku> {
   if (misja.tresc.id !== id) throw new BladMisji("Pole id nie zgadza się z nazwą pliku");
   const bledy = sprawdzMisje(misja.tresc);
   if (bledy.length) throw new BladMisji("Misja jest niespójna: " + bledy.join("; "));
-  return misja;
+  // tylko lokalnie: na Vercel katalogu public nie ma na dysku funkcji, więc każdy plik wyglądałby na brakujący
+  return process.env.NODE_ENV === "production" ? misja : { ...misja, tresc: bezBrakujacychPlikow(misja.tresc) };
 }
 
 /** Ile razy dziecko ma coś powiedzieć w misji (miara z specu: co najmniej 15). */
@@ -60,7 +61,14 @@ export async function zapiszPozycje(id: string, pozycje: Pozycje): Promise<Misja
 export async function pobierzEdycje(id: string): Promise<WidokEdycji> {
   const misja = await wczytajMisje(id);
   const wersja = await wczytajWersje(id);
-  return { misja: misja.tresc, wersja, widoczneWKroku: widoczneWKrokach(misja.tresc), nagrania: sprawdzNagrania(misja.tresc) };
+  return { misja: misja.tresc, wersja, widoczneWKroku: widoczneWKrokach(misja.tresc), nagrania: sprawdzNagrania(misja.tresc), brakujace: brakujaceNagrania(misja.tresc) };
+}
+
+/** Nowa bajka z Redakcji (tylko tryb deweloperski). */
+export async function utworzMisje(id: string, tresc: unknown): Promise<WidokEdycji> {
+  if (process.env.NODE_ENV === "production") throw new BladMisji("Tworzenie bajek działa tylko w trybie deweloperskim", 403);
+  await utworzPlikMisji(id, tresc, sprawdzMisje);
+  return pobierzEdycje(id);
 }
 
 /** Zapis z Redakcji (tylko tryb deweloperski): podmienia kroki i dopisuje nowe przedmioty, a potem czyta plik z powrotem. */
