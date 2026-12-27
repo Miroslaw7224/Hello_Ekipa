@@ -79,4 +79,4 @@ Dla następnej postaci zacznij od `scripts/see-through/mumbo_gesty.py` (opis: `m
 
 ## Mumbo: co już jest
 
-Są tylko klipy `assets-zrodlowe/mumbo/*.mp4` i nagrania `public/glosy/mumbo/`. Obrazków źródłowych w `C:\Blender` nie ma, więc krok 0 jest pierwszy. Klipów wideo nie tnij na części (słaba jakość).
+Stan, decyzje i znane wady: `mumbo-animacja-warstwy.md`.
