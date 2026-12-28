@@ -1,0 +1,8 @@
+PIP — dodatkowe pozy MACHANIA (mniejsze wychylenie przedramienia). Format 16:9, największa rozdzielczość, zapis do C:\Blender\. Wzór dla obu: pip_wave.jpg (ta sama uniesiona lewa ręka, to samo ciało i kadr). Po wygenerowaniu porównaj nałożeniem na pip_wave.jpg: zmienia się tylko przedramię i dłoń.
+Po co: przy machaniu rysunki zmieniają się co ok. 20° i w kilku klatkach każdego machnięcia widać dwie przezroczyste dłonie naraz (uwaga 2026-12-21). Dwa rysunki pomiędzy (co ok. 10°) to usuwają.
+
+=== 1. pip_wave_a_polowa.jpg | wzór: pip_wave.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the raised left arm (on the LEFT side of the image): the upper arm and elbow stay exactly where they are, and the forearm with the open paw is tilted about 10 degrees back toward the head, as if swinging in a wave (half as much as a full wave tilt).
+
+=== 2. pip_wave_b_polowa.jpg | wzór: pip_wave.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the raised left arm (on the LEFT side of the image): the upper arm and elbow stay exactly where they are, and the forearm with the open paw is tilted about 10 degrees further outward to the left of the image, as if swinging in a wave (half as much as a full wave tilt).

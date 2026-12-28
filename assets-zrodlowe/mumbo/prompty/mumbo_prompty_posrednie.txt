@@ -1,0 +1,26 @@
+MUMBO — pozy pośrednie (łapy obracają się tylko o małe kąty). Format 16:9, największa rozdzielczość, zapis do C:\Blender\. Wzór dla każdej: mumbo_baza.jpg. Ten sam kadr co reszta.
+
+=== 12. mumbo_wave_30.jpg | wzór: mumbo_baza.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the arm on the LEFT side of the image is lifted slightly away from the body, about 30 degrees out from hanging straight down, with a relaxed open paw. The other arm hangs down as before.
+
+=== 13. mumbo_wave_60.jpg | wzór: mumbo_baza.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the arm on the LEFT side of the image is lifted halfway out to the side, about 60 degrees out from hanging straight down, with a relaxed open paw. The other arm hangs down as before.
+
+=== 14. mumbo_wave_90.jpg | wzór: mumbo_baza.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the arm on the LEFT side of the image is stretched straight out to the side, horizontal, about 90 degrees out from hanging straight down, with an open paw. The other arm hangs down as before.
+
+=== 15. mumbo_point_30.jpg | wzór: mumbo_baza.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the arm on the RIGHT side of the image is lifted slightly away from the body, about 30 degrees out from hanging straight down, with a relaxed paw. The other arm hangs down as before.
+
+=== 16. mumbo_point_60.jpg | wzór: mumbo_baza.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the arm on the RIGHT side of the image is lifted halfway out to the right, about 60 degrees out from hanging straight down, the paw starting to point with one finger. The other arm hangs down as before.
+
+=== 17. mumbo_celebrate_40.jpg | wzór: mumbo_baza.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: both arms are lifted out to the sides, about 40 degrees out from hanging straight down, with relaxed open paws.
+
+=== 18. mumbo_celebrate_80.jpg | wzór: mumbo_baza.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: both arms are lifted out to the sides, about 80 degrees out from hanging straight down (almost horizontal), with open paws.
+
+=== 19. mumbo_celebrate_120.jpg | wzór: mumbo_baza.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: both arms are lifted up and out, about 120 degrees out from hanging straight down (above shoulder height), with open paws.
+

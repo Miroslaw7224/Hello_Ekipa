@@ -1,0 +1,8 @@
+PIP — pozy pośrednie RADOŚCI (obie ręce w górę). Format 16:9, największa rozdzielczość, zapis do C:\Blender\. Wzór dla każdej: pip_mrugniecie.jpg (ten sam kadr i ciało co reszta póz Pipa). Po wygenerowaniu porównaj nałożeniem na pip_mrugniecie.jpg: zmieniają się tylko ręce.
+Po co: Pip ma tylko rysunek rąk w pełnej radości (pip_celebrate.jpg) i obraca go o ok. 100°; w połowie unoszenia ręce wyglądają na „zapadnięte” (uwaga z 2026-12-21). Dwie pozy pośrednie wystarczą (tak jak przy machaniu).
+
+=== 1. pip_celebrate_50.jpg | wzór: pip_mrugniecie.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: both arms are lifted out to the sides, about 50 degrees out from hanging straight down, with relaxed open paws.
+
+=== 2. pip_celebrate_90.jpg | wzór: pip_mrugniecie.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: both arms are stretched out to the sides, almost horizontal, about 90 degrees out from hanging straight down, with open paws.

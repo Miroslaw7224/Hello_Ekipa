@@ -1,6 +1,6 @@
 # Mumbo: polecenia do Google Flow
 
-Kopia: `C:\Blender\mumbo_prompty.txt`. Łyżka to osobna warstwa 2D. Bez kółek na policzku (decyzja użytkownika).
+Kopia: `assets-zrodlowe/mumbo/prompty/mumbo_prompty.txt`. Łyżka to osobna warstwa 2D. Bez kółek na policzku (decyzja użytkownika).
 
 ```
 MUMBO — polecenia do Google Flow. Format 16:9, największa rozdzielczość, zapis do C:\Blender\.

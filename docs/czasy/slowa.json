@@ -191,23 +191,23 @@
  "mumbo/pl-brawo-to-jest-pierniczek": [
   {
    "s": "Brawo!",
-   "od": 270,
-   "do": 1020
+   "od": 90,
+   "do": 640
   },
   {
    "s": "To",
-   "od": 2180,
-   "do": 2180
+   "od": 640,
+   "do": 1170
   },
   {
    "s": "jest",
-   "od": 2180,
-   "do": 2220
+   "od": 1170,
+   "do": 1210
   },
   {
-   "s": "pierniczek.",
-   "od": 2220,
-   "do": 3380
+   "s": "pierniczek!",
+   "od": 1210,
+   "do": 2460
   }
  ],
  "mumbo/pl-brawo-to-jest-snieg": [
@@ -1690,8 +1690,8 @@
  "mumbo/cookie": [
   {
    "s": "Cookie.",
-   "od": 150,
-   "do": 2000
+   "od": 90,
+   "do": 420
   }
  ],
  "mumbo/food-truck": [
@@ -3206,13 +3206,13 @@
  "pip/christmas-tree": [
   {
    "s": "Christmas",
-   "od": 40,
-   "do": 420
+   "od": 110,
+   "do": 690
   },
   {
-   "s": "tree",
-   "od": 480,
-   "do": 740
+   "s": "tree!",
+   "od": 690,
+   "do": 1240
   }
  ],
  "mumbo/pl-pomozesz-mi-odnalezc-bombki-widzisz-gdzies-czerwona-bombke": [
@@ -3292,6 +3292,1097 @@
    "s": "naklejka!",
    "od": 3840,
    "do": 4800
+  }
+ ],
+ "mumbo/pl-a-teraz-prezent-dla-mumbo-jaki-ma-kolor": [
+  {
+   "s": "A",
+   "od": 0,
+   "do": 280
+  },
+  {
+   "s": "teraz",
+   "od": 280,
+   "do": 570
+  },
+  {
+   "s": "prezent",
+   "od": 570,
+   "do": 1240
+  },
+  {
+   "s": "dla",
+   "od": 1240,
+   "do": 1530
+  },
+  {
+   "s": "Mumbo.",
+   "od": 1530,
+   "do": 2340
+  },
+  {
+   "s": "Jaki",
+   "od": 2900,
+   "do": 2900
+  },
+  {
+   "s": "ma",
+   "od": 2900,
+   "do": 3180
+  },
+  {
+   "s": "kolor?",
+   "od": 3180,
+   "do": 3960
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-auto": [
+  {
+   "s": "Brawo!",
+   "od": 80,
+   "do": 620
+  },
+  {
+   "s": "To",
+   "od": 620,
+   "do": 1170
+  },
+  {
+   "s": "jest",
+   "od": 1170,
+   "do": 1380
+  },
+  {
+   "s": "auto!",
+   "od": 1380,
+   "do": 2240
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-autobus": [
+  {
+   "s": "Brawo!",
+   "od": 150,
+   "do": 690
+  },
+  {
+   "s": "To",
+   "od": 690,
+   "do": 1250
+  },
+  {
+   "s": "jest",
+   "od": 1250,
+   "do": 1500
+  },
+  {
+   "s": "autobus.",
+   "od": 1500,
+   "do": 2800
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-czapka": [
+  {
+   "s": "Brawo!",
+   "od": 170,
+   "do": 650
+  },
+  {
+   "s": "To",
+   "od": 650,
+   "do": 1210
+  },
+  {
+   "s": "jest",
+   "od": 1210,
+   "do": 1320
+  },
+  {
+   "s": "czapka!",
+   "od": 1320,
+   "do": 2320
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-gwiazdka": [
+  {
+   "s": "Brawo!",
+   "od": 40,
+   "do": 710
+  },
+  {
+   "s": "To",
+   "od": 710,
+   "do": 1250
+  },
+  {
+   "s": "jest",
+   "od": 1250,
+   "do": 1360
+  },
+  {
+   "s": "gwiazdka!",
+   "od": 1360,
+   "do": 2560
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-lodka": [
+  {
+   "s": "Brawo!",
+   "od": 10,
+   "do": 660
+  },
+  {
+   "s": "To",
+   "od": 660,
+   "do": 1170
+  },
+  {
+   "s": "jest",
+   "od": 1170,
+   "do": 1360
+  },
+  {
+   "s": "łódka!",
+   "od": 1360,
+   "do": 2320
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-samolot": [
+  {
+   "s": "Brawo!",
+   "od": 50,
+   "do": 710
+  },
+  {
+   "s": "To",
+   "od": 710,
+   "do": 1250
+  },
+  {
+   "s": "jest",
+   "od": 1250,
+   "do": 1410
+  },
+  {
+   "s": "samolot!",
+   "od": 1410,
+   "do": 2560
+  }
+ ],
+ "mumbo/pl-brawo-to-mikolaj": [
+  {
+   "s": "Brawo!",
+   "od": 50,
+   "do": 670
+  },
+  {
+   "s": "To",
+   "od": 670,
+   "do": 1140
+  },
+  {
+   "s": "Mikołaj!",
+   "od": 1140,
+   "do": 2080
+  }
+ ],
+ "mumbo/pl-brawo-tu-jest-pociag": [
+  {
+   "s": "Brawo!",
+   "od": 160,
+   "do": 740
+  },
+  {
+   "s": "Tu",
+   "od": 740,
+   "do": 1260
+  },
+  {
+   "s": "jest",
+   "od": 1260,
+   "do": 1490
+  },
+  {
+   "s": "pociąg!",
+   "od": 1490,
+   "do": 2620
+  }
+ ],
+ "mumbo/pl-brawo-zielony": [
+  {
+   "s": "Brawo!",
+   "od": 160,
+   "do": 790
+  },
+  {
+   "s": "Zielony!",
+   "od": 790,
+   "do": 1860
+  }
+ ],
+ "mumbo/pl-czesc-jestem-mumbo-witaj-w-mojej-kuchni": [
+  {
+   "s": "Cześć!",
+   "od": 60,
+   "do": 560
+  },
+  {
+   "s": "Jestem",
+   "od": 560,
+   "do": 1150
+  },
+  {
+   "s": "Mambo!",
+   "od": 1150,
+   "do": 1920
+  },
+  {
+   "s": "Witaj",
+   "od": 2300,
+   "do": 2360
+  },
+  {
+   "s": "w",
+   "od": 2360,
+   "do": 2430
+  },
+  {
+   "s": "mojej",
+   "od": 2430,
+   "do": 2860
+  },
+  {
+   "s": "kuchni!",
+   "od": 2860,
+   "do": 3700
+  }
+ ],
+ "mumbo/pl-drugi-pierniczek-to-pociag-gdzie-on-jest": [
+  {
+   "s": "Drugi",
+   "od": 40,
+   "do": 460
+  },
+  {
+   "s": "pierniczek",
+   "od": 460,
+   "do": 1290
+  },
+  {
+   "s": "to",
+   "od": 1290,
+   "do": 1460
+  },
+  {
+   "s": "pociąg.",
+   "od": 1460,
+   "do": 2230
+  },
+  {
+   "s": "Gdzie",
+   "od": 2230,
+   "do": 2480
+  },
+  {
+   "s": "on",
+   "od": 2480,
+   "do": 2600
+  },
+  {
+   "s": "jest?",
+   "od": 2600,
+   "do": 3040
+  }
+ ],
+ "mumbo/pl-gwiazdka-to-po-angielsku": [
+  {
+   "s": "Gwiazdka",
+   "od": 40,
+   "do": 830
+  },
+  {
+   "s": "–",
+   "od": 830,
+   "do": 1140
+  },
+  {
+   "s": "to",
+   "od": 1140,
+   "do": 1210
+  },
+  {
+   "s": "po",
+   "od": 1210,
+   "do": 1350
+  },
+  {
+   "s": "angielsku.",
+   "od": 1350,
+   "do": 2320
+  }
+ ],
+ "mumbo/pl-hurra-goscie-moga-przychodzic-oto-twoja-naklejka": [
+  {
+   "s": "Hurra!",
+   "od": 110,
+   "do": 1070
+  },
+  {
+   "s": "Goście",
+   "od": 1070,
+   "do": 1400
+  },
+  {
+   "s": "mogą",
+   "od": 1400,
+   "do": 1670
+  },
+  {
+   "s": "przychodzić.",
+   "od": 1670,
+   "do": 2620
+  },
+  {
+   "s": "Oto",
+   "od": 2620,
+   "do": 2990
+  },
+  {
+   "s": "twoja",
+   "od": 2990,
+   "do": 3280
+  },
+  {
+   "s": "meklejka.",
+   "od": 3280,
+   "do": 4220
+  }
+ ],
+ "mumbo/pl-ja-rowniez-dziekujemy-za-pomoc-to-twoja-naklejka": [
+  {
+   "s": "Ja",
+   "od": 70,
+   "do": 150
+  },
+  {
+   "s": "również!",
+   "od": 150,
+   "do": 850
+  },
+  {
+   "s": "Dziękujemy",
+   "od": 850,
+   "do": 1720
+  },
+  {
+   "s": "za",
+   "od": 1720,
+   "do": 1880
+  },
+  {
+   "s": "pomoc!",
+   "od": 1880,
+   "do": 2520
+  },
+  {
+   "s": "To",
+   "od": 2520,
+   "do": 2890
+  },
+  {
+   "s": "Twoja",
+   "od": 2890,
+   "do": 3130
+  },
+  {
+   "s": "naklejka!",
+   "od": 3130,
+   "do": 3980
+  }
+ ],
+ "mumbo/pl-kto-to-moze-byc": [
+  {
+   "s": "Kto",
+   "od": 40,
+   "do": 240
+  },
+  {
+   "s": "to",
+   "od": 240,
+   "do": 400
+  },
+  {
+   "s": "może",
+   "od": 400,
+   "do": 720
+  },
+  {
+   "s": "być?",
+   "od": 720,
+   "do": 1220
+  }
+ ],
+ "mumbo/pl-mam-ochote-na-pierniczka-ojej-jeden-ucieka-zlap-go": [
+  {
+   "s": "Mam",
+   "od": 20,
+   "do": 250
+  },
+  {
+   "s": "ochotę",
+   "od": 250,
+   "do": 740
+  },
+  {
+   "s": "na",
+   "od": 740,
+   "do": 920
+  },
+  {
+   "s": "pierniczka!",
+   "od": 920,
+   "do": 2000
+  },
+  {
+   "s": "Ojej,",
+   "od": 2420,
+   "do": 2600
+  },
+  {
+   "s": "jeden",
+   "od": 2600,
+   "do": 3110
+  },
+  {
+   "s": "ucieka!",
+   "od": 3110,
+   "do": 4060
+  },
+  {
+   "s": "Złap",
+   "od": 4060,
+   "do": 4440
+  },
+  {
+   "s": "go!",
+   "od": 4440,
+   "do": 4960
+  }
+ ],
+ "mumbo/pl-musimy-ja-znalezc-widzisz-ja-gdzies": [
+  {
+   "s": "Musimy",
+   "od": 50,
+   "do": 630
+  },
+  {
+   "s": "ją",
+   "od": 630,
+   "do": 840
+  },
+  {
+   "s": "znaleźć.",
+   "od": 840,
+   "do": 1730
+  },
+  {
+   "s": "Widzisz",
+   "od": 1730,
+   "do": 2040
+  },
+  {
+   "s": "ją",
+   "od": 2040,
+   "do": 2140
+  },
+  {
+   "s": "gdzieś?",
+   "od": 2140,
+   "do": 2580
+  }
+ ],
+ "mumbo/pl-ojej-mikolajowi-spadla-czapka": [
+  {
+   "s": "Ojej,",
+   "od": 90,
+   "do": 560
+  },
+  {
+   "s": "Mikołajowi",
+   "od": 560,
+   "do": 1490
+  },
+  {
+   "s": "spadła",
+   "od": 1490,
+   "do": 2080
+  },
+  {
+   "s": "czapka!",
+   "od": 2080,
+   "do": 2960
+  }
+ ],
+ "mumbo/pl-pierwszy-pierniczek-wyglada-jak-auto-widzisz-go": [
+  {
+   "s": "Pierwszy",
+   "od": 80,
+   "do": 550
+  },
+  {
+   "s": "pierniczek",
+   "od": 550,
+   "do": 1480
+  },
+  {
+   "s": "wygląda",
+   "od": 1480,
+   "do": 2150
+  },
+  {
+   "s": "jak",
+   "od": 2150,
+   "do": 2540
+  },
+  {
+   "s": "auto.",
+   "od": 2540,
+   "do": 3280
+  },
+  {
+   "s": "Widzisz",
+   "od": 3280,
+   "do": 3610
+  },
+  {
+   "s": "go?",
+   "od": 3610,
+   "do": 3900
+  }
+ ],
+ "mumbo/pl-pokaz-pierniczek-ktory-wyglada-jak-lodka": [
+  {
+   "s": "Pokaż",
+   "od": 110,
+   "do": 370
+  },
+  {
+   "s": "pierniczek,",
+   "od": 370,
+   "do": 1360
+  },
+  {
+   "s": "który",
+   "od": 1360,
+   "do": 1640
+  },
+  {
+   "s": "wygląda",
+   "od": 1640,
+   "do": 2160
+  },
+  {
+   "s": "jak",
+   "od": 2160,
+   "do": 2390
+  },
+  {
+   "s": "łódka.",
+   "od": 2390,
+   "do": 3040
+  }
+ ],
+ "mumbo/pl-pokaz-pierniczek-ktory-wyglada-jak-samolot": [
+  {
+   "s": "Pokaż",
+   "od": 100,
+   "do": 540
+  },
+  {
+   "s": "pierniczek,",
+   "od": 540,
+   "do": 1440
+  },
+  {
+   "s": "który",
+   "od": 1440,
+   "do": 1810
+  },
+  {
+   "s": "wygląda",
+   "od": 1810,
+   "do": 2390
+  },
+  {
+   "s": "jak",
+   "od": 2390,
+   "do": 2660
+  },
+  {
+   "s": "samolot.",
+   "od": 2660,
+   "do": 3260
+  }
+ ],
+ "mumbo/pl-rozjasnijmy-mikolajowi-droge-dotknij-gwiazdke": [
+  {
+   "s": "Rozjaśnijmy",
+   "od": 80,
+   "do": 810
+  },
+  {
+   "s": "Mikołajowi",
+   "od": 810,
+   "do": 1540
+  },
+  {
+   "s": "drogę.",
+   "od": 1540,
+   "do": 2200
+  },
+  {
+   "s": "Dotknij",
+   "od": 2640,
+   "do": 2810
+  },
+  {
+   "s": "gwiazdkę.",
+   "od": 2810,
+   "do": 3820
+  }
+ ],
+ "mumbo/pl-wszystkie-pierniczki-sa-upieczone-zobacz-jak-jada-w-paradzie": [
+  {
+   "s": "Wszystkie",
+   "od": 70,
+   "do": 680
+  },
+  {
+   "s": "pierniczki",
+   "od": 680,
+   "do": 1460
+  },
+  {
+   "s": "są",
+   "od": 1460,
+   "do": 1590
+  },
+  {
+   "s": "upieczone!",
+   "od": 1590,
+   "do": 2540
+  },
+  {
+   "s": "Zobacz,",
+   "od": 2540,
+   "do": 3110
+  },
+  {
+   "s": "jak",
+   "od": 3110,
+   "do": 3320
+  },
+  {
+   "s": "jadą",
+   "od": 3320,
+   "do": 3510
+  },
+  {
+   "s": "w",
+   "od": 3510,
+   "do": 3570
+  },
+  {
+   "s": "paradzie!",
+   "od": 3570,
+   "do": 4360
+  }
+ ],
+ "mumbo/pl-za-chwile-przyjda-goscie-upieczemy-pierniczki-ktore-jezdza-i": [
+  {
+   "s": "Za",
+   "od": 30,
+   "do": 120
+  },
+  {
+   "s": "chwilę",
+   "od": 120,
+   "do": 480
+  },
+  {
+   "s": "przyjdą",
+   "od": 480,
+   "do": 900
+  },
+  {
+   "s": "goście.",
+   "od": 900,
+   "do": 1480
+  },
+  {
+   "s": "Upieczemy",
+   "od": 1980,
+   "do": 2250
+  },
+  {
+   "s": "pierniczki,",
+   "od": 2250,
+   "do": 3220
+  },
+  {
+   "s": "które",
+   "od": 3220,
+   "do": 3860
+  },
+  {
+   "s": "jeżdżą",
+   "od": 3860,
+   "do": 4230
+  },
+  {
+   "s": "i",
+   "od": 4230,
+   "do": 4310
+  },
+  {
+   "s": "latają.",
+   "od": 4310,
+   "do": 5160
+  }
+ ],
+ "mumbo/pl-zostal-nam-ostatni-pierniczek-ktory-wyglada-jak-autobus": [
+  {
+   "s": "Został",
+   "od": 40,
+   "do": 420
+  },
+  {
+   "s": "nam",
+   "od": 420,
+   "do": 630
+  },
+  {
+   "s": "ostatni",
+   "od": 630,
+   "do": 1210
+  },
+  {
+   "s": "pierniczek,",
+   "od": 1210,
+   "do": 2000
+  },
+  {
+   "s": "który",
+   "od": 2000,
+   "do": 2390
+  },
+  {
+   "s": "wygląda",
+   "od": 2390,
+   "do": 2940
+  },
+  {
+   "s": "jak",
+   "od": 2940,
+   "do": 3240
+  },
+  {
+   "s": "autobus.",
+   "od": 3240,
+   "do": 3980
+  }
+ ],
+ "pip/pl-brawo-sanie-leca-w-gore": [
+  {
+   "s": "Brawo!",
+   "od": 170,
+   "do": 620
+  },
+  {
+   "s": "Sanie",
+   "od": 620,
+   "do": 1240
+  },
+  {
+   "s": "lecą",
+   "od": 1240,
+   "do": 1720
+  },
+  {
+   "s": "w",
+   "od": 1720,
+   "do": 1840
+  },
+  {
+   "s": "górę!",
+   "od": 1840,
+   "do": 2720
+  }
+ ],
+ "pip/pl-czesc-slyszysz-dzwoneczki-ktos-leci-bardzo-wysoko": [
+  {
+   "s": "Cześć!",
+   "od": 70,
+   "do": 560
+  },
+  {
+   "s": "Słyszysz",
+   "od": 560,
+   "do": 1150
+  },
+  {
+   "s": "dzwoneczki?",
+   "od": 1150,
+   "do": 2120
+  },
+  {
+   "s": "Ktoś",
+   "od": 2660,
+   "do": 2740
+  },
+  {
+   "s": "leci",
+   "od": 2740,
+   "do": 2950
+  },
+  {
+   "s": "bardzo",
+   "od": 2950,
+   "do": 3700
+  },
+  {
+   "s": "wysoko!",
+   "od": 3700,
+   "do": 4580
+  }
+ ],
+ "pip/pl-hurra-dostalem-prezent-od-mikolaja": [
+  {
+   "s": "Hurra!",
+   "od": 140,
+   "do": 1010
+  },
+  {
+   "s": "Dostałem",
+   "od": 1010,
+   "do": 1560
+  },
+  {
+   "s": "prezent",
+   "od": 1560,
+   "do": 2050
+  },
+  {
+   "s": "od",
+   "od": 2050,
+   "do": 2190
+  },
+  {
+   "s": "Mikołaja!",
+   "od": 2190,
+   "do": 3000
+  }
+ ],
+ "pip/pl-ksiezyc-to-po-angielsku": [
+  {
+   "s": "Księżyc",
+   "od": 80,
+   "do": 650
+  },
+  {
+   "s": "to",
+   "od": 650,
+   "do": 990
+  },
+  {
+   "s": "po",
+   "od": 990,
+   "do": 1030
+  },
+  {
+   "s": "angielsku.",
+   "od": 1030,
+   "do": 2240
+  }
+ ],
+ "pip/pl-mikolaj-leci-obok-ksiezyca-pokaz-ksiezyc": [
+  {
+   "s": "Mikołaj",
+   "od": 70,
+   "do": 620
+  },
+  {
+   "s": "leci",
+   "od": 620,
+   "do": 990
+  },
+  {
+   "s": "obok",
+   "od": 990,
+   "do": 1350
+  },
+  {
+   "s": "księżyca!",
+   "od": 1350,
+   "do": 2120
+  },
+  {
+   "s": "Pokaż",
+   "od": 2560,
+   "do": 2620
+  },
+  {
+   "s": "księżyc!",
+   "od": 2620,
+   "do": 3540
+  }
+ ],
+ "pip/pl-renifery-chca-wzleciec-wyzej-pokaz-sanie": [
+  {
+   "s": "Reniferi",
+   "od": 70,
+   "do": 670
+  },
+  {
+   "s": "chcą",
+   "od": 670,
+   "do": 1010
+  },
+  {
+   "s": "wzlecieć",
+   "od": 1010,
+   "do": 1700
+  },
+  {
+   "s": "wyżej!",
+   "od": 1700,
+   "do": 2160
+  },
+  {
+   "s": "Pokaż",
+   "od": 2580,
+   "do": 2640
+  },
+  {
+   "s": "Sanie!",
+   "od": 2640,
+   "do": 3440
+  }
+ ],
+ "pip/pl-z-san-spadaja-prezenty-niebieski-jest-dla-pipa": [
+  {
+   "s": "Z",
+   "od": 30,
+   "do": 80
+  },
+  {
+   "s": "sań",
+   "od": 80,
+   "do": 350
+  },
+  {
+   "s": "spadają",
+   "od": 350,
+   "do": 890
+  },
+  {
+   "s": "prezenty!",
+   "od": 890,
+   "do": 1820
+  },
+  {
+   "s": "Niebieski",
+   "od": 2320,
+   "do": 2670
+  },
+  {
+   "s": "jest",
+   "od": 2670,
+   "do": 3110
+  },
+  {
+   "s": "dla",
+   "od": 3110,
+   "do": 3330
+  },
+  {
+   "s": "Pipa!",
+   "od": 3330,
+   "do": 4020
+  }
+ ],
+ "mumbo/boat": [
+  {
+   "s": "Boat!",
+   "od": 50,
+   "do": 1000
+  }
+ ],
+ "mumbo/bus": [
+  {
+   "s": "Bus.",
+   "od": 50,
+   "do": 1000
+  }
+ ],
+ "mumbo/car": [
+  {
+   "s": "Car.",
+   "od": 60,
+   "do": 500
+  }
+ ],
+ "mumbo/hat": [
+  {
+   "s": "hat.",
+   "od": 100,
+   "do": 660
+  }
+ ],
+ "mumbo/plane": [
+  {
+   "s": "Plane!",
+   "od": 60,
+   "do": 880
+  }
+ ],
+ "mumbo/santa": [
+  {
+   "s": "Santa!",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/star": [
+  {
+   "s": "Star.",
+   "od": 280,
+   "do": 920
+  }
+ ],
+ "mumbo/train": [
+  {
+   "s": "TRAIN!",
+   "od": 70,
+   "do": 1000
+  }
+ ],
+ "pip/moon": [
+  {
+   "s": "-",
+   "od": 0,
+   "do": 130
+  },
+  {
+   "s": "Moon!",
+   "od": 130,
+   "do": 1040
+  }
+ ],
+ "pip/up": [
+  {
+   "s": "Up.",
+   "od": 50,
+   "do": 380
   }
  ]
 }

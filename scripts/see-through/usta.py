@@ -4,7 +4,7 @@ import os
 import sys
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
-ZR = '/mnt/c/Blender/'
+ZR = os.path.join(os.path.dirname(__file__), '../../assets-zrodlowe/')
 # box: usta od spodu nosa do brody; nos zostaje z bazy, inaczej drga. przymknij: (x0, x1, górna warga, dół).
 # dziubek: (pole małego „o”, próbka kremowego futra, środek, próg zieleni). arkusz: kadr głowy.
 USTAWIENIA = {
@@ -16,7 +16,7 @@ USTAWIENIA = {
 postac, out = sys.argv[1], sys.argv[2]
 C = USTAWIENIA[postac]
 os.makedirs(out, exist_ok=True)
-wczytaj = lambda n: Image.open(ZR + n + '.jpg').convert('RGB')
+wczytaj = lambda n: Image.open(f'{ZR}{postac}/rysunki/{n}.jpg').convert('RGB')
 baza = wczytaj(C['baza'])
 BOX, NOS = C['box'], C['nos']
 

@@ -1,0 +1,8 @@
+PIP — pozy MACHANIA (obracanie dłoni w łokciu). Format 16:9, największa rozdzielczość, zapis do C:\Blender\. Wzór dla obu: pip_wave.jpg (ta sama poza uniesionej lewej ręki, to samo ciało i kadr). Po wygenerowaniu porównaj nałożeniem na pip_wave.jpg: zmienia się tylko przedramię i dłoń.
+Po co: dziś machanie to sztywny obrót całej ręki o kilka stopni (uwaga 2026-12-21: „idzie robotycznie”). Prawdziwe machanie to kołysanie przedramienia i dłoni w łokciu. Dwa skrajne rysunki + środek (pip_wave) dadzą naturalny ruch.
+
+=== 1. pip_wave_na_zewnatrz.jpg | wzór: pip_wave.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the raised left arm (on the LEFT side of the image): the upper arm and elbow stay exactly where they are, and the forearm with the open paw is tilted about 20 degrees further outward to the left of the image, as if swinging in a wave.
+
+=== 2. pip_wave_do_srodka.jpg | wzór: pip_wave.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the raised left arm (on the LEFT side of the image): the upper arm and elbow stay exactly where they are, and the forearm with the open paw is tilted about 20 degrees back toward the head, as if swinging in a wave.

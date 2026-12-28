@@ -67,10 +67,6 @@
   {
    "od": 0,
    "klip": "happy"
-  },
-  {
-   "od": 2180,
-   "klip": "point"
   }
  ],
  "mumbo/pl-brawo-to-jest-snieg": [
@@ -393,6 +389,336 @@
   {
    "od": 3120,
    "klip": "celebrate"
+  }
+ ],
+ "mumbo/boat": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/bus": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/car": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/hat": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-a-teraz-prezent-dla-mumbo-jaki-ma-kolor": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2900,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-auto": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-autobus": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-czapka": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-gwiazdka": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-lodka": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-jest-samolot": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-to-mikolaj": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-tu-jest-pociag": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-zielony": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-czesc-jestem-mumbo-witaj-w-mojej-kuchni": [
+  {
+   "od": 0,
+   "klip": "wave"
+  }
+ ],
+ "mumbo/pl-drugi-pierniczek-to-pociag-gdzie-on-jest": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2230,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-gwiazdka-to-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-hurra-goscie-moga-przychodzic-oto-twoja-naklejka": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 1070,
+   "klip": "talk"
+  },
+  {
+   "od": 2620,
+   "klip": "celebrate"
+  }
+ ],
+ "mumbo/pl-ja-rowniez-dziekujemy-za-pomoc-to-twoja-naklejka": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2520,
+   "klip": "celebrate"
+  }
+ ],
+ "mumbo/pl-kto-to-moze-byc": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-mam-ochote-na-pierniczka-ojej-jeden-ucieka-zlap-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2420,
+   "klip": "surprised"
+  },
+  {
+   "od": 4060,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-musimy-ja-znalezc-widzisz-ja-gdzies": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1730,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ojej-mikolajowi-spadla-czapka": [
+  {
+   "od": 0,
+   "klip": "surprised"
+  }
+ ],
+ "mumbo/pl-pierwszy-pierniczek-wyglada-jak-auto-widzisz-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3280,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-pokaz-pierniczek-ktory-wyglada-jak-lodka": [
+  {
+   "od": 0,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-pokaz-pierniczek-ktory-wyglada-jak-samolot": [
+  {
+   "od": 0,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-rozjasnijmy-mikolajowi-droge-dotknij-gwiazdke": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2640,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-wszystkie-pierniczki-sa-upieczone-zobacz-jak-jada-w-paradzie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2540,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-za-chwile-przyjda-goscie-upieczemy-pierniczki-ktore-jezdza-i": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1980,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-zostal-nam-ostatni-pierniczek-ktory-wyglada-jak-autobus": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2000,
+   "klip": "think"
+  }
+ ],
+ "mumbo/plane": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/santa": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/star": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/train": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/moon": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-brawo-sanie-leca-w-gore": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-czesc-slyszysz-dzwoneczki-ktos-leci-bardzo-wysoko": [
+  {
+   "od": 0,
+   "klip": "wave"
+  },
+  {
+   "od": 2660,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-hurra-dostalem-prezent-od-mikolaja": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 1010,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-ksiezyc-to-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-mikolaj-leci-obok-ksiezyca-pokaz-ksiezyc": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2560,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-renifery-chca-wzleciec-wyzej-pokaz-sanie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2580,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-z-san-spadaja-prezenty-niebieski-jest-dla-pipa": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2320,
+   "klip": "think"
+  }
+ ],
+ "pip/up": [
+  {
+   "od": 0,
+   "klip": "talk"
   }
  ]
 }

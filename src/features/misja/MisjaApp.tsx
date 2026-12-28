@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { tekstMowy, type Misja } from "@/contexts/bc_missions/schemas";
+import { tekstMowy, type Misja, type Pozycje } from "@/contexts/bc_missions/schemas";
 import { Dzwiek } from "@/lib/audio/dzwiek";
 import { planDla } from "@/lib/ruchy/dobierzRuchy";
 import ruchy from "@/content/ruchy.json";
@@ -15,6 +15,8 @@ import { ZegarMowy } from "./zegarMowy";
 import { PasekGorny } from "./PasekGorny";
 import { stanOdKroku, uruchomMisje, type Io, type Stan } from "./runner";
 import { usePostep } from "./usePostep";
+
+const BEZ_ZMIAN: Pozycje = {};
 
 /** Karta wyboru przygody na ekranie startu: tło sceny, postać i znak ▶; bez tekstu potrzebnego do grania. */
 function KartaPrzygody({
@@ -136,7 +138,10 @@ export function MisjaApp({
   const [misja, setMisja] = useState<Misja>(misje[0]);
   // Tryb deweloperski „przesuwaj”: pozycje zmienione ręką (jeszcze niezapisane) nakładają się na misję tylko w widoku sceny.
   const [edycja, setEdycja] = useState(false);
-  const [pozycje, setPozycje] = useState<Record<string, { x?: number; y?: number; szer?: number }>>({});
+  // Osobno dla każdej bajki: zapis wysyła tylko przedmioty otwartej bajki (serwer odrzuca całość, gdy trafi się obcy).
+  const [pozycjeBajek, setPozycjeBajek] = useState<Record<string, Pozycje>>({});
+  const pozycje = pozycjeBajek[misja.id] ?? BEZ_ZMIAN;
+  const zapisane = useRef<Record<string, Misja["przedmioty"]>>({}); // `misje` ze strony są sprzed zapisu
   const [komunikatEdycji, setKomunikatEdycji] = useState("");
   const misjaWidok = useMemo<Misja>(
     () => ({ ...misja, przedmioty: Object.fromEntries(Object.entries(misja.przedmioty).map(([id, p]) => [id, pozycje[id] ? { ...p, ...pozycje[id] } : p])) }),
@@ -148,8 +153,9 @@ export function MisjaApp({
     if (odp?.ok) {
       setKomunikatEdycji("zapisano");
       setMisja((m) => ({ ...m, przedmioty: misjaWidok.przedmioty }));
-      setPozycje({});
-    } else setKomunikatEdycji("błąd zapisu");
+      zapisane.current[misja.id] = misjaWidok.przedmioty;
+      setPozycjeBajek((z) => ({ ...z, [misja.id]: BEZ_ZMIAN }));
+    } else setKomunikatEdycji("błąd zapisu: " + ((await odp?.json().catch(() => null))?.blad ?? odp?.status ?? "brak połączenia"));
   };
   const dzwiek = useRef<Dzwiek | null>(null);
   const zegarMowy = useCallback(() => dzwiek.current?.pozycjaMowy() ?? null, []);
@@ -262,7 +268,9 @@ export function MisjaApp({
     };
   };
 
-  const start = (wybrana: Misja) => {
+  const start = (karta: Misja) => {
+    const wybrana = { ...karta, przedmioty: zapisane.current[karta.id] ?? karta.przedmioty };
+    setKomunikatEdycji("");
     // Dotyk karty przygody: dźwięk i mikrofon w jednym geście (Safari), potem dopiero misja.
     const d = dz();
     const mikrofon = d.start();
@@ -400,7 +408,7 @@ export function MisjaApp({
           <ZegarMowy.Provider value={zegarMowy}>
           <Scena
             misja={misjaWidok}
-            edycja={edycja && dev ? { zmien: (id, zmiana) => setPozycje((z) => ({ ...z, [id]: { ...z[id], ...zmiana } })) } : undefined}
+            edycja={edycja && dev ? { zmien: (id, zmiana) => setPozycjeBajek((z) => ({ ...z, [misja.id]: { ...z[misja.id], [id]: { ...z[misja.id]?.[id], ...zmiana } } })) } : undefined}
             stan={stan}
             podskok={podskok}
             onPrzedmiot={naPrzedmiot}

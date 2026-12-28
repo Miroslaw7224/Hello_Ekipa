@@ -4,7 +4,7 @@ Spisane po Pipie (2026-12-20). Stan Pipa: `docs/pip-animacja-warstwy.md`. Przed 
 
 ## Krok 0: obrazki od użytkownika (bez nich nie zaczynaj)
 
-Wszystkie z **jednej serii** w Google Flow, z tą samą referencją: ten sam kadr, skala i linia podłogi, białe tło, PNG/JPG w pełnej rozdzielczości, w `C:\Blender\mumbo_*.jpg`. Sprawdź nałożeniem, że głowy pokrywają się co do piksela.
+Wszystkie z **jednej serii** w Google Flow, z tą samą referencją: ten sam kadr, skala i linia podłogi, białe tło, PNG/JPG w pełnej rozdzielczości, w `assets-zrodlowe/mumbo/rysunki/mumbo_*.jpg`. Sprawdź nałożeniem, że głowy pokrywają się co do piksela.
 
 | Obrazek | Po co |
 |---|---|
@@ -79,4 +79,4 @@ Dla następnej postaci zacznij od `scripts/see-through/mumbo_gesty.py` (opis: `m
 
 ## Mumbo: co już jest
 
-Są tylko klipy `assets-zrodlowe/mumbo/*.mp4` i nagrania `public/glosy/mumbo/`. Obrazków źródłowych w `C:\Blender` nie ma, więc krok 0 jest pierwszy. Klipów wideo nie tnij na części (słaba jakość).
+Stan, decyzje i znane wady: `mumbo-animacja-warstwy.md`.

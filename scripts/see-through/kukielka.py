@@ -12,6 +12,7 @@ from wspolne import Kadr
 B, U = sys.argv[1], sys.argv[2]
 DODATKOWE = sys.argv[3:]  # katalogi z pozami pośrednimi rąk (pip_wave_60/90, pip_celebrate_50/90)
 OUT = 'public/postacie/pip-kukielka/'
+RYS = 'assets-zrodlowe/pip/rysunki/'
 N = 1024
 katalog_pozy = lambda p: next((b for b in [*DODATKOWE, B] if os.path.isdir(os.path.join(b, p))), B)
 ma_poze = lambda p: os.path.isdir(os.path.join(katalog_pozy(p), p))
@@ -29,7 +30,7 @@ def reka(p, lewa, oryginal):
     # kolory z oryginału tam, gdzie łapy nie zakrywa kamizelka (zegarek i kreski)
     a = h.getchannel('A')
     widac = ImageChops.subtract(a.filter(ImageFilter.MinFilter(3)), L(p, 'topwear').getchannel('A').filter(ImageFilter.MaxFilter(5)))
-    h.paste(nowy_kadr('/mnt/c/Blender/' + oryginal + '.jpg'), (0, 0), widac.filter(ImageFilter.GaussianBlur(0.7)))
+    h.paste(nowy_kadr(RYS + oryginal + '.jpg'), (0, 0), widac.filter(ImageFilter.GaussianBlur(0.7)))
     h.putalpha(a)
     return h
 
@@ -51,7 +52,7 @@ def tulow():
     t.putalpha(a2)
     # Kolory i kreski z oryginału wszędzie, gdzie kamizelki nic nie zasłania (see-through je przygasza i rozmywa).
     widac = ImageChops.subtract(a.filter(ImageFilter.MinFilter(5)), L('pip_mrugniecie', 'handwear').getchannel('A').filter(ImageFilter.MaxFilter(7)))
-    t.paste(nowy_kadr('/mnt/c/Blender/pip_mrugniecie.jpg'), (0, 0), widac.filter(ImageFilter.GaussianBlur(1)))
+    t.paste(nowy_kadr(RYS + 'pip_mrugniecie.jpg'), (0, 0), widac.filter(ImageFilter.GaussianBlur(1)))
     t.putalpha(a2)
     # Szyja z oryginału: see-through dorysował tu ciemny tył kołnierza i różową łatę zamiast szyi.
     pole = Image.new('L', (N, N), 0)
@@ -92,10 +93,10 @@ obrys = g.getchannel('A').filter(ImageFilter.MinFilter(7))
 baza = nowy_kadr(U + '/usta_X.jpg')
 for k in 'BCDEF':
     zapisz(latka(nowy_kadr(f'{U}/usta_{k}.jpg'), baza, [(1200, 522, 1512, 682)], obrys), 'usta-' + k)
-mrug = nowy_kadr('/mnt/c/Blender/pip_mrugniecie.jpg')
+mrug = nowy_kadr(RYS + 'pip_mrugniecie.jpg')
 zapisz(latka(mrug, baza, [(1175, 300, 1315, 515), (1405, 300, 1545, 515)], obrys), 'oczy-mrug')
 for k in ('radosc', 'zdziwienie'):
-    mina = nowy_kadr(f'/mnt/c/Blender/pip_{k}.jpg')
+    mina = nowy_kadr(f'{RYS}pip_{k}.jpg')
     zapisz(latka(mina, baza, [(1175, 300, 1315, 515), (1405, 300, 1545, 515)], obrys), 'oczy-' + k)
 zapisz(Image.new('RGBA', (N, N)), 'pusta')
 zapisz(g, 'glowa')
@@ -127,7 +128,7 @@ lustro.paste((88, 82, 66), (0, 0), pas(8))
 zapisz(lustro, 'reka-prawa-wskazuje')
 # think: łapa przy policzku leży nad głową, więc to osobna warstwa z pikselami oryginału
 mysli = reka('pip_think_lapa', False, 'pip_think_lapa').getchannel('A').filter(ImageFilter.MinFilter(3))
-przod = nowy_kadr('/mnt/c/Blender/pip_think_lapa.jpg').convert('RGBA')
+przod = nowy_kadr(RYS + 'pip_think_lapa.jpg').convert('RGBA')
 przod.putalpha(mysli.filter(ImageFilter.GaussianBlur(0.7)))
 zapisz(przod, 'lapa-mysli')
 POZY_LAPY = [('dol', 'pip_mrugniecie', 'pip_mrugniecie'), ('gora', 'pip_baza', 'pip_wave'), ('swieto', 'pip_celebrate', 'pip_celebrate')]
