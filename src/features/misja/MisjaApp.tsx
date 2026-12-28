@@ -4,6 +4,7 @@ import { tekstMowy, type Misja, type Pozycje } from "@/contexts/bc_missions/sche
 import { Dzwiek } from "@/lib/audio/dzwiek";
 import { planDla } from "@/lib/ruchy/dobierzRuchy";
 import ruchy from "@/content/ruchy.json";
+import { zWersja } from "@/lib/wersja";
 import { PanelMikrofonu } from "./PanelMikrofonu";
 import { Scena } from "./Scena";
 import { Obraz } from "./Obraz";
@@ -387,7 +388,7 @@ export function MisjaApp({
         <div
           className="ramka"
           style={{
-            background: "url(/tla/wybor.jpg) center / cover",
+            background: `url(${zWersja("/tla/wybor.jpg")}) center / cover`,
             gap: "2.4vw",
           }}
           data-testid="wybor-przygody"

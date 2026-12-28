@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // Numer wersji w adresach plików gry (lib/wersja.ts); Vercel podaje commit, lokalnie pusto.
+  env: { NEXT_PUBLIC_WERSJA: process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 7) ?? "" },
   // Pliki route.dev.ts to adresy tylko lokalne: w buildzie produkcyjnym Next ich nie widzi.
   pageExtensions: process.env.NODE_ENV === "production" ? ["tsx", "ts"] : ["dev.ts", "tsx", "ts"],
   // Misje czytamy z plików przez fs; na Vercelu trzeba je dołączyć do funkcji jawnie.
