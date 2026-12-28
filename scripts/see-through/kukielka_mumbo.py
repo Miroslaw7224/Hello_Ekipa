@@ -14,7 +14,7 @@ OUT = 'public/postacie/mumbo-kukielka/'
 os.makedirs(OUT, exist_ok=True)
 KADR = Kadr((705, 60, 2155, 1510))  # pełny kwadrat: łapy wyciągnięte w bok sięgają poza dawne 800–2060
 L = lambda p, n: Image.open(os.path.join(B, 'mumbo_' + p, n + '.png')).convert('RGBA')
-F = lambda p: KADR.obraz(f'/mnt/c/Blender/mumbo_{p}.jpg')
+F = lambda p: KADR.obraz(f'assets-zrodlowe/mumbo/rysunki/mumbo_{p}.jpg')
 zapisz = lambda im, n: im.save(OUT + n + '.png', optimize=True)
 PUSTO = lambda: Image.new('L', (N, N), 0)
 prog = lambda a, v=128: a.point(lambda x: 255 if x > v else 0)

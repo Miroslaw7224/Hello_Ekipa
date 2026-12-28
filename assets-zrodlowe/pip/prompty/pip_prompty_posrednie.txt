@@ -1,0 +1,8 @@
+PIP — pozy pośrednie lewej ręki (do machania). Format 16:9, największa rozdzielczość, zapis do C:\Blender\. Wzór dla każdej: pip_mrugniecie.jpg (ten sam kadr i ciało co reszta póz Pipa). Po wygenerowaniu porównaj nałożeniem na pip_mrugniecie.jpg: zmienia się tylko ręka.
+Po co: Pip ma tylko rysunki ręki „opuszczona” i „uniesiona” (pip_wave.jpg); przy ok. 60° gra je podmienia i ręka skacze. Dwie pozy pośrednie to usuwają.
+
+=== 1. pip_wave_60.jpg | wzór: pip_mrugniecie.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the arm on the LEFT side of the image is lifted halfway out to the side, about 60 degrees out from hanging straight down, the forearm slightly bent, with a relaxed open paw. The other arm hangs down as before.
+
+=== 2. pip_wave_90.jpg | wzór: pip_mrugniecie.jpg ===
+Edit this image. Keep the exact same character, size, position in frame, camera, colors and line style. Keep the pure white background. Change ONLY: the arm on the LEFT side of the image is stretched out to the side, almost horizontal, about 90 degrees out from hanging straight down, the forearm starting to bend upward, with an open paw. The other arm hangs down as before.
