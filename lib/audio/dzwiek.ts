@@ -1,3 +1,4 @@
+import { zWersja } from "../wersja";
 import { sciezkaGlosuZRoli, type Jezyk } from "./sciezka";
 import { granicaMowy } from "./ciszaBrzegowa";
 import { stworzDetektor, type DetektorGlosu } from "./detektorGlosu";
@@ -310,7 +311,7 @@ export class Dzwiek {
   private async pobierzMp3(url: string): Promise<AudioBuffer | null> {
     if (!this.ctx) return null;
     try {
-      const odp = await fetch(url);
+      const odp = await fetch(zWersja(url));
       if (!odp.ok || !(odp.headers.get("content-type") ?? "").includes("audio"))
         return null;
       return await this.ctx.decodeAudioData(await odp.arrayBuffer());

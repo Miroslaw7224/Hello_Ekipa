@@ -1,6 +1,7 @@
 "use client";
 import { useRef, useState } from "react";
 import { Postac } from "./Postac";
+import { zWersja } from "@/lib/wersja";
 
 const KOLKO = { width: "6vmin", height: "6vmin", borderRadius: "50%", border: "0.5vmin solid #ffd54a", background: "#fff", color: "#e07a1f", fontSize: "3.4vmin", lineHeight: 1, padding: 0, boxShadow: "0 0.4vmin 1vmin rgba(0,0,0,0.3)" } as const;
 
@@ -84,7 +85,7 @@ function GwiazdkaPostepu({ bajki, ukonczone }: { bajki: { id: string; tytul: str
 /** Ekran główny: tytuł, duży ▶, Pip i Mumbo na plaży, gwiazdka postępu, kłódka rodzica i głośnik. */
 export function EkranGlowny({ naGraj, bajki, ukonczone, cisza, przelaczCisze, otworzRodzica }: { naGraj: () => void; bajki: { id: string; tytul: string }[]; ukonczone: string[]; cisza: boolean; przelaczCisze: () => void; otworzRodzica: () => void }) {
   return (
-    <div className="ramka" data-testid="ekran-glowny" style={{ background: "url(/tla/glowna.jpg) center / cover" }}>
+    <div className="ramka" data-testid="ekran-glowny" style={{ background: `url(${zWersja("/tla/glowna.jpg")}) center / cover` }}>
       <div style={{ position: "absolute", inset: 0 }}>
         <Postac postac="pip" poza="wave" mowi={false} ruchy={null} x={17} wys={64} />
         <Postac postac="mumbo" poza="wave" mowi={false} ruchy={null} x={83} wys={64} />
@@ -112,7 +113,7 @@ const TEMATY = [
 /** Wybór tematyki: 6 kafelków; aktywne są tylko Święta (z liczbą bajek), reszta „wkrótce”. */
 export function WyborTematyki({ naSwieta, wstecz, liczbaBajek, cisza, przelaczCisze }: { naSwieta: () => void; wstecz: () => void; liczbaBajek: number; cisza: boolean; przelaczCisze: () => void }) {
   return (
-    <div className="ramka" data-testid="wybor-tematyki" style={{ background: "url(/tla/tematy.jpg) center / cover" }}>
+    <div className="ramka" data-testid="wybor-tematyki" style={{ background: `url(${zWersja("/tla/tematy.jpg")}) center / cover` }}>
       <button data-testid="wstecz" aria-label="wstecz" onPointerDown={wstecz} style={{ ...KOLKO, position: "absolute", left: "2vmin", top: "2vmin" }}>
         ←
       </button>

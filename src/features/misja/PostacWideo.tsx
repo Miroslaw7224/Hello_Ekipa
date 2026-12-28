@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { usunTlo } from "./zielony-ekran";
+import { zWersja } from "@/lib/wersja";
 
 interface Props {
   /** Ścieżka bez rozszerzenia, np. /postacie/mumbo/idle (są pliki .mp4 i .webm). */
@@ -62,8 +63,8 @@ export function PostacWideo({ zrodlo, naBlad, naGotowe }: Props) {
   return (
     <>
       <video ref={wideo} muted loop playsInline preload="auto" style={{ display: "none" }} onError={naBlad}>
-        <source src={zrodlo + ".mp4"} type="video/mp4" />
-        <source src={zrodlo + ".webm"} type="video/webm" onError={naBlad} />
+        <source src={zWersja(zrodlo + ".mp4")} type="video/mp4" />
+        <source src={zWersja(zrodlo + ".webm")} type="video/webm" onError={naBlad} />
       </video>
       <canvas ref={plotno} data-testid="wideo-postaci" data-zrodlo={zrodlo} style={{ height: "100%", width: "auto", display: "block", opacity: gotowe ? 1 : 0, filter: "drop-shadow(0 6px 6px rgba(0,0,0,0.4))" }} />
     </>

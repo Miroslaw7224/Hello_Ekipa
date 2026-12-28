@@ -4,6 +4,7 @@ import type { Postac as TPostac, Poza } from "@/contexts/bc_missions/schemas";
 import { Obraz } from "./Obraz";
 import { PostacWideo } from "./PostacWideo";
 import { PipKukielka } from "./PipKukielka";
+import { zWersja } from "@/lib/wersja";
 import type { Stan } from "./runner";
 
 /** Poza → plik wideo (bez rozszerzenia). Wszystkie pozy mają wideo, żeby postać nie przeskakiwała między filmem a obrazkiem; zwykły obrazek idle.png jest tylko zapasem, gdy wideo nie działa. */
@@ -74,7 +75,7 @@ export function Postac({ postac, poza, mowi, ruchy, x, wys }: Props) {
   // Pliki wideo tej postaci ładujemy z góry, żeby zmiana klipu nie czekała na sieć.
   useEffect(() => {
     if (kukielka) return;
-    for (const k of new Set([...Object.values(WIDEO[postac]), "idle2", "think", "point", "listen"])) void fetch(`/postacie/${postac}/${k}.mp4`).catch(() => undefined);
+    for (const k of new Set([...Object.values(WIDEO[postac]), "idle2", "think", "point", "listen"])) void fetch(zWersja(`/postacie/${postac}/${k}.mp4`)).catch(() => undefined);
   }, [postac, kukielka]);
   const naBladWidea = useCallback(() => setBladWidea(true), []);
   const widoczna: Poza = gadaPoIdle ? (alt ? "idle" : "talk") : poza;

@@ -3,6 +3,7 @@ import { useContext, useEffect, useRef, useState } from "react";
 import { macierze, przenikanie, razy, rigSchema, rozwiazWarianty, type Macierz, type Rig } from "@/lib/kukielka/kinematyka";
 import { Mikser } from "@/lib/kukielka/mikser";
 import { dodaj } from "@/lib/kukielka/poza";
+import { zWersja } from "@/lib/wersja";
 import { Mruganie, oddech, RUCHY, tylkoNaChoinke, usta, wysuniecie, lapaWskazujaca, lapaWskazujacaKatowa, klatkaMachania, KLATKA_MACHANIA_MS, lapyRadosci, lapyRadosciKatowe, zKlipu, czyWskazuje, type CzasyUst, type NazwaRuchu } from "@/lib/kukielka/ruchy";
 import type { Postac, Poza as PozaGry } from "@/contexts/bc_missions/schemas";
 import type { Poza as PozaCzesci } from "@/lib/kukielka/poza";
@@ -16,18 +17,18 @@ const zaladowane: Partial<Record<Postac, Promise<Zaladowana>>> = {};
 function zaladuj(postac: Postac): Promise<Zaladowana> {
   const KATALOG = `/postacie/${postac}-kukielka/`;
   zaladowane[postac] ??= (async () => {
-    const rig = rigSchema.parse(await (await fetch(KATALOG + "rig.json")).json());
+    const rig = rigSchema.parse(await (await fetch(zWersja(KATALOG + "rig.json"))).json());
     const pliki = new Set(rig.czesci.flatMap((c) => [c.plik, ...Object.values(c.warianty ?? {})].filter((p): p is string => !!p)));
     const obrazy: Record<string, HTMLImageElement> = {};
     await Promise.all(
       [...pliki].map(async (p) => {
         const img = new Image();
-        img.src = KATALOG + p;
+        img.src = zWersja(KATALOG + p);
         await img.decode();
         obrazy[p] = img;
       }),
     );
-    const czasy = (await (await fetch(KATALOG + "usta.json")).json()) as CzasyUst;
+    const czasy = (await (await fetch(zWersja(KATALOG + "usta.json"))).json()) as CzasyUst;
     return { rig, obrazy, czasy };
   })();
   return zaladowane[postac];
