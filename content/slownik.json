@@ -1,0 +1,22 @@
+[
+  {"id":"christmas-tree","en":"Christmas tree","pl":"choinka","obraz":"/przedmioty/choinka.png","bajki":["bajka-pokoj"],"nowe_w":"bajka-pokoj","razy":2},
+  {"id":"gift","en":"gift","pl":"prezent","obraz":"/przedmioty/prezent.png","bajki":["bajka-pokoj","bajka-sanie"],"nowe_w":"bajka-pokoj","razy":4},
+  {"id":"star","en":"star","pl":"gwiazdka","obraz":"/przedmioty/gwiazdka.png","bajki":["bajka-pokoj","bajka-sanie"],"nowe_w":"bajka-pokoj","razy":4},
+  {"id":"bell","en":"bell","pl":"dzwonek","obraz":"/przedmioty/dzwonek.png","bajki":["bajka-pokoj"],"nowe_w":"bajka-pokoj","razy":2},
+  {"id":"merry-christmas","en":"Merry Christmas","pl":"Wesołych Świąt","bajki":["bajka-pokoj"],"nowe_w":"bajka-pokoj","razy":2},
+  {"id":"snow","en":"snow","pl":"śnieg","bajki":["bajka-podworko"],"nowe_w":"bajka-podworko","razy":2},
+  {"id":"red","en":"red","pl":"czerwony","obraz":"/przedmioty/bombka-red.png","bajki":["bajka-podworko"],"nowe_w":"bajka-podworko","razy":2},
+  {"id":"green","en":"green","pl":"zielony","obraz":"/przedmioty/bombka-green.png","bajki":["bajka-podworko","bajka-sanie"],"nowe_w":"bajka-podworko","razy":3},
+  {"id":"yellow","en":"yellow","pl":"żółty","obraz":"/przedmioty/bombka-yellow.png","bajki":["bajka-podworko"],"nowe_w":"bajka-podworko","razy":2},
+  {"id":"blue","en":"blue","pl":"niebieski","obraz":"/przedmioty/bombka-blue.png","bajki":["bajka-podworko"],"nowe_w":"bajka-podworko","razy":2},
+  {"id":"car","en":"car","pl":"auto","obraz":"/przedmioty/pierniczek-auto.png","bajki":["bajka-kuchnia"],"nowe_w":"bajka-kuchnia","razy":2},
+  {"id":"train","en":"train","pl":"pociąg","obraz":"/przedmioty/pierniczek-pociag.png","bajki":["bajka-kuchnia"],"nowe_w":"bajka-kuchnia","razy":2},
+  {"id":"boat","en":"boat","pl":"łódka","obraz":"/przedmioty/pierniczek-lodka.png","bajki":["bajka-kuchnia"],"nowe_w":"bajka-kuchnia","razy":2},
+  {"id":"plane","en":"plane","pl":"samolot","obraz":"/przedmioty/pierniczek-samolot.png","bajki":["bajka-kuchnia"],"nowe_w":"bajka-kuchnia","razy":2},
+  {"id":"bus","en":"bus","pl":"autobus","obraz":"/przedmioty/pierniczek-autobus.png","bajki":["bajka-kuchnia"],"nowe_w":"bajka-kuchnia","razy":2},
+  {"id":"cookie","en":"cookie","pl":"pierniczek","obraz":"/przedmioty/pierniczek.png","bajki":["bajka-kuchnia"],"nowe_w":"bajka-kuchnia","razy":2},
+  {"id":"santa","en":"Santa","pl":"Mikołaj","obraz":"/przedmioty/mikolaj-sanie.png","bajki":["bajka-sanie"],"nowe_w":"bajka-sanie","razy":2},
+  {"id":"moon","en":"moon","pl":"księżyc","bajki":["bajka-sanie"],"nowe_w":"bajka-sanie","razy":2},
+  {"id":"hat","en":"hat","pl":"czapka","obraz":"/przedmioty/czapka-mikolaja.png","bajki":["bajka-sanie"],"nowe_w":"bajka-sanie","razy":2},
+  {"id":"up","en":"up","pl":"w górę","bajki":["bajka-sanie"],"nowe_w":"bajka-sanie","razy":2}
+]
