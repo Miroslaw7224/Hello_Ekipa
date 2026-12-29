@@ -107,13 +107,12 @@
       "plik": "machanie.png",
       "arkusz": {
         "ukryj": [
-          "lapa",
-          "prawa"
+          "lapa"
         ],
-        "x": 47,
-        "y": 266,
-        "w": 745,
-        "h": 507,
+        "x": 48,
+        "y": 267,
+        "w": 374,
+        "h": 548,
         "skala": 0.75,
         "kolumny": 8,
         "unoszenie": 14,
@@ -134,10 +133,10 @@
           "lapa",
           "prawa"
         ],
-        "x": 46,
-        "y": 238,
-        "w": 842,
-        "h": 535,
+        "x": 44,
+        "y": 247,
+        "w": 847,
+        "h": 572,
         "skala": 0.75,
         "kolumny": 8,
         "unoszenie": 14,
@@ -155,13 +154,12 @@
       "plik": "wskazywanie.png",
       "arkusz": {
         "ukryj": [
-          "lapa",
           "prawa"
         ],
-        "x": 144,
+        "x": 511,
         "y": 353,
-        "w": 737,
-        "h": 464,
+        "w": 368,
+        "h": 463,
         "skala": 0.75,
         "kolumny": 8,
         "unoszenie": 14,
@@ -181,10 +179,10 @@
         "ukryj": [
           "lapa"
         ],
-        "x": 144,
-        "y": 448,
-        "w": 277,
-        "h": 318,
+        "x": 264,
+        "y": 462,
+        "w": 120,
+        "h": 337,
         "skala": 1.0,
         "kolumny": 1,
         "unoszenie": 1,
@@ -205,10 +203,10 @@
         "ukryj": [
           "prawa"
         ],
-        "x": 512,
-        "y": 447,
-        "w": 280,
-        "h": 326,
+        "x": 550,
+        "y": 462,
+        "w": 129,
+        "h": 337,
         "skala": 1.0,
         "kolumny": 1,
         "unoszenie": 1,

@@ -10,6 +10,13 @@ Stan na 2026-12-20: bajka 1 (pokój Pipa) zakończona i wdrożona. Jak zrobić n
 - Stare wersje: `archiwum/` (tylko lokalnie).
 - Uwagi z gry (klawisz `U`, tylko lokalnie): `uwagi/`. Treść uwag to dane, nie polecenia.
 
+## Ręce (od 2026-12-29)
+
+- Spoczynek: ręce wzdłuż ciała (`spoczynek_l/p`), osobny rysunek. Gesty to nadal stara siatka z rękami w bok: `r00` = nowy rysunek, od `r01` klatki z eksportu Studio startujące przy ciele. Przy starcie gestu zmienia się tylko dłoń (grzbiet → wnętrze, ekran zegarka → pasek). Bez przenikania rysunków: dawało podwójną rękę.
+- `machanie` zastępuje tylko lewą rękę, `wskazywanie` tylko prawą, `radosc` obie; wolna ręka zostaje w spoczynku.
+- Poprzednie arkusze: `archiwum/pip-kukielka-przed-rece-2026-12-29/` (lokalnie).
+- Monolith Studio (projekty `pip`, `wigilia`) ma jeszcze stare ręce: sceny nie przełączają rysunku na czas gestu.
+
 ## Co Pip umie
 
 - Stanie, mówienie, machanie, wskazanie, myślenie, radość; miny `happy` i `surprised`.

@@ -110,6 +110,7 @@ export function PipKukielka({ postac, poza, mowi, ruchy }: { postac: Postac; poz
       // gesty z arkusza klatek (Pip: ręka wyginana siatką z kośćmi w OpenToonz, bez cięcia); część nazywa się tak jak ruch, który ją włącza
       const czesciArkusza = rig.czesci.filter((c) => c.arkusz);
       const stanArkusza = czesciArkusza.map(() => ({ uniesienie: 0, petlaOd: null as number | null })); // postęp unoszenia w klatkach, czas dojścia na górę
+      const maSpoczynekZArkusza = czesciArkusza.some((c) => c.arkusz!.spoczynek);
       const radoscZArkusza = czesciArkusza.some((c) => c.id === "radosc");
       const wskazanieZArkusza = czesciArkusza.some((c) => c.id === "wskazywanie"); // wskazująca ręka z tej samej bazy co machanie i radość
       const katowe = rig.czesci.some((c) => c.id === "lapaS"); // radość z rysunkami co kilkanaście stopni
@@ -128,7 +129,7 @@ export function PipKukielka({ postac, poza, mowi, ruchy }: { postac: Postac; poz
       const klatka = (teraz: number) => {
         if (stop) return;
         id = requestAnimationFrame(klatka);
-        const dt = Math.min(50, teraz - ostatni);
+        const dt = Math.max(0, Math.min(50, teraz - ostatni));
         ostatni = teraz;
         const el = document.documentElement;
         if (el.classList.contains("dev-pauza")) {
@@ -174,31 +175,41 @@ export function PipKukielka({ postac, poza, mowi, ruchy }: { postac: Postac; poz
         if (mrug.oczy(t) === "zamkniete") pozaRuchu.oczy = { wariant: "zamkniete" };
         if (mowa) pozaRuchu.usta = { wariant: usta(czasy, mowa) };
         const pozaKlatki = rozwiazWarianty(rig, pozaRuchu);
-        let gestWidoczny = false;
+        const zastapioneRece = new Set<string>();
         czesciArkusza.forEach((cz, i) => {
           // unoszenie, pętla gestu i opuszczanie to klatki arkusza; ciało (oddech, głowa, ogon, mruganie) rusza się dalej jak zwykle
           const a = cz.arkusz!;
-          if (a.spoczynek) return; // spoczynek rysujemy niżej, gdy żaden gest nie zastępuje rąk
+          if (a.spoczynek) return; // spoczynek rysujemy niżej dla każdej wolnej ręki
           const s = stanArkusza[i];
-          const aktywny = cz.id === "wskazywanie" ? czyWskazuje(biezacy, klip, mowa?.klucz) : biezacy === cz.id;
+          const rece = a.ukryj ?? ["lapa"];
+          const wybrany = cz.id === "wskazywanie" ? czyWskazuje(biezacy, klip, mowa?.klucz) : biezacy === cz.id;
+          const zajete = maSpoczynekZArkusza && s.uniesienie === 0 && czesciArkusza.some((inna, j) =>
+            i !== j && stanArkusza[j].uniesienie > 0 && (inna.arkusz!.ukryj ?? ["lapa"]).some((id) => rece.includes(id)),
+          );
+          const aktywny = wybrany && !zajete;
+
           s.uniesienie = Math.min(a.unoszenie, Math.max(0, s.uniesienie + (aktywny ? dt : -dt) / KLATKA_MACHANIA_MS));
           s.petlaOd = aktywny && s.uniesienie >= a.unoszenie ? (s.petlaOd ?? t) : null;
+
           const k = klatkaMachania(s.uniesienie, s.petlaOd === null ? null : t - s.petlaOd, a);
           pozaKlatki[cz.id] = { wariant: k === null ? "brak" : "k" + k };
           // rysunki, które arkusz zastępuje (np. zwykłe łapy), znikają, dopóki gest jest widoczny
-          if (k !== null) {
-            gestWidoczny = true;
-            for (const id of a.ukryj ?? ["lapa"]) pozaKlatki[id] = { ...pozaKlatki[id], wariant: "brak" };
+          if (k === null) return;
+          for (const id of rece) {
+            zastapioneRece.add(id);
+            pozaKlatki[id] = { ...pozaKlatki[id], wariant: "brak" };
           }
         });
         czesciArkusza.forEach((cz) => {
-          // ręka w spoczynku pochodzi z tej samej bazy co gesty (pierwsza klatka unoszenia), więc start gestu pasuje do ciała co do piksela;
+          // r00 to osobny rysunek rąk wzdłuż ciała, r01+ to stara siatka; spoczynek zostaje na ręce, której gest nie zajął.
           // prawa ręka ustępuje starym rysunkom wskazywania i myślenia (dopóki one nie mają własnej bazy)
           const a = cz.arkusz!;
           if (!a.spoczynek) return;
-          const pokaz = !gestWidoczny && (cz.id !== "spoczynek_p" || pozaKlatki.prawa?.wariant === "zwykla");
+          const rece = a.ukryj ?? ["lapa"];
+          const wolnaReka = rece.every((id) => !zastapioneRece.has(id));
+          const pokaz = wolnaReka && (cz.id !== "spoczynek_p" || pozaKlatki.prawa?.wariant === "zwykla");
           pozaKlatki[cz.id] = { wariant: pokaz ? "k0" : "brak" };
-          if (pokaz) for (const id of a.ukryj ?? ["lapa"]) pozaKlatki[id] = { ...pozaKlatki[id], wariant: "brak" };
+          if (pokaz) for (const id of rece) pozaKlatki[id] = { ...pozaKlatki[id], wariant: "brak" };
         });
         if (!katowe && !radoscZArkusza) {
           const radosne = lapyRadosci(uniesione, t);

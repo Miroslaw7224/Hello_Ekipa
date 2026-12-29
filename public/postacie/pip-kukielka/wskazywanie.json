@@ -1,13 +1,12 @@
 {
   "plik": "wskazywanie.png",
   "ukryj": [
-    "lapa",
     "prawa"
   ],
-  "x": 144,
+  "x": 511,
   "y": 353,
-  "w": 737,
-  "h": 464,
+  "w": 368,
+  "h": 463,
   "skala": 0.75,
   "kolumny": 8,
   "unoszenie": 14,
