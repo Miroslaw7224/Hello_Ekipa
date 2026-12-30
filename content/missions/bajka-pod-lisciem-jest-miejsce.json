@@ -1,6 +1,7 @@
 {
   "id": "bajka-pod-lisciem-jest-miejsce",
   "tytul": "Pod liściem jest miejsce",
+  "glosy": "robocze",
   "sceny": {
     "miedza-przy-polu": {
       "tlo": "/tla/miedza-przy-polu.jpg",

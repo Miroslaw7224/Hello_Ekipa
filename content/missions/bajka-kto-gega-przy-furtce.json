@@ -1,6 +1,7 @@
 {
   "id": "bajka-kto-gega-przy-furtce",
   "tytul": "Kto gęga przy furtce?",
+  "glosy": "robocze",
   "sceny": {
     "wiejski-wjazd-kurnik": {
       "tlo": "/tla/wiejski-wjazd-kurnik.jpg",

@@ -112,6 +112,8 @@ export const krokSchema = z.discriminatedUnion("typ", [
 export const misjaSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   tytul: z.string().min(1),
+  /** „robocze” = bajka mówi głosami z lokalnego modelu (public/glosy-robocze), dopóki nie ma ostatecznych nagrań. */
+  glosy: z.literal("robocze").optional(),
   sceny: z.record(z.string(), scenaSchema),
   przedmioty: z.record(z.string(), przedmiotSchema),
   frazy: z.object({

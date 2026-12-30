@@ -285,6 +285,7 @@ export function MisjaApp({
     setKomunikatEdycji("");
     // Dotyk karty przygody: dźwięk i mikrofon w jednym geście (Safari), potem dopiero misja.
     const d = dz();
+    d.robocze = wybrana.glosy === "robocze";
     const mikrofon = d.start();
     const moj = ++bieg.current;
     setMisja(wybrana);

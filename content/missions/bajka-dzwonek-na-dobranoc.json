@@ -1,6 +1,7 @@
 {
   "id": "bajka-dzwonek-na-dobranoc",
   "tytul": "Dzwonek na dobranoc",
+  "glosy": "robocze",
   "sceny": {
     "zagroda-na-wyspie": {
       "tlo": "/tla/zagroda-na-wyspie.jpg",

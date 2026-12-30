@@ -16,3 +16,8 @@ export function nazwaPliku(tekst: string): string {
 export function sciezkaGlosuZRoli(rola: string, tekst: string, jez: Jezyk = "en"): string {
   return `/glosy/${rola}/${jez === "pl" ? "pl-" : ""}${nazwaPliku(tekst)}.mp3`;
 }
+
+/** Nagranie robocze (głos z lokalnego modelu) dla bajki z polem `glosy: "robocze"`; osobny katalog, żeby listy braków dalej pokazywały, czego nie nagrano naprawdę. */
+export function sciezkaGlosuRoboczego(rola: string, tekst: string, jez: Jezyk = "en"): string {
+  return sciezkaGlosuZRoli(rola, tekst, jez).replace("/glosy/", "/glosy-robocze/");
+}

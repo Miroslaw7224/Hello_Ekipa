@@ -1,6 +1,7 @@
 {
   "id": "bajka-kto-nie-spi-w-lesie",
   "tytul": "Kto nie śpi w lesie?",
+  "glosy": "robocze",
   "sceny": {
     "lesna-polanka-wieczorem": {
       "tlo": "/tla/lesna-polanka-wieczorem.jpg",

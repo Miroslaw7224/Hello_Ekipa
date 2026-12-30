@@ -1,6 +1,7 @@
 {
   "id": "bajka-kolorowa-zatoczka",
   "tytul": "Kolorowa zatoczka",
+  "glosy": "robocze",
   "sceny": {
     "widok-pod-woda-zatoka": {
       "tlo": "/tla/widok-pod-woda-zatoka.jpg",

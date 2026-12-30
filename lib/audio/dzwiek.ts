@@ -1,5 +1,5 @@
 import { zWersja } from "../wersja";
-import { sciezkaGlosuZRoli, type Jezyk } from "./sciezka";
+import { sciezkaGlosuRoboczego, sciezkaGlosuZRoli, type Jezyk } from "./sciezka";
 import { granicaMowy } from "./ciszaBrzegowa";
 import { stworzDetektor, type DetektorGlosu } from "./detektorGlosu";
 import { oknoSluchania, type WynikOkna } from "./oknoSluchania";
@@ -41,6 +41,8 @@ export class Dzwiek {
   mikrofonDziala = false;
   /** Przycisk głośnika: bez dźwięku efektów i głosu (tekst bajki dalej płynie swoim tempem). */
   cisza = false;
+  /** Bajka z głosami roboczymi: najpierw nagrania z lokalnego modelu, żeby w jednej bajce nie mieszały się dwa głosy tej samej postaci. */
+  robocze = false;
   /** Rośnie przy każdym zatrzymaniu: przerwana wypowiedź nie mówi dalszych segmentów. */
   private generacja = 0;
 
@@ -255,8 +257,12 @@ export class Dzwiek {
     ustawZegar: (ms: number) => void,
     naSegment?: NaSegment,
   ): Promise<void> {
-    const klucz = sciezkaGlosuZRoli(rola, tekst, jez);
-    const buf = await this.pobierzMp3(klucz);
+    let klucz = this.robocze ? sciezkaGlosuRoboczego(rola, tekst, jez) : sciezkaGlosuZRoli(rola, tekst, jez);
+    let buf = await this.pobierzMp3(klucz);
+    if (!buf && this.robocze) {
+      klucz = sciezkaGlosuZRoli(rola, tekst, jez);
+      buf = await this.pobierzMp3(klucz);
+    }
     if (buf && this.ctx) {
       const g = granicaMowy(Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i)), buf.sampleRate);
       this.segment = { buf, od: g.od, do: g.do, klucz, fin, ustawZegar };

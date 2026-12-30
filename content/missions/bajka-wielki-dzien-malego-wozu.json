@@ -1,6 +1,7 @@
 {
   "id": "bajka-wielki-dzien-malego-wozu",
   "tytul": "Wielki dzień małego wozu",
+  "glosy": "robocze",
   "sceny": {
     "wies-przy-wiatraku": {
       "tlo": "/tla/wies-przy-wiatraku.jpg",

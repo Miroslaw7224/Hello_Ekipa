@@ -1,6 +1,7 @@
 {
   "id": "bajka-kto-zostawil-slady-w-lesie",
   "tytul": "Kto zostawił ślady w lesie?",
+  "glosy": "robocze",
   "sceny": {
     "lesna-polanka": {
       "tlo": "/tla/lesna-polanka.jpg",

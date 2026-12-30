@@ -1,6 +1,7 @@
 {
   "id": "bajka-prezent-dla-trzech-przyjaciol",
   "tytul": "Prezent dla trzech przyjaciół",
+  "glosy": "robocze",
   "sceny": {
     "taras-przy-latarni": {
       "tlo": "/tla/taras-przy-latarni.jpg",

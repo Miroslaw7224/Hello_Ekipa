@@ -1,6 +1,7 @@
 {
   "id": "bajka-przywitanie-na-przystani",
   "tytul": "Przywitanie na przystani",
+  "glosy": "robocze",
   "sceny": {
     "przystan-na-rzece": {
       "tlo": "/tla/przystan-na-rzece.jpg",

@@ -1,6 +1,7 @@
 {
   "id": "bajka-co-slychac-pod-jablonia",
   "tytul": "Co słychać pod jabłonią?",
+  "glosy": "robocze",
   "sceny": {
     "sad-przy-trawie": {
       "tlo": "/tla/sad-przy-trawie.jpg",

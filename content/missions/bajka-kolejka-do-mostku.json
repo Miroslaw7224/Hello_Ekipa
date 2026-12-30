@@ -1,6 +1,7 @@
 {
   "id": "bajka-kolejka-do-mostku",
   "tytul": "Kolejka do mostku",
+  "glosy": "robocze",
   "sceny": {
     "strumyk-przy-polanie": {
       "tlo": "/tla/strumyk-przy-polanie.jpg",

@@ -1,6 +1,7 @@
 {
   "id": "bajka-cien-dla-trzech",
   "tytul": "Cień dla trzech",
+  "glosy": "robocze",
   "sceny": {
     "wiata-przy-pastwisku": {
       "tlo": "/tla/wiata-przy-pastwisku.jpg",

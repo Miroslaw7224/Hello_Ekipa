@@ -1,6 +1,7 @@
 {
   "id": "bajka-poczta-z-plazy",
   "tytul": "Poczta z plaży",
+  "glosy": "robocze",
   "sceny": {
     "plaza-przy-wydmie": {
       "tlo": "/tla/plaza-przy-wydmie.jpg",
