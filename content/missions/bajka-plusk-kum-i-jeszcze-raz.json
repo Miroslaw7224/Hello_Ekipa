@@ -63,8 +63,8 @@
       "podpis": "ryba",
       "spokojny": true,
       "poczatkowo": false,
-      "x": 68,
-      "y": 63,
+      "x": 40,
+      "y": 73.3,
       "szer": 13,
       "odglos": "ryba"
     },
@@ -169,7 +169,7 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Raz, dwa, trzy, gramy koncert! Szybko, szybko, póki świeci słońce!"
+          "tekst": "Raz, dwa, trzy, gramy koncert! Szybko, szybko, gdzie są muzycy?"
         }
       ]
     },
@@ -180,7 +180,7 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Kto siedzi z samego przodu i ma szeroki dziób?"
+          "tekst": "Kto siedzi z samego przodu i ma szeroki dziób? Znajdź i dotknij!"
         }
       ],
       "cel": "kaczka-zagroda",
@@ -195,7 +195,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Gra najgłośniej na całym stawie. Zapowiedz ją:"
+          "tekst": "Gra najgłośniej na całym stawie. Zawołaj ją:"
         },
         {
           "jez": "en",
@@ -234,7 +234,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Hop, na scenę! Twoja zapowiedź:"
+          "tekst": "Hop, na scenę! Zawołaj ją:"
         },
         {
           "jez": "en",
@@ -259,7 +259,7 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "A kto tak ładnie uderza w wodę? Mamy bęben!"
+          "tekst": "A kto tak głośno pluska ogonem? Mamy bęben!"
         }
       ],
       "cel": "ryba-orkiestra",
@@ -295,7 +295,7 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Stop, stop! Każdy gra co innego, a Pip pogania. To nie koncert, to zupa!"
+          "tekst": "Stop, stop! Wszyscy grają naraz, a Pip jeszcze pogania. To nie koncert, to zupa!"
         }
       ],
       "poza": "surprised"
@@ -314,7 +314,7 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Potrzebny nam dyrygent. Najlepiej ten, kto idzie najwolniej i nosi domek na plecach."
+          "tekst": "Potrzebny nam dyrygent, który pokaże, kiedy kto gra. Dotknij tego, kto nosi domek na plecach."
         }
       ],
       "cel": "slimak-orkiestra",
@@ -354,7 +354,7 @@
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Trafione! I ani odrobinę za szybko. Wywołaj ją na bis:"
+          "tekst": "Trafione! I ani odrobinę za szybko. Poproś ją jeszcze raz:"
         },
         {
           "jez": "en",
@@ -371,18 +371,18 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "A teraz czyja kolej?"
+          "tekst": "A teraz bęben! Kto tak pluska?"
         }
       ],
       "cel": "ryba-orkiestra-miejsce",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Jeden plusk, ale jaki równy! Kto to był po angielsku?"
+          "tekst": "Jeden plusk, ale jaki równy! Powiedz po angielsku:"
         },
         {
           "jez": "en",
-          "tekst": "Fish!"
+          "tekst": "fish!"
         }
       ],
       "efekt": "podskok"
@@ -421,7 +421,7 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "I jeszcze raz! Ślimak już zaczął się kłaniać, skończy jutro. A naklejka jest dla ciebie!"
+          "tekst": "Plusk, kum i jeszcze raz! Ślimak już zaczął się kłaniać, skończy jutro. A naklejka jest dla ciebie!"
         }
       ],
       "poza": "celebrate",

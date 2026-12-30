@@ -16,9 +16,9 @@
       "obraz": "/przedmioty/czerwone-jablko-sad.png",
       "podpis": "czerwone jablko sad",
       "poczatkowo": true,
-      "x": 54,
-      "y": 70.5,
-      "szer": 15
+      "x": 51.6,
+      "y": 77,
+      "szer": 5.1
     },
     "dzdzownica-sad": {
       "scena": "sad-przy-trawie",
@@ -70,9 +70,9 @@
       "podpis": "chrząszcz",
       "spokojny": true,
       "poczatkowo": false,
-      "x": 92,
-      "y": 45,
-      "szer": 12,
+      "x": 96.1,
+      "y": 49.4,
+      "szer": 8.2,
       "z": 60,
       "odglos": "chrzaszcz"
     },
@@ -93,9 +93,9 @@
       "podpis": "chrząszcz",
       "spokojny": true,
       "poczatkowo": false,
-      "x": 54,
-      "y": 57,
-      "szer": 9,
+      "x": 52.3,
+      "y": 77.7,
+      "szer": 4.9,
       "z": 92,
       "odglos": "chrzaszcz",
       "dotykalny": true
@@ -149,10 +149,10 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
       "odglos": "chrzaszcz",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -161,9 +161,9 @@
       ]
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -192,7 +192,6 @@
       "efekt": "podskok"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
       "ustaw": {
@@ -202,6 +201,7 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -231,7 +231,6 @@
       "dokad": "dzdzownica-sad-miejsce"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
       "ustaw": {
@@ -241,6 +240,7 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -270,7 +270,6 @@
       "dokad": "gasienica-sad-miejsce"
     },
     {
-      "typ": "kwestia",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
       "ustaw": {
@@ -281,6 +280,7 @@
         "swieci": []
       },
       "odglos": "chrzaszcz",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
@@ -290,9 +290,9 @@
       "poza": "surprised"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -322,9 +322,9 @@
       "dokad": "chrzaszcz-na-jablku"
     },
     {
-      "typ": "powiedz",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
+      "typ": "powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -337,9 +337,9 @@
       ]
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
@@ -354,13 +354,12 @@
         },
         {
           "jez": "en",
-          "tekst": "caterpillar!"
+          "tekst": "caterpillar !"
         }
       ],
       "efekt": "podskok"
     },
     {
-      "typ": "kwestia",
       "scena": "sad-przy-trawie",
       "postac": "mumbo",
       "ustaw": {
@@ -370,6 +369,7 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
