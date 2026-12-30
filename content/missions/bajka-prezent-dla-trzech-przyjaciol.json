@@ -3,8 +3,8 @@
   "tytul": "Prezent dla trzech przyjaciół",
   "glosy": "robocze",
   "sceny": {
-    "taras-przy-latarni": {
-      "tlo": "/tla/taras-przy-latarni.jpg",
+    "wiejski-wjazd-kurnik": {
+      "tlo": "/tla/wiejski-wjazd-kurnik.jpg",
       "postac": "pip",
       "postacX": 12,
       "postacWys": 50,
@@ -24,7 +24,7 @@
   },
   "przedmioty": {
     "pudelko-przyjaciol": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pudelko-przyjaciol.png",
       "podpis": "pudelko przyjaciol",
       "poczatkowo": true,
@@ -34,7 +34,7 @@
       "odglos": "grzechotka"
     },
     "kot-na-tarasie-miejsce": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/kot-na-tarasie.png",
       "podpis": "kot",
       "spokojny": true,
@@ -46,7 +46,7 @@
       "odglos": "kot"
     },
     "pies-na-tarasie-miejsce": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pies-na-tarasie.png",
       "podpis": "pies",
       "spokojny": true,
@@ -58,32 +58,32 @@
       "odglos": "pies"
     },
     "ptak-na-tarasie": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/ptak-na-tarasie.png",
       "podpis": "ptak",
       "spokojny": true,
       "poczatkowo": false,
-      "x": 71,
-      "y": 45.3,
-      "szer": 11,
+      "x": 88,
+      "y": 22,
+      "szer": 9,
       "z": 20,
       "odglos": "ptak"
     },
     "ptak-na-tarasie-miejsce": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/ptak-na-tarasie.png",
       "podpis": "ptak",
       "spokojny": true,
       "poczatkowo": false,
       "dotykalny": true,
-      "x": 50,
-      "y": 44.8,
-      "szer": 12,
+      "x": 71.5,
+      "y": 47.7,
+      "szer": 9.5,
       "z": 20,
       "odglos": "ptak"
     },
     "pudelko-przyjaciol-otwarte": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pudelko-przyjaciol-otwarte.png",
       "podpis": "otwarte pudełko",
       "poczatkowo": false,
@@ -94,7 +94,7 @@
       "odglos": "grzechotka"
     },
     "pudelko-przyjaciol-puste": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pudelko-przyjaciol-puste.png",
       "podpis": "puste pudełko",
       "poczatkowo": false,
@@ -105,7 +105,7 @@
       "odglos": "grzechotka"
     },
     "pilka-czerwona": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pilka-czerwona.png",
       "podpis": "czerwona piłka",
       "poczatkowo": false,
@@ -117,7 +117,7 @@
       "z": 92
     },
     "pilka-czerwona-miejsce": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pilka-czerwona.png",
       "podpis": "czerwona piłka",
       "poczatkowo": false,
@@ -129,7 +129,7 @@
       "szer": 5
     },
     "pilka-zolta": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pilka-zolta.png",
       "podpis": "żółta piłka",
       "poczatkowo": false,
@@ -141,7 +141,7 @@
       "z": 92
     },
     "pilka-zolta-miejsce": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pilka-zolta.png",
       "podpis": "żółta piłka",
       "poczatkowo": false,
@@ -153,7 +153,7 @@
       "szer": 5
     },
     "pilka-niebieska": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pilka-niebieska.png",
       "podpis": "niebieska piłka",
       "poczatkowo": false,
@@ -165,14 +165,14 @@
       "z": 92
     },
     "pilka-niebieska-miejsce": {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/pilka-niebieska.png",
       "podpis": "niebieska piłka",
       "poczatkowo": false,
       "dotykalny": false,
       "spokojny": true,
-      "x": 41.5,
-      "y": 47.4,
+      "x": 64,
+      "y": 48.9,
       "z": 21,
       "szer": 5
     }
@@ -225,7 +225,7 @@
   },
   "kroki": [
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "pip",
       "typ": "kwestia",
       "mowa": [
@@ -236,7 +236,7 @@
       ]
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "mumbo",
       "typ": "znajdz_i_powiedz",
       "polecenie": [
@@ -267,7 +267,7 @@
       "efekt": "podskok"
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "pip",
       "ustaw": {
         "pokaz": [
@@ -291,7 +291,7 @@
       "poza": "surprised"
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "mumbo",
       "odglos": "kot",
       "typ": "znajdz_i_powiedz",
@@ -323,7 +323,7 @@
       "efekt": "podskok"
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "pip",
       "odglos": "pies",
       "typ": "znajdz_i_powiedz",
@@ -355,7 +355,7 @@
       "efekt": "podskok"
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "mumbo",
       "ustaw": {
         "pokaz": [
@@ -395,7 +395,7 @@
       "dokad": "ptak-na-tarasie-miejsce"
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "pip",
       "typ": "kwestia",
       "mowa": [
@@ -407,7 +407,7 @@
       "poza": "surprised"
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "mumbo",
       "ustaw": {
         "pokaz": [
@@ -456,7 +456,7 @@
       }
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "pip",
       "typ": "powiedz",
       "polecenie": [
@@ -471,7 +471,7 @@
       ]
     },
     {
-      "scena": "taras-przy-latarni",
+      "scena": "wiejski-wjazd-kurnik",
       "postac": "mumbo",
       "odglos": [
         "pies",
