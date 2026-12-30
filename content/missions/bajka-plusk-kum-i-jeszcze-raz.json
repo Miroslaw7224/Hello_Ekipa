@@ -27,67 +27,81 @@
       "scena": "staw-za-farma",
       "obraz": "/przedmioty/kaczka-zagroda.png",
       "podpis": "kaczka zagroda",
+      "spokojny": true,
       "poczatkowo": true,
       "x": 35,
       "y": 87,
-      "szer": 14
+      "szer": 14,
+      "odglos": "kaczka"
     },
     "zaba-orkiestra": {
       "scena": "staw-za-farma",
       "obraz": "/przedmioty/zaba-orkiestra.png",
       "podpis": "żaba",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 66,
       "y": 49.2,
-      "szer": 11
+      "szer": 11,
+      "odglos": "zaba"
     },
     "zaba-orkiestra-miejsce": {
       "scena": "staw-za-farma",
       "obraz": "/przedmioty/zaba-orkiestra.png",
       "podpis": "żaba",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 21,
       "y": 54,
-      "szer": 12
+      "szer": 12,
+      "odglos": "zaba"
     },
     "ryba-orkiestra": {
       "scena": "staw-za-farma",
       "obraz": "/przedmioty/ryba-orkiestra.png",
       "podpis": "ryba",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 68,
       "y": 63,
-      "szer": 13
+      "szer": 13,
+      "odglos": "ryba"
     },
     "ryba-orkiestra-miejsce": {
       "scena": "staw-za-farma",
       "obraz": "/przedmioty/ryba-orkiestra.png",
       "podpis": "ryba",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 16,
       "y": 83,
-      "szer": 16
+      "szer": 16,
+      "odglos": "ryba"
     },
     "slimak-orkiestra": {
       "scena": "staw-za-farma",
       "obraz": "/przedmioty/slimak-orkiestra.png",
       "podpis": "ślimak",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 76,
       "y": 69.6,
-      "szer": 12
+      "szer": 12,
+      "odglos": "szelest"
     },
     "slimak-orkiestra-miejsce": {
       "scena": "staw-za-farma",
       "obraz": "/przedmioty/slimak-orkiestra.png",
       "podpis": "ślimak",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 71,
       "y": 88,
-      "szer": 13
+      "szer": 13,
+      "odglos": "szelest"
     },
     "babelki-orkiestry": {
       "scena": "staw-za-farma",
@@ -106,25 +120,25 @@
       [
         {
           "jez": "pl",
+          "tekst": "Czysto zaśpiewane!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
           "tekst": "Brawo!"
         }
       ],
       [
         {
           "jez": "pl",
-          "tekst": "Super!"
+          "tekst": "Bis, bis!"
         }
       ],
       [
         {
           "jez": "pl",
-          "tekst": "Świetnie!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Pięknie brzmi!"
         }
       ]
     ],
@@ -155,10 +169,9 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Cześć, tu Pip! Nad stawem ktoś już zaczął koncert. Słuchaj: kwa, kwa! Zbierzemy resztę orkiestry?"
+          "tekst": "Raz, dwa, trzy, gramy koncert! Szybko, szybko, póki świeci słońce!"
         }
-      ],
-      "poza": "wave"
+      ]
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -167,18 +180,14 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż kaczkę przy brzegu!"
+          "tekst": "Kto siedzi z samego przodu i ma szeroki dziób?"
         }
       ],
       "cel": "kaczka-zagroda",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To kaczka!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku mówimy"
+          "tekst": "Kaczka,"
         },
         {
           "jez": "en",
@@ -186,11 +195,11 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiesz ze mną?"
+          "tekst": "Gra najgłośniej na całym stawie. Zapowiedz ją:"
         },
         {
           "jez": "en",
-          "tekst": "Duck!"
+          "tekst": "duck!"
         }
       ],
       "efekt": "podskok"
@@ -206,21 +215,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "zaba",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Kum, kum! Pokaż żabę. Ma wolne miejsce na kamieniu!"
+          "tekst": "Nie tak prędko, Pip. Kto tam dopiero szuka swojego kamienia?"
         }
       ],
       "cel": "zaba-orkiestra",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, to żaba!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Żaba,"
         },
         {
           "jez": "en",
@@ -228,14 +234,14 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Hop, na scenę! Twoja zapowiedź:"
         },
         {
           "jez": "en",
           "tekst": "frog!"
         }
       ],
-      "efektOdDotyku": "przenosi",
+      "efektOdDotyku": "skacze",
       "dokad": "zaba-orkiestra-miejsce"
     },
     {
@@ -249,21 +255,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "ryba",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Coś mignęło pod wodą. Pokaż rybę!"
+          "tekst": "A kto tak ładnie uderza w wodę? Mamy bęben!"
         }
       ],
       "cel": "ryba-orkiestra",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To ryba. Chyba szykuje bąbelki!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Ryba,"
         },
         {
           "jez": "en",
@@ -271,7 +274,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Jedno machnięcie ogonem i cały rytm gotowy. Powiedz:"
         },
         {
           "jez": "en",
@@ -280,6 +283,22 @@
       ],
       "efektOdDotyku": "przenosi",
       "dokad": "ryba-orkiestra-miejsce"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "staw-za-farma",
+      "postac": "mumbo",
+      "odglos": [
+        "zaba",
+        "kaczka"
+      ],
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Stop, stop! Każdy gra co innego, a Pip pogania. To nie koncert, to zupa!"
+        }
+      ],
+      "poza": "surprised"
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -295,18 +314,14 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Chwileczkę. Coś idzie bardzo powoli. Pokaż ślimaka!"
+          "tekst": "Potrzebny nam dyrygent. Najlepiej ten, kto idzie najwolniej i nosi domek na plecach."
         }
       ],
       "cel": "slimak-orkiestra",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To ślimak. Ma najlepsze miejsce do słuchania!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Ślimak,"
         },
         {
           "jez": "en",
@@ -314,7 +329,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Idzie równo jak zegar. Powiedz tak wolno jak on:"
         },
         {
           "jez": "en",
@@ -325,17 +340,61 @@
       "dokad": "slimak-orkiestra-miejsce"
     },
     {
+      "typ": "znajdz_i_powiedz",
+      "scena": "staw-za-farma",
+      "postac": "pip",
+      "odglos": "zaba",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Dyrygent daje znak. Posłuchaj, kto teraz gra?"
+        }
+      ],
+      "cel": "zaba-orkiestra-miejsce",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Trafione! I ani odrobinę za szybko. Wywołaj ją na bis:"
+        },
+        {
+          "jez": "en",
+          "tekst": "frog!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "staw-za-farma",
+      "postac": "mumbo",
+      "odglos": "ryba",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "A teraz czyja kolej?"
+        }
+      ],
+      "cel": "ryba-orkiestra-miejsce",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Jeden plusk, ale jaki równy! Kto to był po angielsku?"
+        },
+        {
+          "jez": "en",
+          "tekst": "Fish!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
       "typ": "powiedz",
       "scena": "staw-za-farma",
       "postac": "pip",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Kaczka gotowa, żaba gotowa… Ślimak, słuchasz? No to gramy!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Razem:"
+          "tekst": "Teraz cała orkiestra. Gramy! Po angielsku:"
         },
         {
           "jez": "en",
@@ -347,21 +406,26 @@
       "typ": "kwestia",
       "scena": "staw-za-farma",
       "postac": "mumbo",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "Kwa, kum, plusk! Słyszysz? Nawet ryba dołączyła! To twój koncert i twoja naklejka."
-        }
-      ],
-      "poza": "celebrate",
-      "naklejka": "/przedmioty/naklejka-koncert-nad-stawem.png",
       "ustaw": {
         "pokaz": [
           "babelki-orkiestry"
         ],
         "ukryj": [],
         "swieci": []
-      }
+      },
+      "odglos": [
+        "kaczka",
+        "zaba",
+        "ryba"
+      ],
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "I jeszcze raz! Ślimak już zaczął się kłaniać, skończy jutro. A naklejka jest dla ciebie!"
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-koncert-nad-stawem.png"
     }
   ]
 }

@@ -30,76 +30,68 @@
       "poczatkowo": true,
       "x": 50,
       "y": 82,
-      "szer": 18
-    },
-    "kot-na-tarasie": {
-      "scena": "taras-przy-latarni",
-      "obraz": "/przedmioty/kot-na-tarasie.png",
-      "podpis": "kot",
-      "poczatkowo": false,
-      "x": 68,
-      "y": 67.5,
-      "szer": 12
+      "szer": 18,
+      "odglos": "grzechotka"
     },
     "kot-na-tarasie-miejsce": {
       "scena": "taras-przy-latarni",
       "obraz": "/przedmioty/kot-na-tarasie.png",
       "podpis": "kot",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 32,
-      "y": 80.6,
-      "szer": 15
-    },
-    "pies-na-tarasie": {
-      "scena": "taras-przy-latarni",
-      "obraz": "/przedmioty/pies-na-tarasie.png",
-      "podpis": "pies",
-      "poczatkowo": false,
-      "x": 68,
-      "y": 66.1,
-      "szer": 9
+      "dotykalny": true,
+      "x": 69.1,
+      "y": 80.4,
+      "szer": 15,
+      "odglos": "kot"
     },
     "pies-na-tarasie-miejsce": {
       "scena": "taras-przy-latarni",
       "obraz": "/przedmioty/pies-na-tarasie.png",
       "podpis": "pies",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 67,
-      "y": 80.1,
-      "szer": 11
+      "dotykalny": true,
+      "x": 33.5,
+      "y": 78.1,
+      "szer": 11,
+      "odglos": "pies"
     },
     "ptak-na-tarasie": {
       "scena": "taras-przy-latarni",
       "obraz": "/przedmioty/ptak-na-tarasie.png",
       "podpis": "ptak",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 71,
       "y": 45.3,
       "szer": 11,
-      "z": 20
+      "z": 20,
+      "odglos": "ptak"
     },
     "ptak-na-tarasie-miejsce": {
       "scena": "taras-przy-latarni",
       "obraz": "/przedmioty/ptak-na-tarasie.png",
       "podpis": "ptak",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 50,
       "y": 44.8,
       "szer": 12,
-      "z": 20
+      "z": 20,
+      "odglos": "ptak"
     },
     "pudelko-przyjaciol-otwarte": {
       "scena": "taras-przy-latarni",
       "obraz": "/przedmioty/pudelko-przyjaciol-otwarte.png",
       "podpis": "otwarte pudełko",
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 50,
       "y": 82,
-      "szer": 18
+      "szer": 18,
+      "odglos": "grzechotka"
     }
   },
   "frazy": {
@@ -107,7 +99,13 @@
       [
         {
           "jez": "pl",
-          "tekst": "Brawo!"
+          "tekst": "Hurra!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Usłyszeli cię!"
         }
       ],
       [
@@ -119,13 +117,7 @@
       [
         {
           "jez": "pl",
-          "tekst": "Świetnie!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Ładnie powiedziane!"
         }
       ]
     ],
@@ -150,36 +142,31 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "taras-przy-latarni",
       "postac": "pip",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Cześć, tu Pip! Mam tu niespodziankę. Zawołajmy przyjaciół! Otworzymy ją, kiedy wszyscy będą na tarasie."
+          "tekst": "Mumbo, patrz, paczka! Ciekawe, dla kogo."
         }
-      ],
-      "poza": "wave"
+      ]
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "taras-przy-latarni",
-      "postac": "pip",
+      "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż prezent z kokardą!"
+          "tekst": "Może dla mnie? Dotknij pudełka, posłuchamy, co jest w środku."
         }
       ],
       "cel": "pudelko-przyjaciol",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, prezent!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Pamiętasz słowo"
+          "tekst": "Grzechocze! Prezent to"
         },
         {
           "jez": "en",
@@ -187,7 +174,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedzmy razem:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -197,31 +184,45 @@
       "efekt": "podskok"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "taras-przy-latarni",
-      "postac": "mumbo",
+      "postac": "pip",
       "ustaw": {
         "pokaz": [
-          "kot-na-tarasie"
+          "kot-na-tarasie-miejsce",
+          "pies-na-tarasie-miejsce"
         ],
         "ukryj": [],
         "swieci": []
       },
+      "odglos": [
+        "kot",
+        "pies"
+      ],
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Od razu znaleźli się chętni. I to dwaj naraz!"
+        }
+      ],
+      "poza": "surprised"
+    },
+    {
+      "scena": "taras-przy-latarni",
+      "postac": "mumbo",
+      "odglos": "kot",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Miau! Słyszysz? Pokaż kota."
+          "tekst": "Posłuchaj, kto mówi, że to jego paczka. Dotknij go."
         }
       ],
-      "cel": "kot-na-tarasie",
+      "cel": "kot-na-tarasie-miejsce",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Super! To kot."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Kot,"
         },
         {
           "jez": "en",
@@ -229,42 +230,31 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Usiadł przy pudełku i czeka. Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "cat!"
         }
       ],
-      "efektOdDotyku": "przenosi",
-      "dokad": "kot-na-tarasie-miejsce"
+      "efekt": "podskok"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "taras-przy-latarni",
       "postac": "pip",
-      "ustaw": {
-        "pokaz": [
-          "pies-na-tarasie"
-        ],
-        "ukryj": [],
-        "swieci": []
-      },
+      "odglos": "pies",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Hau! Ktoś już merda ogonem. Pokaż psa!"
+          "tekst": "A kto woła, że wcale nie, bo jego?"
         }
       ],
-      "cel": "pies-na-tarasie",
+      "cel": "pies-na-tarasie-miejsce",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Świetnie! To pies."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Pies,"
         },
         {
           "jez": "en",
@@ -272,18 +262,16 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Tak merda, ogonem że aż wieje! Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "dog!"
         }
       ],
-      "efektOdDotyku": "przenosi",
-      "dokad": "pies-na-tarasie-miejsce"
+      "efekt": "podskok"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "taras-przy-latarni",
       "postac": "mumbo",
       "ustaw": {
@@ -293,21 +281,19 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "ptak",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Ćwir, ćwir! Kto przysiadł na poręczy? Pokaż ptaka!"
+          "tekst": "No pięknie, leci trzeci chętny! Kto to?"
         }
       ],
       "cel": "ptak-na-tarasie",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Hurra! To ptak."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Ptak,"
         },
         {
           "jez": "en",
@@ -315,54 +301,31 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "On też słyszał, że grzechocze. Powtórz:"
         },
         {
           "jez": "en",
           "tekst": "bird!"
         }
       ],
-      "efektOdDotyku": "przenosi",
+      "efektOdDotyku": "frunie",
       "dokad": "ptak-na-tarasie-miejsce"
     },
     {
-      "typ": "powiedz",
       "scena": "taras-przy-latarni",
       "postac": "pip",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Są wszyscy! Powiedzmy im „To dla was!”."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku:"
-        },
-        {
-          "jez": "en",
-          "tekst": "For you!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powtórz ze mną:"
-        },
-        {
-          "jez": "en",
-          "tekst": "For you!"
-        }
-      ]
-    },
-    {
       "typ": "kwestia",
-      "scena": "taras-przy-latarni",
-      "postac": "mumbo",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "O, trzy piłeczki! Mogą się bawić razem."
+          "tekst": "Trzech gości i jedna paczka. Oj, będzie kłótnia! Chyba że otworzymy i policzymy."
         }
       ],
-      "poza": "celebrate",
+      "poza": "surprised"
+    },
+    {
+      "scena": "taras-przy-latarni",
+      "postac": "mumbo",
       "ustaw": {
         "pokaz": [
           "pudelko-przyjaciol-otwarte"
@@ -371,7 +334,58 @@
           "pudelko-przyjaciol"
         ],
         "swieci": []
-      }
+      },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Raz, dwa, trzy piłki! Dotknij pudełka, rozdajemy."
+        }
+      ],
+      "cel": "pudelko-przyjaciol-otwarte",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Dla każdego po jednej, i po kłótni! Pamiętasz, jak jest prezent?"
+        },
+        {
+          "jez": "en",
+          "tekst": "Gift!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "scena": "taras-przy-latarni",
+      "postac": "pip",
+      "typ": "powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Powiedzmy im: to dla was! Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "For you!"
+        }
+      ]
+    },
+    {
+      "scena": "taras-przy-latarni",
+      "postac": "mumbo",
+      "odglos": [
+        "pies",
+        "kot",
+        "ptak"
+      ],
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "A ja poproszę kokardę. Będzie mi pasowała do chustki!"
+        }
+      ],
+      "poza": "celebrate"
     }
   ]
 }

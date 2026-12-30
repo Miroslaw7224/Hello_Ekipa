@@ -4,6 +4,7 @@ import { tekstMowy, type Misja, type Pozycje } from "@/contexts/bc_missions/sche
 import { Dzwiek } from "@/lib/audio/dzwiek";
 import { planDla } from "@/lib/ruchy/dobierzRuchy";
 import ruchy from "@/content/ruchy.json";
+import ruchyRobocze from "@/content/ruchy-robocze.json";
 import { zWersja } from "@/lib/wersja";
 import { PanelMikrofonu } from "./PanelMikrofonu";
 import { Scena } from "./Scena";
@@ -237,14 +238,14 @@ export function MisjaApp({
   }, [faza, stan.koniec, misja.id, zapisz]);
 
   /** Io jednego biegu bajki; po skoku lub wyjściu do menu stary bieg staje się „nieaktualny” i niczego już nie zmienia. */
-  const zbudujIo = (d: Dzwiek, moj: number): Io => {
+  const zbudujIo = (d: Dzwiek, moj: number, bajka: Misja): Io => {
     const aktualny = () => moj === bieg.current;
     return {
       mow: async (postac, mowa) => {
         if (!aktualny()) return;
         setStan((s) => ({ ...s, mowi: postac }));
         await d.mow(postac, mowa, (seg, startMs) => {
-          if (aktualny()) setStan((s) => ({ ...s, ruchy: { n: (s.ruchy?.n ?? 0) + 1, plan: planDla(ruchy, seg.rola, seg.jez, seg.tekst), startMs } }));
+          if (aktualny()) setStan((s) => ({ ...s, ruchy: { n: (s.ruchy?.n ?? 0) + 1, plan: planDla(bajka.glosy === "robocze" ? ruchyRobocze : ruchy, seg.rola, seg.jez, seg.tekst), startMs } }));
         });
         if (aktualny()) setStan((s) => ({ ...s, mowi: null }));
       },
@@ -269,6 +270,7 @@ export function MisjaApp({
           };
         }),
       dzwiek: (nazwa) => d.efekt(nazwa),
+      odglos: (nazwa) => (aktualny() ? d.odglos(nazwa) : Promise.resolve()),
       sluchaj: (ms) => d.sluchaj(ms),
       mikrofon: () => d.mikrofonDziala,
       pauza: (ms) => new Promise((r) => setTimeout(r, szybko ? ms / 10 : ms)),
@@ -287,12 +289,13 @@ export function MisjaApp({
     const d = dz();
     d.robocze = wybrana.glosy === "robocze";
     const mikrofon = d.start();
+    d.przygotujOdglosy([...Object.values(wybrana.przedmioty), ...wybrana.kroki].flatMap((x) => x.odglos ?? []));
     const moj = ++bieg.current;
     setMisja(wybrana);
     setStan(stanOdKroku(wybrana, 0));
     setKrok(0);
     setFaza("gra");
-    const io = zbudujIo(d, moj);
+    const io = zbudujIo(d, moj, wybrana); // nie `misja`: stan z setMisja jest tu jeszcze stary
     void Promise.race([
       mikrofon,
       new Promise((r) => setTimeout(r, 20000)),
@@ -330,7 +333,7 @@ export function MisjaApp({
     const moj = bieg.current;
     setStan(stanOdKroku(misja, i));
     setKrok(i);
-    void uruchomMisje(misja, zbudujIo(dz(), moj), i);
+    void uruchomMisje(misja, zbudujIo(dz(), moj, misja), i);
   };
 
   const naPrzedmiot = (id: string) => {

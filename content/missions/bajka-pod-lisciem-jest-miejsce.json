@@ -25,64 +25,76 @@
       "scena": "miedza-przy-polu",
       "obraz": "/przedmioty/pszczola-spod-pola.png",
       "podpis": "pszczoła",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 34,
       "y": 28,
       "szer": 14,
-      "z": 60
+      "z": 60,
+      "odglos": "pszczola"
     },
     "pszczola-spod-pola-miejsce": {
       "scena": "miedza-przy-polu",
       "obraz": "/przedmioty/pszczola-spod-pola.png",
       "podpis": "pszczoła",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 42,
       "y": 57,
       "szer": 11,
-      "z": 60
+      "z": 60,
+      "odglos": "pszczola"
     },
     "motyl-spod-pola": {
       "scena": "miedza-przy-polu",
       "obraz": "/przedmioty/motyl-spod-pola.png",
       "podpis": "motyl",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 86,
       "y": 40,
       "szer": 17,
-      "z": 60
+      "z": 60,
+      "odglos": "motyl"
     },
     "motyl-spod-pola-miejsce": {
       "scena": "miedza-przy-polu",
       "obraz": "/przedmioty/motyl-spod-pola.png",
       "podpis": "motyl",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 70,
       "y": 75,
       "szer": 14,
-      "z": 60
+      "z": 60,
+      "odglos": "motyl"
     },
     "mrowka-spod-pola": {
       "scena": "miedza-przy-polu",
       "obraz": "/przedmioty/mrowka-spod-pola.png",
       "podpis": "mrówka",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 76,
       "y": 88,
       "szer": 11,
-      "z": 90
+      "z": 90,
+      "odglos": "szelest"
     },
     "mrowka-spod-pola-miejsce": {
       "scena": "miedza-przy-polu",
       "obraz": "/przedmioty/mrowka-spod-pola.png",
       "podpis": "mrówka",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 43.5,
       "y": 85,
       "szer": 9.5,
-      "z": 86
+      "z": 86,
+      "odglos": "szelest"
     },
     "promienie-nad-polem": {
       "scena": "miedza-przy-polu",
@@ -101,7 +113,13 @@
       [
         {
           "jez": "pl",
-          "tekst": "Brawo!"
+          "tekst": "Ślicznie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Tak jest!"
         }
       ],
       [
@@ -113,13 +131,7 @@
       [
         {
           "jez": "pl",
-          "tekst": "Świetnie!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Brawo!"
         }
       ]
     ],
@@ -147,13 +159,13 @@
       "typ": "kwestia",
       "scena": "miedza-przy-polu",
       "postac": "mumbo",
+      "odglos": "deszcz",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Hej, tu Mumbo! Kap! Prosto w nos. Patrz, pod liśćmi jest sucho. Schowamy tam owady?"
+          "tekst": "Kap, kap, kap! Deszcz leje mi się prosto do oczu i nic nie widzę. Musisz mi pomóc!"
         }
-      ],
-      "poza": "wave"
+      ]
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -162,18 +174,14 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż żółty kwiat. Ten z wielkimi płatkami!"
+          "tekst": "Czy to żółty parasol? Dotknij i sprawdź."
         }
       ],
       "cel": "zolty-slonecznik",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Żółty jak słońce!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Pamiętasz słowo"
+          "tekst": "Aha, słonecznik! Ale żółty się zgadza, po angielsku"
         },
         {
           "jez": "en",
@@ -201,21 +209,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "pszczola",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Bzz! Pokaż pszczołę w paski."
+          "tekst": "Coś mi bzyczy koło ucha. Latająca skarpetka w paski? Dotknij jej!"
         }
       ],
       "cel": "pszczola-spod-pola",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Jest pszczoła!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Pszczoła,"
         },
         {
           "jez": "en",
@@ -223,14 +228,14 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Żadna skarpetka. Siedzi już sucho pod listkiem. Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "bee!"
         }
       ],
-      "efektOdDotyku": "przenosi",
+      "efektOdDotyku": "frunie",
       "dokad": "pszczola-spod-pola-miejsce"
     },
     {
@@ -247,18 +252,14 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Patrz, jakie ma kolorowe skrzydła. Pokaż motyla!"
+          "tekst": "O, jaki piękny kwiatek! Tylko czemu on macha płatkami? Dotknij go."
         }
       ],
       "cel": "motyl-spod-pola",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To motyl. Znalazł suchy listek!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "To motyl,"
         },
         {
           "jez": "en",
@@ -266,14 +267,14 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Bardzo pana motyla przepraszam. Powiedz leciutko:"
         },
         {
           "jez": "en",
           "tekst": "butterfly!"
         }
       ],
-      "efektOdDotyku": "przenosi",
+      "efektOdDotyku": "frunie",
       "dokad": "motyl-spod-pola-miejsce"
     },
     {
@@ -290,18 +291,15 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "A kto idzie piechotą? Pokaż mrówkę przy łodydze."
+          "tekst": "Rodzynek! Mniam! Hola, ten rodzynek ma nogi. Dotknij go, zanim ucieknie!"
         }
       ],
+      "poza": "surprised",
       "cel": "mrowka-spod-pola",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To mrówka. Jest miejsce i dla niej!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Mrówka,"
         },
         {
           "jez": "en",
@@ -309,7 +307,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Dobrze, że jej nie zjadłem. Króciutkie słowo:"
         },
         {
           "jez": "en",
@@ -323,20 +321,47 @@
       "typ": "powiedz",
       "scena": "miedza-przy-polu",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "promienie-nad-polem"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Chmury robią się coraz jaśniejsze. Pomachajmy do słońca!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powiedz ze mną:"
+          "tekst": "Przestało kapać i robi się jasno. Witaj, słońce! Po angielsku:"
         },
         {
           "jez": "en",
           "tekst": "Hello, sun!"
         }
-      ]
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "miedza-przy-polu",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Nareszcie coś widzę! To gdzie jest ten mój rodzynek?"
+        }
+      ],
+      "cel": "mrowka-spod-pola-miejsce",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Cześć, mrówko! Już cię z niczym nie pomylę."
+        },
+        {
+          "jez": "en",
+          "tekst": "Ant!"
+        }
+      ],
+      "efekt": "podskok"
     },
     {
       "typ": "kwestia",
@@ -345,17 +370,10 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Pod liśćmi było sucho! Tylko mi jeszcze kapie z nosa."
+          "tekst": "Wszyscy wyschli, tylko ja nie. Odsuńcie się, bo zaraz się otrzepię!"
         }
       ],
-      "poza": "celebrate",
-      "ustaw": {
-        "pokaz": [
-          "promienie-nad-polem"
-        ],
-        "ukryj": [],
-        "swieci": []
-      }
+      "poza": "celebrate"
     }
   ]
 }

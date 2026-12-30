@@ -21,3 +21,8 @@ export function sciezkaGlosuZRoli(rola: string, tekst: string, jez: Jezyk = "en"
 export function sciezkaGlosuRoboczego(rola: string, tekst: string, jez: Jezyk = "en"): string {
   return sciezkaGlosuZRoli(rola, tekst, jez).replace("/glosy/", "/glosy-robocze/");
 }
+
+/** Odgłos (zwierzę, dzwonek, wiatr): wspólny dla wszystkich bajek. */
+export function sciezkaOdglosu(nazwa: string): string {
+  return `/odglosy/${nazwa}.mp3`;
+}

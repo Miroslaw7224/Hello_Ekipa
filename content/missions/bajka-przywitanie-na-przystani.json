@@ -39,59 +39,71 @@
       "scena": "przystan-na-rzece",
       "obraz": "/przedmioty/wydra-przystan.png",
       "podpis": "wydra",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 20,
       "y": 85.9,
-      "szer": 15
+      "szer": 15,
+      "odglos": "wydra"
     },
     "wydra-przystan-miejsce": {
       "scena": "przystan-na-rzece",
       "obraz": "/przedmioty/wydra-przystan.png",
       "podpis": "wydra",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 37.3,
       "y": 70.9,
       "szer": 15,
-      "z": 77
+      "z": 77,
+      "odglos": "wydra"
     },
     "bobr-przystan": {
       "scena": "przystan-na-rzece",
       "obraz": "/przedmioty/bobr-przystan.png",
       "podpis": "bóbr",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 46,
       "y": 39.6,
-      "szer": 10
+      "szer": 10,
+      "odglos": "bobr"
     },
     "bobr-przystan-miejsce": {
       "scena": "przystan-na-rzece",
       "obraz": "/przedmioty/bobr-przystan.png",
       "podpis": "bóbr",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 53,
       "y": 55.5,
-      "szer": 13
+      "szer": 13,
+      "odglos": "bobr"
     },
     "labedz-przystan": {
       "scena": "przystan-na-rzece",
       "obraz": "/przedmioty/labedz-przystan.png",
       "podpis": "łabędź",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 66,
       "y": 47,
-      "szer": 11
+      "szer": 11,
+      "odglos": "labedz"
     },
     "labedz-przystan-miejsce": {
       "scena": "przystan-na-rzece",
       "obraz": "/przedmioty/labedz-przystan.png",
       "podpis": "łabędź",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 84,
       "y": 64.8,
-      "szer": 20
+      "szer": 20,
+      "odglos": "labedz"
     },
     "final-przystan-na-rzece": {
       "scena": "przystan-na-rzece",
@@ -103,6 +115,17 @@
       "y": 55.2,
       "szer": 20,
       "z": 60
+    },
+    "lodka-bujnieta": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/lodka-przystan-rzeka.png",
+      "podpis": "lodka przystan rzeka",
+      "poczatkowo": false,
+      "x": 62,
+      "y": 76,
+      "szer": 26,
+      "z": 70,
+      "dotykalny": true
     }
   },
   "frazy": {
@@ -116,19 +139,19 @@
       [
         {
           "jez": "pl",
-          "tekst": "Super!"
+          "tekst": "Ahoj, świetnie!"
         }
       ],
       [
         {
           "jez": "pl",
-          "tekst": "Świetnie!"
+          "tekst": "Znakomicie!"
         }
       ],
       [
         {
           "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Aż echo poszło!"
         }
       ]
     ],
@@ -153,36 +176,54 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
-      "scena": "przystan-na-rzece",
-      "postac": "pip",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "Dopłynęliśmy! Ale tu cicho. Kto przywita nas na przystani? Rozejrzyjmy się."
-        }
-      ],
-      "poza": "wave"
-    },
-    {
-      "typ": "znajdz_i_powiedz",
+      "typ": "powiedz",
       "scena": "przystan-na-rzece",
       "postac": "pip",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż łódkę, którą przypłynęliśmy."
+          "tekst": "Dopłynęliśmy! Zawołajmy: cześć wam! Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Hello there!"
         }
       ],
-      "cel": "lodka-przystan-rzeka",
+      "poza": "wave"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "przystan-na-rzece",
+      "postac": "mumbo",
+      "odglos": "ryba",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cisza, nikogo nie widać. To czemu nasza łódka sama się rusza?"
+        }
+      ],
+      "poza": "surprised",
+      "ruch": {
+        "nazwa": "przenosi",
+        "cel": "lodka-przystan-rzeka",
+        "dokad": "lodka-bujnieta"
+      }
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "przystan-na-rzece",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Dotknij łódki, może ktoś się w niej schował."
+        }
+      ],
+      "cel": "lodka-bujnieta",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, łódka!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku"
+          "tekst": "Pusta! Łódka to"
         },
         {
           "jez": "en",
@@ -197,12 +238,13 @@
           "tekst": "boat!"
         }
       ],
-      "efekt": "podskok"
+      "efektOdDotyku": "przenosi",
+      "dokad": "lodka-przystan-rzeka"
     },
     {
       "typ": "znajdz_i_powiedz",
       "scena": "przystan-na-rzece",
-      "postac": "mumbo",
+      "postac": "pip",
       "ustaw": {
         "pokaz": [
           "wydra-przystan"
@@ -210,21 +252,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "wydra",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Coś wychyliło łebek obok łódki. Pokaż wydrę."
+          "tekst": "Słyszysz ten chichot? Kto się z nas śmieje?"
         }
       ],
       "cel": "wydra-przystan",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To wydra! Dzień dobry, wydro!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Wydra,"
         },
         {
           "jez": "en",
@@ -232,7 +271,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "To ona bujała naszą łódką! Powiedz:"
         },
         {
           "jez": "en",
@@ -245,7 +284,7 @@
     {
       "typ": "znajdz_i_powiedz",
       "scena": "przystan-na-rzece",
-      "postac": "pip",
+      "postac": "mumbo",
       "ustaw": {
         "pokaz": [
           "bobr-przystan"
@@ -253,21 +292,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "bobr",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż bobra z szerokim ogonem."
+          "tekst": "Plask! Ktoś mnie ochlapał. Kto ma ogon jak wiosło?"
         }
       ],
       "cel": "bobr-przystan",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, bóbr. Ogon wygląda jak wiosło!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Bóbr,"
         },
         {
           "jez": "en",
@@ -275,7 +311,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Przeprasza i już nie będzie chlapał. No, prawie. Powiedz:"
         },
         {
           "jez": "en",
@@ -288,7 +324,7 @@
     {
       "typ": "znajdz_i_powiedz",
       "scena": "przystan-na-rzece",
-      "postac": "mumbo",
+      "postac": "pip",
       "ustaw": {
         "pokaz": [
           "labedz-przystan"
@@ -296,21 +332,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "labedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "A kto płynie z tak długą szyją? Pokaż łabędzia."
+          "tekst": "A kto przypłynął sprawdzić, skąd ten hałas? Ma bardzo długą szyję."
         }
       ],
       "cel": "labedz-przystan",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Jest łabędź!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Łabędź,"
         },
         {
           "jez": "en",
@@ -318,7 +351,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Udaje poważnego, ale chyba się uśmiecha. Powiedz elegancko:"
         },
         {
           "jez": "en",
@@ -329,42 +362,86 @@
       "dokad": "labedz-przystan-miejsce"
     },
     {
-      "typ": "powiedz",
+      "typ": "kwestia",
+      "scena": "przystan-na-rzece",
+      "postac": "mumbo",
+      "odglos": "ryba",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Ej, łódka znowu odpływa! Tym razem złapiemy żartownisia."
+        }
+      ],
+      "poza": "surprised",
+      "ruch": {
+        "nazwa": "przenosi",
+        "cel": "lodka-przystan-rzeka",
+        "dokad": "lodka-bujnieta"
+      }
+    },
+    {
+      "typ": "znajdz_i_powiedz",
       "scena": "przystan-na-rzece",
       "postac": "pip",
+      "odglos": "wydra",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Przywitajmy się po angielsku."
-        },
+          "tekst": "Posłuchaj uważnie. Kto to zrobił?"
+        }
+      ],
+      "cel": "wydra-przystan-miejsce",
+      "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Razem:"
+          "tekst": "Znowu ona! Mówi, że gości trzeba rozbujać. Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "otter!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "przystan-na-rzece",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "To przywitajmy się jeszcze raz, już ze wszystkimi. Cześć wam! Po angielsku:"
         },
         {
           "jez": "en",
           "tekst": "Hello there!"
         }
-      ]
+      ],
+      "poza": "wave"
     },
     {
       "typ": "kwestia",
       "scena": "przystan-na-rzece",
-      "postac": "mumbo",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "No proszę, cała ekipa z przystani! Możemy tu wrócić jutro?"
-        }
-      ],
-      "poza": "celebrate",
+      "postac": "pip",
       "ustaw": {
         "pokaz": [
           "final-przystan-na-rzece"
         ],
         "ukryj": [],
         "swieci": []
-      }
+      },
+      "odglos": [
+        "wydra",
+        "labedz",
+        "bobr"
+      ],
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Teraz odpowiedzieli wszyscy! Zostajemy tu na cały dzień."
+        }
+      ],
+      "poza": "celebrate"
     }
   ]
 }

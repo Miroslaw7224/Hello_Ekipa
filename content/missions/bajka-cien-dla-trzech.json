@@ -25,58 +25,70 @@
       "scena": "wiata-przy-pastwisku",
       "obraz": "/przedmioty/osiol-wiata.png",
       "podpis": "osioł",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 68,
       "y": 62.4,
-      "szer": 9
+      "szer": 9,
+      "odglos": "osiol"
     },
     "osiol-wiata-miejsce": {
       "scena": "wiata-przy-pastwisku",
       "obraz": "/przedmioty/osiol-wiata.png",
       "podpis": "osioł",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 39,
       "y": 74.2,
-      "szer": 13
+      "szer": 13,
+      "odglos": "osiol"
     },
     "jagnie-wiata": {
       "scena": "wiata-przy-pastwisku",
       "obraz": "/przedmioty/jagnie-wiata.png",
       "podpis": "jagnię",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 68,
       "y": 64.4,
-      "szer": 11
+      "szer": 11,
+      "odglos": "jagnie"
     },
     "jagnie-wiata-miejsce": {
       "scena": "wiata-przy-pastwisku",
       "obraz": "/przedmioty/jagnie-wiata.png",
       "podpis": "jagnię",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 55.5,
       "y": 77.7,
-      "szer": 15
+      "szer": 15,
+      "odglos": "jagnie"
     },
     "ciele-wiata": {
       "scena": "wiata-przy-pastwisku",
       "obraz": "/przedmioty/ciele-wiata.png",
       "podpis": "cielę",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 68,
       "y": 64,
-      "szer": 13
+      "szer": 13,
+      "odglos": "ciele"
     },
     "ciele-wiata-miejsce": {
       "scena": "wiata-przy-pastwisku",
       "obraz": "/przedmioty/ciele-wiata.png",
       "podpis": "cielę",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 75,
       "y": 76.9,
-      "szer": 18
+      "szer": 18,
+      "odglos": "ciele"
     },
     "final-wiata-przy-pastwisku": {
       "scena": "wiata-przy-pastwisku",
@@ -88,6 +100,18 @@
       "y": 50,
       "szer": 76,
       "z": 3
+    },
+    "osiol-na-sloncu": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/osiol-wiata.png",
+      "podpis": "osioł",
+      "spokojny": true,
+      "poczatkowo": false,
+      "x": 94,
+      "y": 80,
+      "szer": 11,
+      "odglos": "osiol",
+      "dotykalny": true
     }
   },
   "frazy": {
@@ -101,19 +125,19 @@
       [
         {
           "jez": "pl",
-          "tekst": "Super!"
+          "tekst": "No i pięknie!"
         }
       ],
       [
         {
           "jez": "pl",
-          "tekst": "Świetnie!"
+          "tekst": "Ale donośnie!"
         }
       ],
       [
         {
           "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Tak jest!"
         }
       ]
     ],
@@ -144,10 +168,9 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Uff, gorąco! Rozwiniemy niebieski daszek? Zawołajmy zwierzaki. Pod spodem zmieszczą się aż trzy."
+          "tekst": "Uff, ale grzeje! Nawet nos mam gorący. Potrzebny nam cień, i to szybko."
         }
-      ],
-      "poza": "wave"
+      ]
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -156,29 +179,30 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż zwinięty niebieski daszek."
+          "tekst": "Na górze wisi zwinięty daszek. Dotknij go, to się rozwinie."
         }
       ],
       "cel": "niebieska-plandeka-pastwisko",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Niebieska jak niebo."
+          "tekst": "Mamy dach! Niebieski, po angielsku"
         },
         {
           "jez": "en",
-          "tekst": "Blue"
+          "tekst": "blue"
         },
         {
           "jez": "pl",
-          "tekst": "Powiesz ze mną?"
+          "tekst": "Powiedz głośno:"
         },
         {
           "jez": "en",
-          "tekst": "Blue!"
+          "tekst": "blue!"
         }
       ],
-      "efekt": "podskok"
+      "efektOdDotyku": "przenosi",
+      "dokad": "final-wiata-przy-pastwisku"
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -191,21 +215,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "osiol",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "I-aa! O, osioł. Pokaż te długie uszy."
+          "tekst": "Posłuchaj, kto pierwszy chce do cienia. Dotknij go."
         }
       ],
       "cel": "osiol-wiata",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, osioł!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Osioł,"
         },
         {
           "jez": "en",
@@ -213,7 +234,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Rozłożył się na samym środku, jak na kanapie. Powiedz:"
         },
         {
           "jez": "en",
@@ -234,21 +255,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "jagnie",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Mała owieczka też szuka cienia. Pokaż jagnię."
+          "tekst": "A czyj to cieniutki głosik? Komuś małemu gorąco w kopytka."
         }
       ],
       "cel": "jagnie-wiata",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Jest jagnię. Tuż obok będzie mu wygodnie."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Jagnię, czyli"
         },
         {
           "jez": "en",
@@ -256,7 +274,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Wcisnęło się osłu pod samą brodę. Teraz ty:"
         },
         {
           "jez": "en",
@@ -265,6 +283,23 @@
       ],
       "efektOdDotyku": "przenosi",
       "dokad": "jagnie-wiata-miejsce"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "ruch": {
+        "nazwa": "przenosi",
+        "cel": "osiol-wiata-miejsce",
+        "dokad": "osiol-na-sloncu"
+      },
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Osiołku, przesuń się troszeczkę. Ej, miało być troszeczkę! Wyszedł na samo słońce!"
+        }
+      ],
+      "poza": "surprised"
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -277,21 +312,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "ciele",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Muu! To cielę. Posłuchaj, jak muczy! Pokaż je."
+          "tekst": "Zrobiło się miejsce. Kto tak się po nie spieszy?"
         }
       ],
       "cel": "ciele-wiata",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, cielę!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Cielę, po angielsku"
         },
         {
           "jez": "en",
@@ -299,7 +331,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Kładzie się grzecznie z boku. Powtórz za mną:"
         },
         {
           "jez": "en",
@@ -310,17 +342,37 @@
       "dokad": "ciele-wiata-miejsce"
     },
     {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "A kto się uparł i dalej stoi na słońcu? Dotknij go, to wróci."
+        }
+      ],
+      "cel": "osiol-na-sloncu",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Idzie, idzie, tylko powolutku. Zawołaj go jeszcze raz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "donkey!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "osiol-wiata-miejsce"
+    },
+    {
       "typ": "powiedz",
       "scena": "wiata-przy-pastwisku",
       "postac": "mumbo",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Każdy ma miejsce. Gotowe?"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Zawołajmy po angielsku:"
+          "tekst": "Trzy nosy i sześć uszu w cieniu. Wszystko gotowe! Po angielsku:"
         },
         {
           "jez": "en",
@@ -335,19 +387,10 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "O, tu jest chłodniej! Został kawałek cienia na mój nos."
+          "tekst": "Zmieścili się wszyscy oprócz mnie. Nic nie szkodzi, opalę sobie brzuch!"
         }
       ],
-      "poza": "celebrate",
-      "ustaw": {
-        "pokaz": [
-          "final-wiata-przy-pastwisku"
-        ],
-        "ukryj": [
-          "niebieska-plandeka-pastwisko"
-        ],
-        "swieci": []
-      }
+      "poza": "celebrate"
     }
   ]
 }

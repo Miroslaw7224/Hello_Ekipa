@@ -4,78 +4,107 @@
   "glosy": "robocze",
   "sceny": {
     "zagroda-na-wyspie": {
-      "tlo": "/tla/zagroda-na-wyspie.jpg",
+      "tlo": "/tla/stajenka-nad-stawem.jpg",
       "postac": "pip",
       "postacX": 14,
       "postacWys": 60
     }
   },
   "przedmioty": {
+    "slupek-na-dzwonek": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/slupek-na-dzwonek.png",
+      "podpis": "słupek na dzwonek",
+      "poczatkowo": true,
+      "dotykalny": false,
+      "x": 58.6,
+      "y": 74.5,
+      "szer": 15.6,
+      "z": 85
+    },
     "dzwonek-zagrody": {
       "scena": "zagroda-na-wyspie",
       "obraz": "/przedmioty/dzwonek-zagrody.png",
       "podpis": "dzwonek zagrody",
+      "spokojny": true,
       "poczatkowo": true,
-      "x": 48,
-      "y": 80.8,
-      "szer": 13
+      "x": 56,
+      "y": 73.5,
+      "szer": 9.5,
+      "odglos": "dzwonek",
+      "z": 86
     },
     "kaczka-zagroda": {
       "scena": "zagroda-na-wyspie",
       "obraz": "/przedmioty/kaczka-zagroda.png",
       "podpis": "kaczka",
+      "spokojny": true,
       "poczatkowo": false,
-      "x": 78,
-      "y": 77.9,
-      "szer": 17
+      "x": 44,
+      "y": 78,
+      "szer": 17,
+      "odglos": "kaczka",
+      "z": 70
     },
     "kaczka-zagroda-miejsce": {
       "scena": "zagroda-na-wyspie",
-      "obraz": "/przedmioty/kaczka-zagroda.png",
+      "obraz": "/przedmioty/kaczka-zagroda-w-prawo.png",
       "podpis": "kaczka",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 41.5,
-      "y": 53.6,
-      "szer": 9
+      "dotykalny": true,
+      "x": 31.4,
+      "y": 54.8,
+      "szer": 7,
+      "odglos": "kaczka"
     },
     "krowa-zagroda": {
       "scena": "zagroda-na-wyspie",
       "obraz": "/przedmioty/krowa-zagroda.png",
       "podpis": "krowa",
+      "spokojny": true,
       "poczatkowo": false,
-      "x": 78,
-      "y": 77.7,
-      "szer": 24
+      "x": 77,
+      "y": 78,
+      "szer": 24,
+      "odglos": "krowa",
+      "z": 70
     },
     "krowa-zagroda-miejsce": {
       "scena": "zagroda-na-wyspie",
-      "obraz": "/przedmioty/krowa-zagroda.png",
+      "obraz": "/przedmioty/krowa-zagroda-w-prawo.png",
       "podpis": "krowa",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 52.5,
-      "y": 52.3,
-      "szer": 13
+      "dotykalny": true,
+      "x": 51.2,
+      "y": 54.4,
+      "szer": 15,
+      "odglos": "krowa"
     },
     "swinka-zagroda": {
       "scena": "zagroda-na-wyspie",
       "obraz": "/przedmioty/swinka-zagroda.png",
       "podpis": "świnka",
+      "spokojny": true,
       "poczatkowo": false,
-      "x": 78,
-      "y": 80.7,
-      "szer": 22
+      "x": 89,
+      "y": 78,
+      "szer": 22,
+      "odglos": "swinka",
+      "z": 70
     },
     "swinka-zagroda-miejsce": {
       "scena": "zagroda-na-wyspie",
-      "obraz": "/przedmioty/swinka-zagroda.png",
+      "obraz": "/przedmioty/swinka-zagroda-w-prawo.png",
       "podpis": "świnka",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 63.5,
-      "y": 55.1,
-      "szer": 10.5
+      "dotykalny": true,
+      "x": 80.2,
+      "y": 59.1,
+      "szer": 12,
+      "odglos": "swinka"
     },
     "swiatlo-zagrody": {
       "scena": "zagroda-na-wyspie",
@@ -83,14 +112,59 @@
       "podpis": "światło lampy",
       "poczatkowo": false,
       "dotykalny": false,
-      "x": 68.5,
-      "y": 40,
-      "szer": 40,
+      "x": 57.3,
+      "y": 32.7,
+      "szer": 30,
       "z": 84
+    },
+    "scianka-kaczki": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/scianka-kaczki.png",
+      "podpis": "ścianka kaczki",
+      "poczatkowo": true,
+      "dotykalny": false,
+      "x": 28.6,
+      "y": 57.9,
+      "szer": 12.5,
+      "z": 80
+    },
+    "scianka-krowy": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/scianka-krowy.png",
+      "podpis": "ścianka krowy",
+      "poczatkowo": true,
+      "dotykalny": false,
+      "x": 48.6,
+      "y": 58.7,
+      "szer": 18.646,
+      "z": 80
+    },
+    "scianka-swinki": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/scianka-swinki.png",
+      "podpis": "ścianka świnki",
+      "poczatkowo": true,
+      "dotykalny": false,
+      "x": 75.656,
+      "y": 59.991,
+      "szer": 11.533,
+      "z": 80
     }
   },
   "frazy": {
     "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Pięknie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Ślicznie!"
+        }
+      ],
       [
         {
           "jez": "pl",
@@ -100,19 +174,7 @@
       [
         {
           "jez": "pl",
-          "tekst": "Super!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Świetnie!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Od razu ciszej!"
         }
       ]
     ],
@@ -137,40 +199,39 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "zagroda-na-wyspie",
       "postac": "pip",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Cześć, tu Pip! Robi się ciemno, a w zagrodzie pusto. Zadzwońmy. Może zwierzaki nas usłyszą!"
+          "tekst": "Słońce już zaszło, a zagroda pusta! Ktoś tu zapomniał o spaniu."
         }
-      ],
-      "poza": "wave"
+      ]
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "zagroda-na-wyspie",
       "postac": "pip",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż dzwonek przy bramie!"
+          "tekst": "Dotknij dzwonka, usłyszą go aż za stawem."
         }
       ],
       "cel": "dzwonek-zagrody",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo, dzwonek! Pamiętasz, jak mówiliśmy?"
+          "tekst": "Dzwonek to"
         },
         {
           "jez": "en",
-          "tekst": "Bell!"
+          "tekst": "bell"
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz ze mną:"
+          "tekst": "Teraz zadzwoń swoim głosem:"
         },
         {
           "jez": "en",
@@ -180,7 +241,6 @@
       "efekt": "podskok"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "zagroda-na-wyspie",
       "postac": "pip",
       "ustaw": {
@@ -190,21 +250,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Kwa, kwa! Kto idzie od stawu? Pokaż kaczkę!"
+          "tekst": "Ktoś przybiegł prosto ze stawu. Kto to?"
         }
       ],
       "cel": "kaczka-zagroda",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Super! To kaczka."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Kaczka,"
         },
         {
           "jez": "en",
@@ -212,7 +269,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Nawet nie zdążyła się wytrzeć! Powiedz:"
         },
         {
           "jez": "en",
@@ -223,7 +280,6 @@
       "dokad": "kaczka-zagroda-miejsce"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "zagroda-na-wyspie",
       "postac": "pip",
       "ustaw": {
@@ -233,21 +289,20 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "krowa",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Muuu! O, idzie krowa w łaty. Pokaż ją!"
+          "tekst": "Rety, aż podskoczyłem! Kto ma taki donośny głos?"
         }
       ],
+      "poza": "surprised",
       "cel": "krowa-zagroda",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Świetnie! To krowa."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Krowa, czyli"
         },
         {
           "jez": "en",
@@ -255,7 +310,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Myślała, że dzwonię na śniadanie! Teraz ty:"
         },
         {
           "jez": "en",
@@ -266,7 +321,6 @@
       "dokad": "krowa-zagroda-miejsce"
     },
     {
-      "typ": "znajdz_i_powiedz",
       "scena": "zagroda-na-wyspie",
       "postac": "pip",
       "ustaw": {
@@ -276,21 +330,19 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "swinka",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "O, zakręcony ogonek! Pokaż świnkę!"
+          "tekst": "A kto tak chrumka i ma zakręcony ogonek?"
         }
       ],
       "cel": "swinka-zagroda",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Hurra! To świnka."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Świnka, po angielsku"
         },
         {
           "jez": "en",
@@ -298,7 +350,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Ziewa jeszcze szerzej niż ja. Powtórz:"
         },
         {
           "jez": "en",
@@ -309,17 +361,13 @@
       "dokad": "swinka-zagroda-miejsce"
     },
     {
-      "typ": "powiedz",
       "scena": "zagroda-na-wyspie",
       "postac": "pip",
+      "typ": "powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Są wszyscy! Powiedzmy im dobranoc po angielsku."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Razem:"
+          "tekst": "Wszyscy w środku. Powiedzmy im szeptem: dobranoc! Po angielsku:"
         },
         {
           "jez": "en",
@@ -328,23 +376,83 @@
       ]
     },
     {
-      "typ": "kwestia",
       "scena": "zagroda-na-wyspie",
       "postac": "pip",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "Patrz, lampka się zapaliła. Już można spać!"
-        }
-      ],
-      "poza": "celebrate",
       "ustaw": {
         "pokaz": [
           "swiatlo-zagrody"
         ],
         "ukryj": [],
         "swieci": []
-      }
+      },
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Lampka świeci i nareszcie jest cicho. Chociaż zaraz, zaraz."
+        }
+      ]
+    },
+    {
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "odglos": "kaczka",
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Ktoś nie śpi! Posłuchaj, kto to, i dotknij."
+        }
+      ],
+      "cel": "kaczka-zagroda-miejsce",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Ona chce jeszcze jedną bajkę! Pogłaskaj ją wtedy uśnie:"
+        },
+        {
+          "jez": "en",
+          "tekst": "duck!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "odglos": "krowa",
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "No nie, teraz obudził się ktoś inny! Kto?"
+        }
+      ],
+      "cel": "krowa-zagroda-miejsce",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Ziewnęła tak, że aż mnie zdmuchnęło. Ostatni raz, szeptem:"
+        },
+        {
+          "jez": "en",
+          "tekst": "cow!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "odglos": "chrapanie",
+      "typ": "kwestia",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Ciii. Teraz naprawdę śpią. To ja też idę pod kołdrę."
+        }
+      ],
+      "poza": "happy"
     }
   ]
 }

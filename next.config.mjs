@@ -40,6 +40,15 @@ const nextConfig = {
                 ]
           },
           {
+                "source": "/odglosy/:path*",
+                "headers": [
+                      {
+                            "key": "Cache-Control",
+                            "value": "public, max-age=31536000, immutable"
+                      }
+                ]
+          },
+          {
                 "source": "/przedmioty/:path*",
                 "headers": [
                       {

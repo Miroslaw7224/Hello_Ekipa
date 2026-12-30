@@ -25,58 +25,70 @@
       "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/ges-kiermasz.png",
       "podpis": "gęś",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 41,
       "y": 71.9,
-      "szer": 8
+      "szer": 8,
+      "odglos": "ges"
     },
     "ges-kiermasz-miejsce": {
       "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/ges-kiermasz.png",
       "podpis": "gęś",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 35,
       "y": 79.9,
-      "szer": 12
+      "szer": 12,
+      "odglos": "ges"
     },
     "kura-kiermasz": {
       "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/kura-kiermasz.png",
       "podpis": "kura",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 82,
       "y": 80.3,
-      "szer": 15
+      "szer": 15,
+      "odglos": "kura"
     },
     "kura-kiermasz-miejsce": {
       "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/kura-kiermasz.png",
       "podpis": "kura",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 52,
       "y": 82.3,
-      "szer": 15
+      "szer": 15,
+      "odglos": "kura"
     },
     "piskle-kiermasz": {
       "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/piskle-kiermasz.png",
       "podpis": "pisklę",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 82,
       "y": 75.7,
-      "szer": 9
+      "szer": 9,
+      "odglos": "piskle"
     },
     "piskle-kiermasz-miejsce": {
       "scena": "wiejski-wjazd-kurnik",
       "obraz": "/przedmioty/piskle-kiermasz.png",
       "podpis": "pisklę",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 67,
       "y": 83.2,
-      "szer": 9.5
+      "szer": 9.5,
+      "odglos": "piskle"
     },
     "final-wiejski-wjazd-kurnik": {
       "scena": "wiejski-wjazd-kurnik",
@@ -88,10 +100,35 @@
       "y": 52.6,
       "szer": 24,
       "z": 10
+    },
+    "piskle-w-furtce": {
+      "scena": "wiejski-wjazd-kurnik",
+      "obraz": "/przedmioty/piskle-kiermasz.png",
+      "podpis": "pisklę",
+      "spokojny": true,
+      "poczatkowo": false,
+      "x": 50.5,
+      "y": 66,
+      "szer": 8,
+      "odglos": "piskle",
+      "z": 88,
+      "dotykalny": true
     }
   },
   "frazy": {
     "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Od razu słychać!"
+        }
+      ],
       [
         {
           "jez": "pl",
@@ -101,19 +138,7 @@
       [
         {
           "jez": "pl",
-          "tekst": "Super!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Świetnie!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Rewelacja!"
         }
       ]
     ],
@@ -138,53 +163,6 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
-      "scena": "wiejski-wjazd-kurnik",
-      "postac": "pip",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "O, już czas na kiermasz! Słyszę gęganie, gdakanie i jakieś ciche pi, pi. Kto czeka przy furtce?"
-        }
-      ],
-      "poza": "wave"
-    },
-    {
-      "typ": "znajdz_i_powiedz",
-      "scena": "wiejski-wjazd-kurnik",
-      "postac": "pip",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż zieloną furtkę."
-        }
-      ],
-      "cel": "zielona-furtka-kiermasz",
-      "pochwala": [
-        {
-          "jez": "pl",
-          "tekst": "Tak, zielona!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku"
-        },
-        {
-          "jez": "en",
-          "tekst": "green"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powiedz:"
-        },
-        {
-          "jez": "en",
-          "tekst": "green!"
-        }
-      ],
-      "efekt": "podskok"
-    },
-    {
       "typ": "znajdz_i_powiedz",
       "scena": "wiejski-wjazd-kurnik",
       "postac": "pip",
@@ -195,21 +173,19 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "ges",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Gę, gę! Pokaż gęś z długą szyją."
+          "tekst": "Zabawa jeszcze się nie zaczęła, a przy furtce już awantura! Kto tak krzyczy?"
         }
       ],
+      "poza": "surprised",
       "cel": "ges-kiermasz",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To gęś. Ale głośno się wita!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Gęś,"
         },
         {
           "jez": "en",
@@ -217,7 +193,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Mówi, że była tu pierwsza. Powiedz jeszcze głośniej niż ona:"
         },
         {
           "jez": "en",
@@ -238,21 +214,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "kura",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Ko, ko! Pokaż kurę."
+          "tekst": "A kto się z nią kłóci?"
         }
       ],
       "cel": "kura-kiermasz",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "O, kura!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Kura,"
         },
         {
           "jez": "en",
@@ -260,7 +233,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Mówi, że nieprawda, bo ona! Krótko i głośno:"
         },
         {
           "jez": "en",
@@ -269,6 +242,21 @@
       ],
       "efektOdDotyku": "przenosi",
       "dokad": "kura-kiermasz-miejsce"
+    },
+    {
+      "typ": "kwestia",
+      "scena": "wiejski-wjazd-kurnik",
+      "postac": "pip",
+      "odglos": [
+        "ges",
+        "kura"
+      ],
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cisza, proszę! Przez was nic nie słychać. A ktoś tu jeszcze jest."
+        }
+      ]
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -281,21 +269,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "piskle",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Kto tak cichutko piszczy? Pokaż żółte pisklę."
+          "tekst": "Nadstaw ucha. Kto mówi najciszej ze wszystkich?"
         }
       ],
       "cel": "piskle-kiermasz",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To pisklę. Też ma miejsce w kolejce!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Pisklę,"
         },
         {
           "jez": "en",
@@ -303,7 +288,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Czeka od rana i ani razu nie krzyknęło. Powiedz cichutko:"
         },
         {
           "jez": "en",
@@ -314,17 +299,76 @@
       "dokad": "piskle-kiermasz-miejsce"
     },
     {
-      "typ": "powiedz",
+      "typ": "znajdz_i_powiedz",
       "scena": "wiejski-wjazd-kurnik",
       "postac": "pip",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Są wszyscy. Zaprośmy ich do środka."
+          "tekst": "Dotknij furtki, otwieramy!"
+        }
+      ],
+      "cel": "zielona-furtka-kiermasz",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Furtka jest zielona, a zielony to"
+        },
+        {
+          "jez": "en",
+          "tekst": "green"
         },
         {
           "jez": "pl",
-          "tekst": "Po angielsku:"
+          "tekst": "To nasze hasło. Podaj hasło:"
+        },
+        {
+          "jez": "en",
+          "tekst": "green!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wiejski-wjazd-kurnik",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kto wejdzie pierwszy? Ten, kto najładniej czekał. Pokaż go!"
+        }
+      ],
+      "cel": "piskle-kiermasz-miejsce",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Właśnie ono! Kura aż dziób otworzyła. Powiedz to dumnie:"
+        },
+        {
+          "jez": "en",
+          "tekst": "chick!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "wiejski-wjazd-kurnik",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "final-wiejski-wjazd-kurnik"
+        ],
+        "ukryj": [
+          "zielona-furtka-kiermasz"
+        ],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Zaprośmy je do środka. Proszę, wejdź! Po angielsku:"
         },
         {
           "jez": "en",
@@ -336,22 +380,19 @@
       "typ": "kwestia",
       "scena": "wiejski-wjazd-kurnik",
       "postac": "pip",
+      "odglos": "piskle",
+      "ruch": {
+        "nazwa": "skacze",
+        "cel": "piskle-kiermasz-miejsce",
+        "dokad": "piskle-w-furtce"
+      },
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Proszę, tędy na kiermasz! Słyszysz to pi, pi? Pisklę już się nie może doczekać."
+          "tekst": "Patrz, jak dumnie idzie! A te dwie krzykaczki nareszcie umilkły. Zaczynamy zabawę!"
         }
       ],
-      "poza": "celebrate",
-      "ustaw": {
-        "pokaz": [
-          "final-wiejski-wjazd-kurnik"
-        ],
-        "ukryj": [
-          "zielona-furtka-kiermasz"
-        ],
-        "swieci": []
-      }
+      "poza": "celebrate"
     }
   ]
 }

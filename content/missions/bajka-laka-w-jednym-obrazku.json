@@ -25,64 +25,76 @@
       "scena": "laka-z-koniczyna",
       "obraz": "/przedmioty/konik-polny-ramka.png",
       "podpis": "konik polny",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 42,
       "y": 90,
       "szer": 18,
-      "z": 90
+      "z": 90,
+      "odglos": "konik-polny"
     },
     "konik-polny-ramka-miejsce": {
       "scena": "laka-z-koniczyna",
       "obraz": "/przedmioty/konik-polny-ramka.png",
       "podpis": "konik polny",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 49,
       "y": 59,
       "szer": 14,
-      "z": 60
+      "z": 60,
+      "odglos": "konik-polny"
     },
     "mucha-ramka": {
       "scena": "laka-z-koniczyna",
       "obraz": "/przedmioty/mucha-ramka.png",
       "podpis": "mucha",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 93.5,
       "y": 35,
       "szer": 12,
-      "z": 60
+      "z": 60,
+      "odglos": "mucha"
     },
     "mucha-ramka-miejsce": {
       "scena": "laka-z-koniczyna",
       "obraz": "/przedmioty/mucha-ramka.png",
       "podpis": "mucha",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 70,
       "y": 41,
       "szer": 11.5,
-      "z": 60
+      "z": 60,
+      "odglos": "mucha"
     },
     "pajak-ramka": {
       "scena": "laka-z-koniczyna",
       "obraz": "/przedmioty/pajak-ramka.png",
       "podpis": "pająk",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 66,
       "y": 91,
       "szer": 15,
-      "z": 91
+      "z": 91,
+      "odglos": "szelest"
     },
     "pajak-ramka-miejsce": {
       "scena": "laka-z-koniczyna",
       "obraz": "/przedmioty/pajak-ramka.png",
       "podpis": "pająk",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 70.5,
       "y": 60,
       "szer": 13,
-      "z": 60
+      "z": 60,
+      "odglos": "szelest"
     },
     "final-laka-z-koniczyna": {
       "scena": "laka-z-koniczyna",
@@ -94,10 +106,35 @@
       "y": 50,
       "szer": 56,
       "z": 84
+    },
+    "konik-ucieka": {
+      "scena": "laka-z-koniczyna",
+      "obraz": "/przedmioty/konik-polny-ramka.png",
+      "podpis": "konik polny",
+      "spokojny": true,
+      "poczatkowo": false,
+      "x": 36,
+      "y": 80,
+      "szer": 14,
+      "z": 90,
+      "odglos": "konik-polny",
+      "dotykalny": true
     }
   },
   "frazy": {
     "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Bomba!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Wyszło świetnie!"
+        }
+      ],
       [
         {
           "jez": "pl",
@@ -107,19 +144,7 @@
       [
         {
           "jez": "pl",
-          "tekst": "Super!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Świetnie!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Jak zawodowiec!"
         }
       ]
     ],
@@ -150,45 +175,9 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Zrobimy obrazek do latarni! Na łące jest tyle małych zwierząt, że trudno zauważyć je wszystkie naraz. Kogo zaprosimy do ramki?"
+          "tekst": "Zrobimy zdjęcie do naszej latarni! Tylko kogo by tu sfotografować?"
         }
-      ],
-      "poza": "wave"
-    },
-    {
-      "typ": "znajdz_i_powiedz",
-      "scena": "laka-z-koniczyna",
-      "postac": "pip",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż niebieską ramkę."
-        }
-      ],
-      "cel": "niebieska-ramka-laka",
-      "pochwala": [
-        {
-          "jez": "pl",
-          "tekst": "Tak, niebieska."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku"
-        },
-        {
-          "jez": "en",
-          "tekst": "blue"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powiesz ze mną?"
-        },
-        {
-          "jez": "en",
-          "tekst": "Blue!"
-        }
-      ],
-      "efekt": "podskok"
+      ]
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -201,21 +190,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "konik-polny",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Na źdźble ktoś ma długie tylne nogi. Pokaż konika polnego!"
+          "tekst": "Ktoś gra w trawie jak na skrzypkach. Dotknij go, to wskoczy do ramki."
         }
       ],
       "cel": "konik-polny-ramka",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, konik polny! Mamy dla niego miejsce."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Konik polny,"
         },
         {
           "jez": "en",
@@ -223,14 +209,14 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Hop, hop i już pozuje! Długie słowo, ale dasz radę:"
         },
         {
           "jez": "en",
           "tekst": "grasshopper!"
         }
       ],
-      "efektOdDotyku": "przenosi",
+      "efektOdDotyku": "skacze",
       "dokad": "konik-polny-ramka-miejsce"
     },
     {
@@ -244,21 +230,19 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "mucha",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Bzzz! Kto krąży nad koniczyną? Pokaż muchę."
+          "tekst": "Coś mi łaskocze nos. Zaraz kichnę! Kto tak lata?"
         }
       ],
+      "poza": "surprised",
       "cel": "mucha-ramka",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "O, mucha!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Mucha,"
         },
         {
           "jez": "en",
@@ -266,15 +250,79 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Zdążyła do ramki, zanim powiedziałem apsik. Powtórz szybciutko:"
         },
         {
           "jez": "en",
           "tekst": "fly!"
         }
       ],
-      "efektOdDotyku": "przenosi",
+      "efektOdDotyku": "frunie",
       "dokad": "mucha-ramka-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "laka-z-koniczyna",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Chwila, ramka się zakurzyła! Dotknij jej, to ją przetrzemy."
+        }
+      ],
+      "cel": "niebieska-ramka-laka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Teraz lśni! Ramka jest niebieska, czyli"
+        },
+        {
+          "jez": "en",
+          "tekst": "blue"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "blue!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "laka-z-koniczyna",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Uwaga, robię! Do zdjęcia wołamy: uśmiech! Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Say cheese!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "laka-z-koniczyna",
+      "postac": "pip",
+      "odglos": "migawka",
+      "ruch": {
+        "nazwa": "skacze",
+        "cel": "konik-polny-ramka-miejsce",
+        "dokad": "konik-ucieka"
+      },
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Za późno! Nasz skrzypek wyskoczył w ostatniej chwili."
+        }
+      ],
+      "poza": "surprised"
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -290,18 +338,14 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Kto drepcze po listku? Pokaż pająka."
+          "tekst": "Potrzebny nam ktoś spokojny. Kto ma osiem nóg i wcale nie skacze?"
         }
       ],
       "cel": "pajak-ramka",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To pająk. Osiem nóg i tyle kroków!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Pająk,"
         },
         {
           "jez": "en",
@@ -309,7 +353,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Stoi jak król i nawet nie mrugnie. Powiedz:"
         },
         {
           "jez": "en",
@@ -320,42 +364,49 @@
       "dokad": "pajak-ramka-miejsce"
     },
     {
-      "typ": "powiedz",
+      "typ": "znajdz_i_powiedz",
       "scena": "laka-z-koniczyna",
       "postac": "pip",
+      "odglos": "konik-polny",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Cała trójka w ramce! Robimy zdjęcie. Uśmiech!"
-        },
+          "tekst": "A kto dalej skacze po trawie? Zaproś go z powrotem."
+        }
+      ],
+      "cel": "konik-ucieka",
+      "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Powiedz razem ze mną:"
+          "tekst": "Obiecał, że teraz ani drgnie. Zobaczymy! Zawołaj go:"
         },
         {
           "jez": "en",
-          "tekst": "Say cheese!"
+          "tekst": "grasshopper!"
         }
-      ]
+      ],
+      "efektOdDotyku": "skacze",
+      "dokad": "konik-polny-ramka-miejsce"
     },
     {
       "typ": "kwestia",
       "scena": "laka-z-koniczyna",
       "postac": "pip",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "Gotowe! Chociaż nie wiem, czy pająk się uśmiechnął. W latarni zawiśnie nasz obrazek."
-        }
-      ],
-      "poza": "celebrate",
       "ustaw": {
         "pokaz": [
           "final-laka-z-koniczyna"
         ],
         "ukryj": [],
         "swieci": []
-      }
+      },
+      "odglos": "migawka",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Pstryk! Cała trójka w ramce i nikt nie uciekł. Wieszamy zdjęcie w latarni!"
+        }
+      ],
+      "poza": "celebrate"
     }
   ]
 }

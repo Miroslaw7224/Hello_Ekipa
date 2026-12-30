@@ -1,0 +1,11847 @@
+{
+ "mumbo/pl-a-czyj-to-cieniutki-glosik-komus-malemu-goraco-w-kopytka": [
+  {
+   "s": "A",
+   "od": 50,
+   "do": 110
+  },
+  {
+   "s": "czyj",
+   "od": 110,
+   "do": 270
+  },
+  {
+   "s": "to",
+   "od": 270,
+   "do": 380
+  },
+  {
+   "s": "cieniutki",
+   "od": 380,
+   "do": 900
+  },
+  {
+   "s": "głosik?",
+   "od": 900,
+   "do": 1460
+  },
+  {
+   "s": "Komuś",
+   "od": 1880,
+   "do": 1960
+  },
+  {
+   "s": "małemu",
+   "od": 1960,
+   "do": 2250
+  },
+  {
+   "s": "gorąco",
+   "od": 2250,
+   "do": 2680
+  },
+  {
+   "s": "w",
+   "od": 2680,
+   "do": 2780
+  },
+  {
+   "s": "kopytka.",
+   "od": 2780,
+   "do": 3540
+  }
+ ],
+ "mumbo/pl-a-ja-poprosze-kokarde-bedzie-mi-pasowala-do-chustki": [
+  {
+   "s": "A",
+   "od": 90,
+   "do": 110
+  },
+  {
+   "s": "ja",
+   "od": 110,
+   "do": 260
+  },
+  {
+   "s": "poproszę",
+   "od": 260,
+   "do": 950
+  },
+  {
+   "s": "kokardę.",
+   "od": 950,
+   "do": 1880
+  },
+  {
+   "s": "Będzie",
+   "od": 2360,
+   "do": 2450
+  },
+  {
+   "s": "mi",
+   "od": 2450,
+   "do": 2470
+  },
+  {
+   "s": "pasowała",
+   "od": 2470,
+   "do": 3030
+  },
+  {
+   "s": "do",
+   "od": 3030,
+   "do": 3170
+  },
+  {
+   "s": "chustki.",
+   "od": 3170,
+   "do": 3940
+  }
+ ],
+ "mumbo/pl-a-kto-chodzi-po-listku-na-tylu-malych-nozkach": [
+  {
+   "s": "A",
+   "od": 70,
+   "do": 110
+  },
+  {
+   "s": "kto",
+   "od": 110,
+   "do": 290
+  },
+  {
+   "s": "chodzi",
+   "od": 290,
+   "do": 740
+  },
+  {
+   "s": "po",
+   "od": 740,
+   "do": 950
+  },
+  {
+   "s": "listku",
+   "od": 950,
+   "do": 1360
+  },
+  {
+   "s": "na",
+   "od": 1360,
+   "do": 1600
+  },
+  {
+   "s": "tylu",
+   "od": 1600,
+   "do": 1840
+  },
+  {
+   "s": "małych",
+   "od": 1840,
+   "do": 2210
+  },
+  {
+   "s": "nóżkach?",
+   "od": 2210,
+   "do": 2860
+  }
+ ],
+ "mumbo/pl-a-kto-nosi-na-glowie-rogi-dotknij-jego-karty": [
+  {
+   "s": "A",
+   "od": 60,
+   "do": 110
+  },
+  {
+   "s": "kto",
+   "od": 110,
+   "do": 250
+  },
+  {
+   "s": "nosi",
+   "od": 250,
+   "do": 500
+  },
+  {
+   "s": "na",
+   "od": 500,
+   "do": 620
+  },
+  {
+   "s": "głowie",
+   "od": 620,
+   "do": 990
+  },
+  {
+   "s": "rogi?",
+   "od": 990,
+   "do": 1460
+  },
+  {
+   "s": "Dotknij",
+   "od": 1920,
+   "do": 2120
+  },
+  {
+   "s": "jego",
+   "od": 2120,
+   "do": 2500
+  },
+  {
+   "s": "karty.",
+   "od": 2500,
+   "do": 3000
+  }
+ ],
+ "mumbo/pl-a-kto-sie-uparl-i-dalej-stoi-na-sloncu-dotknij-go-to-wroci": [
+  {
+   "s": "A",
+   "od": 100,
+   "do": 110
+  },
+  {
+   "s": "kto",
+   "od": 110,
+   "do": 420
+  },
+  {
+   "s": "się",
+   "od": 420,
+   "do": 740
+  },
+  {
+   "s": "uparł",
+   "od": 740,
+   "do": 1280
+  },
+  {
+   "s": "i",
+   "od": 1280,
+   "do": 1400
+  },
+  {
+   "s": "dalej",
+   "od": 1400,
+   "do": 1730
+  },
+  {
+   "s": "stoi",
+   "od": 1730,
+   "do": 2030
+  },
+  {
+   "s": "na",
+   "od": 2030,
+   "do": 2180
+  },
+  {
+   "s": "słońcu?",
+   "od": 2180,
+   "do": 2880
+  },
+  {
+   "s": "Dotknij",
+   "od": 3440,
+   "do": 3550
+  },
+  {
+   "s": "go,",
+   "od": 3550,
+   "do": 3930
+  },
+  {
+   "s": "to",
+   "od": 3930,
+   "do": 4180
+  },
+  {
+   "s": "wróci.",
+   "od": 4180,
+   "do": 4960
+  }
+ ],
+ "mumbo/pl-a-teraz-czyja-kolej": [
+  {
+   "s": "A",
+   "od": 70,
+   "do": 120
+  },
+  {
+   "s": "teraz",
+   "od": 120,
+   "do": 440
+  },
+  {
+   "s": "czyja",
+   "od": 440,
+   "do": 800
+  },
+  {
+   "s": "kolej?",
+   "od": 800,
+   "do": 1420
+  }
+ ],
+ "mumbo/pl-aha-slonecznik-ale-zolty-sie-zgadza-po-angielsku": [
+  {
+   "s": "Aha,",
+   "od": 110,
+   "do": 370
+  },
+  {
+   "s": "słonecznik,",
+   "od": 370,
+   "do": 1290
+  },
+  {
+   "s": "ale",
+   "od": 1290,
+   "do": 1600
+  },
+  {
+   "s": "żółty",
+   "od": 1600,
+   "do": 1900
+  },
+  {
+   "s": "się",
+   "od": 1900,
+   "do": 2130
+  },
+  {
+   "s": "zgadza",
+   "od": 2130,
+   "do": 2580
+  },
+  {
+   "s": "po",
+   "od": 2580,
+   "do": 2730
+  },
+  {
+   "s": "angielsku.",
+   "od": 2730,
+   "do": 3720
+  }
+ ],
+ "mumbo/pl-ahoj-swietnie": [
+  {
+   "s": "Ahoj!",
+   "od": 100,
+   "do": 680
+  },
+  {
+   "s": "Świetnie!",
+   "od": 680,
+   "do": 1880
+  }
+ ],
+ "mumbo/pl-ale-donosnie": [
+  {
+   "s": "Ale",
+   "od": 120,
+   "do": 190
+  },
+  {
+   "s": "donośnie.",
+   "od": 190,
+   "do": 920
+  }
+ ],
+ "mumbo/pl-ale-forma": [
+  {
+   "s": "Ale",
+   "od": 120,
+   "do": 310
+  },
+  {
+   "s": "forma!",
+   "od": 310,
+   "do": 1140
+  }
+ ],
+ "mumbo/pl-az-echo-poszlo": [
+  {
+   "s": "Aż",
+   "od": 80,
+   "do": 160
+  },
+  {
+   "s": "echo",
+   "od": 160,
+   "do": 510
+  },
+  {
+   "s": "poszło.",
+   "od": 510,
+   "do": 1300
+  }
+ ],
+ "mumbo/pl-bardzo-pana-motyla-przepraszam-powiedz-leciutko": [
+  {
+   "s": "Bardzo",
+   "od": 110,
+   "do": 400
+  },
+  {
+   "s": "pana",
+   "od": 400,
+   "do": 670
+  },
+  {
+   "s": "motyla",
+   "od": 670,
+   "do": 1070
+  },
+  {
+   "s": "przepraszam.",
+   "od": 1070,
+   "do": 2040
+  },
+  {
+   "s": "Powiedz",
+   "od": 2480,
+   "do": 2780
+  },
+  {
+   "s": "leciutko.",
+   "od": 2780,
+   "do": 3960
+  }
+ ],
+ "mumbo/pl-bis-bis": [
+  {
+   "s": "Bis,",
+   "od": 130,
+   "do": 760
+  },
+  {
+   "s": "bis!",
+   "od": 760,
+   "do": 1240
+  }
+ ],
+ "mumbo/pl-bobr": [
+  {
+   "s": "Boobr.",
+   "od": 140,
+   "do": 1000
+  }
+ ],
+ "mumbo/pl-borsuk": [
+  {
+   "s": "Borsuk.",
+   "od": 80,
+   "do": 740
+  }
+ ],
+ "mumbo/pl-brawo-detektywie": [
+  {
+   "s": "Brawo,",
+   "od": 110,
+   "do": 1140
+  },
+  {
+   "s": "detektywie!",
+   "od": 1140,
+   "do": 2040
+  }
+ ],
+ "mumbo/pl-brawo": [
+  {
+   "s": "Brawo!",
+   "od": 110,
+   "do": 2000
+  }
+ ],
+ "mumbo/pl-cale-i-jakie-czerwone-po-angielsku": [
+  {
+   "s": "Całe",
+   "od": 150,
+   "do": 600
+  },
+  {
+   "s": "i",
+   "od": 600,
+   "do": 1090
+  },
+  {
+   "s": "jakie",
+   "od": 1090,
+   "do": 1310
+  },
+  {
+   "s": "czerwone",
+   "od": 1310,
+   "do": 2410
+  },
+  {
+   "s": "po",
+   "od": 2410,
+   "do": 2500
+  },
+  {
+   "s": "angielsku.",
+   "od": 2500,
+   "do": 3460
+  }
+ ],
+ "mumbo/pl-chrzaszcz": [
+  {
+   "s": "chrząszcz",
+   "od": 160,
+   "do": 1200
+  }
+ ],
+ "mumbo/pl-ciele-po-angielsku": [
+  {
+   "s": "Ciele",
+   "od": 100,
+   "do": 500
+  },
+  {
+   "s": "po",
+   "od": 500,
+   "do": 970
+  },
+  {
+   "s": "angielsku.",
+   "od": 970,
+   "do": 1700
+  }
+ ],
+ "mumbo/pl-ciii-slyszysz-cos-szelesci-a-ja-zostawilem-tu-swoje-jablko": [
+  {
+   "s": "Chi,",
+   "od": 130,
+   "do": 460
+  },
+  {
+   "s": "słyszysz?",
+   "od": 460,
+   "do": 1520
+  },
+  {
+   "s": "Coś",
+   "od": 2400,
+   "do": 2400
+  },
+  {
+   "s": "szeleści,",
+   "od": 2400,
+   "do": 3870
+  },
+  {
+   "s": "a",
+   "od": 3870,
+   "do": 3920
+  },
+  {
+   "s": "ja",
+   "od": 3920,
+   "do": 4360
+  },
+  {
+   "s": "zostawiłem",
+   "od": 4360,
+   "do": 4900
+  },
+  {
+   "s": "tu",
+   "od": 4900,
+   "do": 5010
+  },
+  {
+   "s": "swoje",
+   "od": 5010,
+   "do": 5400
+  },
+  {
+   "s": "jabłko.",
+   "od": 5400,
+   "do": 6180
+  }
+ ],
+ "mumbo/pl-cisza-nikogo-nie-widac-to-czemu-nasza-lodka-sama-sie-rusza": [
+  {
+   "s": "Cisza,",
+   "od": 110,
+   "do": 770
+  },
+  {
+   "s": "nikogo",
+   "od": 770,
+   "do": 1610
+  },
+  {
+   "s": "nie",
+   "od": 1610,
+   "do": 1880
+  },
+  {
+   "s": "widać",
+   "od": 1880,
+   "do": 2480
+  },
+  {
+   "s": "To",
+   "od": 2480,
+   "do": 2710
+  },
+  {
+   "s": "czemu",
+   "od": 2710,
+   "do": 3230
+  },
+  {
+   "s": "nasza",
+   "od": 3230,
+   "do": 3850
+  },
+  {
+   "s": "łódka",
+   "od": 3850,
+   "do": 4440
+  },
+  {
+   "s": "sama",
+   "od": 4440,
+   "do": 4730
+  },
+  {
+   "s": "się",
+   "od": 4730,
+   "do": 4960
+  },
+  {
+   "s": "rusza?",
+   "od": 4960,
+   "do": 5340
+  }
+ ],
+ "mumbo/pl-cos-blyszczy-na-drzewie-dotknij-tego": [
+  {
+   "s": "Coś",
+   "od": 140,
+   "do": 250
+  },
+  {
+   "s": "błyszczy",
+   "od": 250,
+   "do": 910
+  },
+  {
+   "s": "na",
+   "od": 910,
+   "do": 1080
+  },
+  {
+   "s": "drzewie.",
+   "od": 1080,
+   "do": 1920
+  },
+  {
+   "s": "Dotknij",
+   "od": 1920,
+   "do": 2260
+  },
+  {
+   "s": "tego!",
+   "od": 2260,
+   "do": 2680
+  }
+ ],
+ "mumbo/pl-cos-mi-bzyczy-kolo-ucha-latajaca-skarpetka-w-paski-dotknij-j": [
+  {
+   "s": "Coś",
+   "od": 130,
+   "do": 250
+  },
+  {
+   "s": "mi",
+   "od": 250,
+   "do": 420
+  },
+  {
+   "s": "bzyczy",
+   "od": 420,
+   "do": 920
+  },
+  {
+   "s": "koło",
+   "od": 920,
+   "do": 1270
+  },
+  {
+   "s": "ucha.",
+   "od": 1270,
+   "do": 1640
+  },
+  {
+   "s": "Latająca",
+   "od": 2120,
+   "do": 2280
+  },
+  {
+   "s": "skarpetka",
+   "od": 2280,
+   "do": 3000
+  },
+  {
+   "s": "w",
+   "od": 3000,
+   "do": 3140
+  },
+  {
+   "s": "paski?",
+   "od": 3140,
+   "do": 3780
+  },
+  {
+   "s": "Dotknij",
+   "od": 4460,
+   "do": 4600
+  },
+  {
+   "s": "jej.",
+   "od": 4600,
+   "do": 5260
+  }
+ ],
+ "mumbo/pl-cudownie": [
+  {
+   "s": "Cudownie!",
+   "od": 110,
+   "do": 1200
+  }
+ ],
+ "mumbo/pl-czesc-mrowko-juz-cie-z-niczym-nie-pomyle": [
+  {
+   "s": "Cześć",
+   "od": 80,
+   "do": 440
+  },
+  {
+   "s": "mrówko,",
+   "od": 440,
+   "do": 1100
+  },
+  {
+   "s": "już",
+   "od": 1100,
+   "do": 1510
+  },
+  {
+   "s": "cię",
+   "od": 1510,
+   "do": 1620
+  },
+  {
+   "s": "z",
+   "od": 1620,
+   "do": 1700
+  },
+  {
+   "s": "niczym",
+   "od": 1700,
+   "do": 2220
+  },
+  {
+   "s": "nie",
+   "od": 2220,
+   "do": 2480
+  },
+  {
+   "s": "pomylę.",
+   "od": 2480,
+   "do": 3060
+  }
+ ],
+ "mumbo/pl-czy-to-zolty-parasol-dotknij-i-sprawdz": [
+  {
+   "s": "Czy",
+   "od": 110,
+   "do": 220
+  },
+  {
+   "s": "to",
+   "od": 220,
+   "do": 370
+  },
+  {
+   "s": "żółty",
+   "od": 370,
+   "do": 720
+  },
+  {
+   "s": "parasol?",
+   "od": 720,
+   "do": 1500
+  },
+  {
+   "s": "Dotknij",
+   "od": 2040,
+   "do": 2350
+  },
+  {
+   "s": "i",
+   "od": 2350,
+   "do": 2470
+  },
+  {
+   "s": "sprawdź.",
+   "od": 2470,
+   "do": 3720
+  }
+ ],
+ "mumbo/pl-czysto-zaspiewane": [
+  {
+   "s": "Czysto",
+   "od": 120,
+   "do": 620
+  },
+  {
+   "s": "zaśpiewane",
+   "od": 620,
+   "do": 1660
+  }
+ ],
+ "mumbo/pl-detektyw-mumbo-na-tropie-na-niebieskiej-tablicy-sa-trzy-slad": [
+  {
+   "s": "Detektyw",
+   "od": 100,
+   "do": 730
+  },
+  {
+   "s": "Mumbo",
+   "od": 730,
+   "do": 1190
+  },
+  {
+   "s": "na",
+   "od": 1190,
+   "do": 1370
+  },
+  {
+   "s": "tropie.",
+   "od": 1370,
+   "do": 2080
+  },
+  {
+   "s": "Na",
+   "od": 2080,
+   "do": 2320
+  },
+  {
+   "s": "niebieskiej",
+   "od": 2320,
+   "do": 3120
+  },
+  {
+   "s": "tablicy",
+   "od": 3120,
+   "do": 3630
+  },
+  {
+   "s": "są",
+   "od": 3630,
+   "do": 3770
+  },
+  {
+   "s": "trzy",
+   "od": 3770,
+   "do": 4060
+  },
+  {
+   "s": "ślady.",
+   "od": 4060,
+   "do": 4710
+  },
+  {
+   "s": "Kto",
+   "od": 4710,
+   "do": 5050
+  },
+  {
+   "s": "je",
+   "od": 5050,
+   "do": 5530
+  },
+  {
+   "s": "zostawił?",
+   "od": 5530,
+   "do": 6520
+  }
+ ],
+ "mumbo/pl-detektyw-mumbo-zlapal-samego-siebie-tego-jeszcze-nie-bylo": [
+  {
+   "s": "Detektyw",
+   "od": 100,
+   "do": 590
+  },
+  {
+   "s": "Mumbo",
+   "od": 590,
+   "do": 930
+  },
+  {
+   "s": "złapał",
+   "od": 930,
+   "do": 1360
+  },
+  {
+   "s": "samego",
+   "od": 1360,
+   "do": 1790
+  },
+  {
+   "s": "siebie.",
+   "od": 1790,
+   "do": 2500
+  },
+  {
+   "s": "Tego",
+   "od": 3000,
+   "do": 3110
+  },
+  {
+   "s": "jeszcze",
+   "od": 3110,
+   "do": 3510
+  },
+  {
+   "s": "nie",
+   "od": 3510,
+   "do": 3800
+  },
+  {
+   "s": "było.",
+   "od": 3800,
+   "do": 4420
+  }
+ ],
+ "mumbo/pl-dla-kazdego-po-jednej-i-po-klotni-pamietasz-jak-jest-prezent": [
+  {
+   "s": "Dla",
+   "od": 90,
+   "do": 260
+  },
+  {
+   "s": "każdego",
+   "od": 260,
+   "do": 930
+  },
+  {
+   "s": "po",
+   "od": 930,
+   "do": 1030
+  },
+  {
+   "s": "jednej",
+   "od": 1030,
+   "do": 1540
+  },
+  {
+   "s": "i",
+   "od": 1540,
+   "do": 1640
+  },
+  {
+   "s": "po",
+   "od": 1640,
+   "do": 1810
+  },
+  {
+   "s": "kłótni.",
+   "od": 1810,
+   "do": 2420
+  },
+  {
+   "s": "Pamiętasz,",
+   "od": 2960,
+   "do": 3450
+  },
+  {
+   "s": "jak",
+   "od": 3450,
+   "do": 3730
+  },
+  {
+   "s": "jest",
+   "od": 3730,
+   "do": 4110
+  },
+  {
+   "s": "prezent?",
+   "od": 4110,
+   "do": 5120
+  }
+ ],
+ "mumbo/pl-dobra-proba": [
+  {
+   "s": "Dobra",
+   "od": 70,
+   "do": 360
+  },
+  {
+   "s": "próba.",
+   "od": 360,
+   "do": 960
+  }
+ ],
+ "mumbo/pl-dobra-robota": [
+  {
+   "s": "Dobra",
+   "od": 70,
+   "do": 340
+  },
+  {
+   "s": "robota!",
+   "od": 340,
+   "do": 980
+  }
+ ],
+ "mumbo/pl-dobre-ucho": [
+  {
+   "s": "Dobre",
+   "od": 110,
+   "do": 380
+  },
+  {
+   "s": "ucho.",
+   "od": 380,
+   "do": 920
+  }
+ ],
+ "mumbo/pl-dobrze-jablko-zostaje-tutaj-jako-lusterko-a-ja-poszukam-grus": [
+  {
+   "s": "Dobrze,",
+   "od": 110,
+   "do": 610
+  },
+  {
+   "s": "jabłko",
+   "od": 610,
+   "do": 1100
+  },
+  {
+   "s": "zostaje",
+   "od": 1100,
+   "do": 1590
+  },
+  {
+   "s": "tutaj",
+   "od": 1590,
+   "do": 1970
+  },
+  {
+   "s": "jako",
+   "od": 1970,
+   "do": 2270
+  },
+  {
+   "s": "lusterko,",
+   "od": 2270,
+   "do": 3070
+  },
+  {
+   "s": "a",
+   "od": 3070,
+   "do": 3360
+  },
+  {
+   "s": "ja",
+   "od": 3360,
+   "do": 3640
+  },
+  {
+   "s": "poszukam",
+   "od": 3640,
+   "do": 4130
+  },
+  {
+   "s": "gruszki,",
+   "od": 4130,
+   "do": 5020
+  },
+  {
+   "s": "byle",
+   "od": 5020,
+   "do": 5440
+  },
+  {
+   "s": "nikt",
+   "od": 5440,
+   "do": 5700
+  },
+  {
+   "s": "w",
+   "od": 5700,
+   "do": 5780
+  },
+  {
+   "s": "niej",
+   "od": 5780,
+   "do": 6140
+  },
+  {
+   "s": "nie",
+   "od": 6140,
+   "do": 6380
+  },
+  {
+   "s": "mieszkał.",
+   "od": 6380,
+   "do": 7160
+  }
+ ],
+ "mumbo/pl-dobrze-ze-jej-nie-zjadlem-krociutkie-slowo": [
+  {
+   "s": "Dobrze,",
+   "od": 110,
+   "do": 480
+  },
+  {
+   "s": "że",
+   "od": 480,
+   "do": 600
+  },
+  {
+   "s": "jej",
+   "od": 600,
+   "do": 780
+  },
+  {
+   "s": "nie",
+   "od": 780,
+   "do": 960
+  },
+  {
+   "s": "zjadłem.",
+   "od": 960,
+   "do": 1600
+  },
+  {
+   "s": "Króciutkie",
+   "od": 2280,
+   "do": 2920
+  },
+  {
+   "s": "słowo.",
+   "od": 2920,
+   "do": 3640
+  }
+ ],
+ "mumbo/pl-dodajmy-mu-odwagi-twoja-kolej-po-angielsku": [
+  {
+   "s": "Dodajmy",
+   "od": 110,
+   "do": 460
+  },
+  {
+   "s": "mu",
+   "od": 460,
+   "do": 590
+  },
+  {
+   "s": "odwagi.",
+   "od": 590,
+   "do": 1220
+  },
+  {
+   "s": "Twoja",
+   "od": 1660,
+   "do": 1780
+  },
+  {
+   "s": "kolej",
+   "od": 1780,
+   "do": 2210
+  },
+  {
+   "s": "po",
+   "od": 2210,
+   "do": 2410
+  },
+  {
+   "s": "angielsku.",
+   "od": 2410,
+   "do": 3320
+  }
+ ],
+ "mumbo/pl-dotknij-jablka-sprawdzimy-czy-ktos-go-nie-nadgryzl": [
+  {
+   "s": "Dotknij",
+   "od": 110,
+   "do": 490
+  },
+  {
+   "s": "jabłka.",
+   "od": 490,
+   "do": 1160
+  },
+  {
+   "s": "Sprawdzimy,",
+   "od": 1160,
+   "do": 2030
+  },
+  {
+   "s": "czy",
+   "od": 2030,
+   "do": 2240
+  },
+  {
+   "s": "ktoś",
+   "od": 2240,
+   "do": 2590
+  },
+  {
+   "s": "go",
+   "od": 2590,
+   "do": 2690
+  },
+  {
+   "s": "nie",
+   "od": 2690,
+   "do": 2910
+  },
+  {
+   "s": "nadgryzł.",
+   "od": 2910,
+   "do": 3780
+  }
+ ],
+ "mumbo/pl-dotknij-lodki-moze-ktos-sie-w-niej-schowal": [
+  {
+   "s": "Dotknij",
+   "od": 120,
+   "do": 490
+  },
+  {
+   "s": "łódki.",
+   "od": 490,
+   "do": 1040
+  },
+  {
+   "s": "Może",
+   "od": 1040,
+   "do": 1430
+  },
+  {
+   "s": "ktoś",
+   "od": 1430,
+   "do": 1660
+  },
+  {
+   "s": "się",
+   "od": 1660,
+   "do": 1930
+  },
+  {
+   "s": "w",
+   "od": 1930,
+   "do": 1950
+  },
+  {
+   "s": "niej",
+   "od": 1950,
+   "do": 2240
+  },
+  {
+   "s": "schował.",
+   "od": 2240,
+   "do": 3040
+  }
+ ],
+ "mumbo/pl-dotknij-znaku-z-gwiazda-tam-zaczyna-sie-kolejka": [
+  {
+   "s": "Dotknij",
+   "od": 110,
+   "do": 570
+  },
+  {
+   "s": "znaku",
+   "od": 570,
+   "do": 990
+  },
+  {
+   "s": "z",
+   "od": 990,
+   "do": 1070
+  },
+  {
+   "s": "gwiazdą.",
+   "od": 1070,
+   "do": 2070
+  },
+  {
+   "s": "Tam",
+   "od": 2070,
+   "do": 2080
+  },
+  {
+   "s": "zaczyna",
+   "od": 2080,
+   "do": 2540
+  },
+  {
+   "s": "się",
+   "od": 2540,
+   "do": 2730
+  },
+  {
+   "s": "kolejka.",
+   "od": 2730,
+   "do": 3420
+  }
+ ],
+ "mumbo/pl-dwie-lapki-dlugie-i-dwie-male-zgadza-sie-z-tablica-powiedz": [
+  {
+   "s": "Dwie",
+   "od": 70,
+   "do": 290
+  },
+  {
+   "s": "łapki,",
+   "od": 290,
+   "do": 810
+  },
+  {
+   "s": "długie",
+   "od": 810,
+   "do": 1250
+  },
+  {
+   "s": "i",
+   "od": 1250,
+   "do": 1320
+  },
+  {
+   "s": "dwie",
+   "od": 1320,
+   "do": 1610
+  },
+  {
+   "s": "małe,",
+   "od": 1610,
+   "do": 2080
+  },
+  {
+   "s": "zgadza",
+   "od": 2080,
+   "do": 2440
+  },
+  {
+   "s": "się",
+   "od": 2440,
+   "do": 2650
+  },
+  {
+   "s": "z",
+   "od": 2650,
+   "do": 2680
+  },
+  {
+   "s": "tablicą.",
+   "od": 2680,
+   "do": 3460
+  },
+  {
+   "s": "Powiedz.",
+   "od": 3460,
+   "do": 3880
+  }
+ ],
+ "mumbo/pl-dzdzownica": [
+  {
+   "s": "Dżdżdżownica.",
+   "od": 90,
+   "do": 1120
+  }
+ ],
+ "mumbo/pl-ej-lodka-znowu-odplywa-tym-razem-zlapiemy-zartownisia": [
+  {
+   "s": "Ej,",
+   "od": 90,
+   "do": 370
+  },
+  {
+   "s": "łódka",
+   "od": 370,
+   "do": 930
+  },
+  {
+   "s": "znowu",
+   "od": 930,
+   "do": 1310
+  },
+  {
+   "s": "odpływa.",
+   "od": 1310,
+   "do": 2380
+  },
+  {
+   "s": "Tym",
+   "od": 3020,
+   "do": 3130
+  },
+  {
+   "s": "razem",
+   "od": 3130,
+   "do": 3270
+  },
+  {
+   "s": "złapiemy",
+   "od": 3270,
+   "do": 4250
+  },
+  {
+   "s": "żartownisia.",
+   "od": 4250,
+   "do": 4960
+  }
+ ],
+ "mumbo/pl-ekstra": [
+  {
+   "s": "Extra!",
+   "od": 130,
+   "do": 560
+  }
+ ],
+ "mumbo/pl-elegancko": [
+  {
+   "s": "Elegancko.",
+   "od": 120,
+   "do": 940
+  }
+ ],
+ "mumbo/pl-elegant-ale-zagadka-kto-z-calej-trojki-ma-najwiecej-nozek": [
+  {
+   "s": "Elegant,",
+   "od": 110,
+   "do": 1320
+  },
+  {
+   "s": "ale",
+   "od": 1320,
+   "do": 1360
+  },
+  {
+   "s": "zagadka.",
+   "od": 1360,
+   "do": 2280
+  },
+  {
+   "s": "Kto",
+   "od": 2280,
+   "do": 2630
+  },
+  {
+   "s": "z",
+   "od": 2630,
+   "do": 2700
+  },
+  {
+   "s": "całej",
+   "od": 2700,
+   "do": 3000
+  },
+  {
+   "s": "trójki",
+   "od": 3000,
+   "do": 3450
+  },
+  {
+   "s": "ma",
+   "od": 3450,
+   "do": 3600
+  },
+  {
+   "s": "najwięcej",
+   "od": 3600,
+   "do": 4280
+  },
+  {
+   "s": "nóżek?",
+   "od": 4280,
+   "do": 4960
+  }
+ ],
+ "mumbo/pl-gasienica-slowo-dlugie-jak-ona-sama": [
+  {
+   "s": "Gąsienica.",
+   "od": 100,
+   "do": 1160
+  },
+  {
+   "s": "Słowo",
+   "od": 1160,
+   "do": 1580
+  },
+  {
+   "s": "długie",
+   "od": 1580,
+   "do": 2080
+  },
+  {
+   "s": "jak",
+   "od": 2080,
+   "do": 2340
+  },
+  {
+   "s": "ona",
+   "od": 2340,
+   "do": 2650
+  },
+  {
+   "s": "sama.",
+   "od": 2650,
+   "do": 3260
+  }
+ ],
+ "mumbo/pl-grzechocze-prezent-to": [
+  {
+   "s": "Grzechocze!",
+   "od": 110,
+   "do": 1460
+  },
+  {
+   "s": "Prezent",
+   "od": 1460,
+   "do": 1890
+  },
+  {
+   "s": "to!",
+   "od": 1890,
+   "do": 2340
+  }
+ ],
+ "mumbo/pl-gwiazda": [
+  {
+   "s": "Gwiazda",
+   "od": 100,
+   "do": 700
+  }
+ ],
+ "mumbo/pl-hop-na-scene-twoja-zapowiedz": [
+  {
+   "s": "Hop!",
+   "od": 120,
+   "do": 520
+  },
+  {
+   "s": "Na",
+   "od": 520,
+   "do": 560
+  },
+  {
+   "s": "scenę!",
+   "od": 560,
+   "do": 1110
+  },
+  {
+   "s": "Twoja",
+   "od": 1110,
+   "do": 1610
+  },
+  {
+   "s": "zapowiedź!",
+   "od": 1610,
+   "do": 2460
+  }
+ ],
+ "mumbo/pl-hurra": [
+  {
+   "s": "Hurra!",
+   "od": 130,
+   "do": 2000
+  }
+ ],
+ "mumbo/pl-i-jeszcze-raz-slimak-juz-zaczal-sie-klaniac-skonczy-jutro-a-": [
+  {
+   "s": "I",
+   "od": 90,
+   "do": 120
+  },
+  {
+   "s": "jeszcze",
+   "od": 120,
+   "do": 720
+  },
+  {
+   "s": "raz,",
+   "od": 720,
+   "do": 1210
+  },
+  {
+   "s": "ślimak",
+   "od": 1210,
+   "do": 1570
+  },
+  {
+   "s": "już",
+   "od": 1570,
+   "do": 1790
+  },
+  {
+   "s": "zaczął",
+   "od": 1790,
+   "do": 2220
+  },
+  {
+   "s": "się",
+   "od": 2220,
+   "do": 2430
+  },
+  {
+   "s": "kłaniać,",
+   "od": 2430,
+   "do": 3160
+  },
+  {
+   "s": "skończy",
+   "od": 3160,
+   "do": 3650
+  },
+  {
+   "s": "jutro,",
+   "od": 3650,
+   "do": 4180
+  },
+  {
+   "s": "a",
+   "od": 4180,
+   "do": 4530
+  },
+  {
+   "s": "naklejka",
+   "od": 4530,
+   "do": 4950
+  },
+  {
+   "s": "jest",
+   "od": 4950,
+   "do": 5300
+  },
+  {
+   "s": "dla",
+   "od": 5300,
+   "do": 5560
+  },
+  {
+   "s": "ciebie.",
+   "od": 5560,
+   "do": 6400
+  }
+ ],
+ "mumbo/pl-idzie-idzie-tylko-powolutku-zawolaj-go-jeszcze-raz": [
+  {
+   "s": "—",
+   "od": 50,
+   "do": 110
+  },
+  {
+   "s": "Idzie,",
+   "od": 110,
+   "do": 400
+  },
+  {
+   "s": "idzie,",
+   "od": 400,
+   "do": 780
+  },
+  {
+   "s": "tylko",
+   "od": 780,
+   "do": 1400
+  },
+  {
+   "s": "powolutku.",
+   "od": 1400,
+   "do": 2500
+  },
+  {
+   "s": "Zawołaj",
+   "od": 2500,
+   "do": 3130
+  },
+  {
+   "s": "go",
+   "od": 3130,
+   "do": 3430
+  },
+  {
+   "s": "jeszcze",
+   "od": 3430,
+   "do": 3950
+  },
+  {
+   "s": "raz.",
+   "od": 3950,
+   "do": 4520
+  }
+ ],
+ "mumbo/pl-idzie-rowno-jak-zegar-powiedz-tak-wolno-jak-on": [
+  {
+   "s": "Idzie",
+   "od": 110,
+   "do": 280
+  },
+  {
+   "s": "równo",
+   "od": 280,
+   "do": 560
+  },
+  {
+   "s": "jak",
+   "od": 560,
+   "do": 730
+  },
+  {
+   "s": "zegar.",
+   "od": 730,
+   "do": 1220
+  },
+  {
+   "s": "Powiedz",
+   "od": 1580,
+   "do": 1940
+  },
+  {
+   "s": "tak",
+   "od": 1940,
+   "do": 2270
+  },
+  {
+   "s": "wolno",
+   "od": 2270,
+   "do": 3140
+  },
+  {
+   "s": "jak",
+   "od": 3140,
+   "do": 3150
+  },
+  {
+   "s": "on.",
+   "od": 3150,
+   "do": 3700
+  }
+ ],
+ "mumbo/pl-ja-po-takim-mostku-o-nie-ja-ide-woda-uwaga-bedzie-plusk": [
+  {
+   "s": "Ja?",
+   "od": 120,
+   "do": 430
+  },
+  {
+   "s": "Po",
+   "od": 430,
+   "do": 940
+  },
+  {
+   "s": "takim",
+   "od": 940,
+   "do": 1080
+  },
+  {
+   "s": "mostku?",
+   "od": 1080,
+   "do": 1860
+  },
+  {
+   "s": "O",
+   "od": 2780,
+   "do": 2780
+  },
+  {
+   "s": "nie,",
+   "od": 2780,
+   "do": 2900
+  },
+  {
+   "s": "ja",
+   "od": 2900,
+   "do": 3090
+  },
+  {
+   "s": "idę",
+   "od": 3090,
+   "do": 3720
+  },
+  {
+   "s": "wodą.",
+   "od": 3720,
+   "do": 4660
+  },
+  {
+   "s": "Uwaga,",
+   "od": 4960,
+   "do": 5160
+  },
+  {
+   "s": "będzie",
+   "od": 5160,
+   "do": 5890
+  },
+  {
+   "s": "plusk.",
+   "od": 5890,
+   "do": 6220
+  }
+ ],
+ "mumbo/pl-jagnie-czyli": [
+  {
+   "s": "Jagnie,",
+   "od": 120,
+   "do": 1330
+  },
+  {
+   "s": "czyli...",
+   "od": 1330,
+   "do": 2040
+  }
+ ],
+ "mumbo/pl-jeden-plusk-ale-jaki-rowny-kto-to-byl-po-angielsku": [
+  {
+   "s": "Jeden",
+   "od": 80,
+   "do": 440
+  },
+  {
+   "s": "plusk,",
+   "od": 440,
+   "do": 970
+  },
+  {
+   "s": "ale",
+   "od": 970,
+   "do": 1230
+  },
+  {
+   "s": "jaki",
+   "od": 1230,
+   "do": 1560
+  },
+  {
+   "s": "równy?",
+   "od": 1560,
+   "do": 2260
+  },
+  {
+   "s": "Kto",
+   "od": 2720,
+   "do": 2720
+  },
+  {
+   "s": "to",
+   "od": 2720,
+   "do": 2830
+  },
+  {
+   "s": "był",
+   "od": 2830,
+   "do": 2890
+  },
+  {
+   "s": "po",
+   "od": 2890,
+   "do": 3050
+  },
+  {
+   "s": "angielsku?",
+   "od": 3050,
+   "do": 4020
+  }
+ ],
+ "mumbo/pl-jego-kopytka-odbijaja-sie-jak-dwa-listki-powiedz": [
+  {
+   "s": "Jego",
+   "od": 80,
+   "do": 340
+  },
+  {
+   "s": "kopytka",
+   "od": 340,
+   "do": 940
+  },
+  {
+   "s": "odbijają",
+   "od": 940,
+   "do": 1630
+  },
+  {
+   "s": "się",
+   "od": 1630,
+   "do": 1890
+  },
+  {
+   "s": "jak",
+   "od": 1890,
+   "do": 2150
+  },
+  {
+   "s": "dwa",
+   "od": 2150,
+   "do": 2410
+  },
+  {
+   "s": "listki,",
+   "od": 2410,
+   "do": 3290
+  },
+  {
+   "s": "powiedz.",
+   "od": 3290,
+   "do": 3880
+  }
+ ],
+ "mumbo/pl-jej-cwiczenie-rece-i-nogi-szeroko-jak-gwiazda-i-powiedz": [
+  {
+   "s": "Jej",
+   "od": 120,
+   "do": 310
+  },
+  {
+   "s": "ćwiczenie,",
+   "od": 310,
+   "do": 1730
+  },
+  {
+   "s": "ręce",
+   "od": 1730,
+   "do": 2320
+  },
+  {
+   "s": "i",
+   "od": 2320,
+   "do": 2630
+  },
+  {
+   "s": "nogi",
+   "od": 2630,
+   "do": 2840
+  },
+  {
+   "s": "szeroko",
+   "od": 2840,
+   "do": 3600
+  },
+  {
+   "s": "jak",
+   "od": 3600,
+   "do": 3940
+  },
+  {
+   "s": "gwiazda.",
+   "od": 3940,
+   "do": 4760
+  },
+  {
+   "s": "I",
+   "od": 5100,
+   "do": 5210
+  },
+  {
+   "s": "powiedz.",
+   "od": 5210,
+   "do": 5620
+  }
+ ],
+ "mumbo/pl-jelen": [
+  {
+   "s": "Jeleń.",
+   "od": 130,
+   "do": 760
+  }
+ ],
+ "mumbo/pl-juz-sa-troje-chetnych-i-kazdy-chce-byc-pierwszy": [
+  {
+   "s": "Już",
+   "od": 120,
+   "do": 340
+  },
+  {
+   "s": "są",
+   "od": 340,
+   "do": 570
+  },
+  {
+   "s": "troje",
+   "od": 570,
+   "do": 1240
+  },
+  {
+   "s": "chętnych",
+   "od": 1240,
+   "do": 2110
+  },
+  {
+   "s": "i",
+   "od": 2110,
+   "do": 2510
+  },
+  {
+   "s": "każdy",
+   "od": 2510,
+   "do": 2660
+  },
+  {
+   "s": "chce",
+   "od": 2660,
+   "do": 2940
+  },
+  {
+   "s": "być",
+   "od": 2940,
+   "do": 3190
+  },
+  {
+   "s": "pierwszy.",
+   "od": 3190,
+   "do": 3880
+  }
+ ],
+ "mumbo/pl-kap-kap-kap-deszcz-leje-mi-sie-prosto-do-oczu-i-nic-nie-widz": [
+  {
+   "s": "Kap,",
+   "od": 120,
+   "do": 430
+  },
+  {
+   "s": "kap,",
+   "od": 430,
+   "do": 860
+  },
+  {
+   "s": "kap.",
+   "od": 860,
+   "do": 1390
+  },
+  {
+   "s": "Deszcz",
+   "od": 1390,
+   "do": 2010
+  },
+  {
+   "s": "leje",
+   "od": 2010,
+   "do": 2160
+  },
+  {
+   "s": "mi",
+   "od": 2160,
+   "do": 2310
+  },
+  {
+   "s": "się",
+   "od": 2310,
+   "do": 2540
+  },
+  {
+   "s": "prosto",
+   "od": 2540,
+   "do": 3000
+  },
+  {
+   "s": "do",
+   "od": 3000,
+   "do": 3150
+  },
+  {
+   "s": "oczu",
+   "od": 3150,
+   "do": 3440
+  },
+  {
+   "s": "i",
+   "od": 3440,
+   "do": 3510
+  },
+  {
+   "s": "nic",
+   "od": 3510,
+   "do": 3780
+  },
+  {
+   "s": "nie",
+   "od": 3780,
+   "do": 3970
+  },
+  {
+   "s": "widzę.",
+   "od": 3970,
+   "do": 4710
+  },
+  {
+   "s": "Musisz",
+   "od": 4710,
+   "do": 5220
+  },
+  {
+   "s": "mi",
+   "od": 5220,
+   "do": 5390
+  },
+  {
+   "s": "pomóc.",
+   "od": 5390,
+   "do": 6100
+  }
+ ],
+ "mumbo/pl-kladzie-sie-grzecznie-z-boku-powtorz-za-mna": [
+  {
+   "s": "Kładzie",
+   "od": 80,
+   "do": 540
+  },
+  {
+   "s": "się",
+   "od": 540,
+   "do": 780
+  },
+  {
+   "s": "grzecznie",
+   "od": 780,
+   "do": 1480
+  },
+  {
+   "s": "z",
+   "od": 1480,
+   "do": 1560
+  },
+  {
+   "s": "boku.",
+   "od": 1560,
+   "do": 1920
+  },
+  {
+   "s": "Powtórz",
+   "od": 2440,
+   "do": 2560
+  },
+  {
+   "s": "za",
+   "od": 2560,
+   "do": 2730
+  },
+  {
+   "s": "mną.",
+   "od": 2730,
+   "do": 3280
+  }
+ ],
+ "mumbo/pl-kot": [
+  {
+   "s": "Kort.",
+   "od": 100,
+   "do": 720
+  }
+ ],
+ "mumbo/pl-kret": [
+  {
+   "s": "KRET",
+   "od": 120,
+   "do": 1400
+  }
+ ],
+ "mumbo/pl-krolik": [
+  {
+   "s": "Krolik",
+   "od": 120,
+   "do": 740
+  }
+ ],
+ "mumbo/pl-kto-pod-nia-stanie-ten-idzie-powiedz": [
+  {
+   "s": "Kto",
+   "od": 70,
+   "do": 250
+  },
+  {
+   "s": "pod",
+   "od": 250,
+   "do": 440
+  },
+  {
+   "s": "nią",
+   "od": 440,
+   "do": 630
+  },
+  {
+   "s": "stanie,",
+   "od": 630,
+   "do": 1200
+  },
+  {
+   "s": "ten",
+   "od": 1200,
+   "do": 1770
+  },
+  {
+   "s": "idzie.",
+   "od": 1770,
+   "do": 2480
+  },
+  {
+   "s": "Powiedz.",
+   "od": 2900,
+   "do": 3380
+  }
+ ],
+ "mumbo/pl-ktos-piszczy-do-nas-z-drugiego-brzegu-kto-to": [
+  {
+   "s": "Ktoś",
+   "od": 70,
+   "do": 280
+  },
+  {
+   "s": "piszczy",
+   "od": 280,
+   "do": 770
+  },
+  {
+   "s": "do",
+   "od": 770,
+   "do": 920
+  },
+  {
+   "s": "nas",
+   "od": 920,
+   "do": 1120
+  },
+  {
+   "s": "z",
+   "od": 1120,
+   "do": 1190
+  },
+  {
+   "s": "drugiego",
+   "od": 1190,
+   "do": 1770
+  },
+  {
+   "s": "brzegu.",
+   "od": 1770,
+   "do": 2260
+  },
+  {
+   "s": "Kto",
+   "od": 2560,
+   "do": 2670
+  },
+  {
+   "s": "to?",
+   "od": 2670,
+   "do": 2980
+  }
+ ],
+ "mumbo/pl-ktos-puszcza-babelki-i-czeka-na-swoja-kolej-kto-to": [
+  {
+   "s": "Ktoś",
+   "od": 90,
+   "do": 370
+  },
+  {
+   "s": "puszcza",
+   "od": 370,
+   "do": 1040
+  },
+  {
+   "s": "bąbelki",
+   "od": 1040,
+   "do": 1760
+  },
+  {
+   "s": "i",
+   "od": 1760,
+   "do": 1840
+  },
+  {
+   "s": "czeka",
+   "od": 1840,
+   "do": 2270
+  },
+  {
+   "s": "na",
+   "od": 2270,
+   "do": 2400
+  },
+  {
+   "s": "swoją",
+   "od": 2400,
+   "do": 2810
+  },
+  {
+   "s": "kolej.",
+   "od": 2810,
+   "do": 3240
+  },
+  {
+   "s": "Kto",
+   "od": 3700,
+   "do": 3760
+  },
+  {
+   "s": "to?",
+   "od": 3760,
+   "do": 4100
+  }
+ ],
+ "mumbo/pl-ladnie-powiedziane": [
+  {
+   "s": "Ładnie",
+   "od": 60,
+   "do": 460
+  },
+  {
+   "s": "powiedziane.",
+   "od": 460,
+   "do": 1340
+  }
+ ],
+ "mumbo/pl-mamy-dach-niebieski-po-angielsku": [
+  {
+   "s": "Mamy",
+   "od": 100,
+   "do": 420
+  },
+  {
+   "s": "dach,",
+   "od": 420,
+   "do": 1230
+  },
+  {
+   "s": "niebieski,",
+   "od": 1230,
+   "do": 2360
+  },
+  {
+   "s": "po",
+   "od": 2360,
+   "do": 2390
+  },
+  {
+   "s": "angielsku.",
+   "od": 2390,
+   "do": 3240
+  }
+ ],
+ "mumbo/pl-mamy-wszystkie-trzy-dotknij-niebieskiej-tablicy": [
+  {
+   "s": "Mamy",
+   "od": 90,
+   "do": 360
+  },
+  {
+   "s": "wszystkie",
+   "od": 360,
+   "do": 1220
+  },
+  {
+   "s": "trzy,",
+   "od": 1220,
+   "do": 2040
+  },
+  {
+   "s": "dotknij",
+   "od": 2040,
+   "do": 2400
+  },
+  {
+   "s": "niebieskiej",
+   "od": 2400,
+   "do": 3450
+  },
+  {
+   "s": "tablicy.",
+   "od": 3450,
+   "do": 4120
+  }
+ ],
+ "mumbo/pl-mowi-ze-teraz-ja-mam-przejsc-jak-ona-sie-nazywa-po-angielsku": [
+  {
+   "s": "Mówi,",
+   "od": 80,
+   "do": 480
+  },
+  {
+   "s": "że",
+   "od": 480,
+   "do": 640
+  },
+  {
+   "s": "teraz",
+   "od": 640,
+   "do": 1050
+  },
+  {
+   "s": "ja",
+   "od": 1050,
+   "do": 1210
+  },
+  {
+   "s": "mam",
+   "od": 1210,
+   "do": 1460
+  },
+  {
+   "s": "przejść.",
+   "od": 1460,
+   "do": 2100
+  },
+  {
+   "s": "Jak",
+   "od": 2720,
+   "do": 2800
+  },
+  {
+   "s": "ona",
+   "od": 2800,
+   "do": 2830
+  },
+  {
+   "s": "się",
+   "od": 2830,
+   "do": 3150
+  },
+  {
+   "s": "nazywa",
+   "od": 3150,
+   "do": 3860
+  },
+  {
+   "s": "po",
+   "od": 3860,
+   "do": 3970
+  },
+  {
+   "s": "angielsku?",
+   "od": 3970,
+   "do": 4680
+  }
+ ],
+ "mumbo/pl-moze-dla-mnie-dotknij-pudelka-posluchamy-co-jest-w-srodku": [
+  {
+   "s": "Może",
+   "od": 110,
+   "do": 250
+  },
+  {
+   "s": "dla",
+   "od": 250,
+   "do": 430
+  },
+  {
+   "s": "mnie.",
+   "od": 430,
+   "do": 880
+  },
+  {
+   "s": "Dotknij",
+   "od": 1560,
+   "do": 1640
+  },
+  {
+   "s": "pudełka.",
+   "od": 1640,
+   "do": 2540
+  },
+  {
+   "s": "Posłuchamy,",
+   "od": 2960,
+   "do": 3530
+  },
+  {
+   "s": "co",
+   "od": 3530,
+   "do": 3690
+  },
+  {
+   "s": "jest",
+   "od": 3690,
+   "do": 4100
+  },
+  {
+   "s": "w",
+   "od": 4100,
+   "do": 4430
+  },
+  {
+   "s": "środku.",
+   "od": 4430,
+   "do": 4880
+  }
+ ],
+ "mumbo/pl-moze-to-ona-tak-szelesci-dotknij-tej-rozowej-co-wystaje-z-zi": [
+  {
+   "s": "Może",
+   "od": 120,
+   "do": 270
+  },
+  {
+   "s": "to",
+   "od": 270,
+   "do": 400
+  },
+  {
+   "s": "ona",
+   "od": 400,
+   "do": 600
+  },
+  {
+   "s": "tak",
+   "od": 600,
+   "do": 810
+  },
+  {
+   "s": "szeleści?",
+   "od": 810,
+   "do": 1560
+  },
+  {
+   "s": "Dotknij",
+   "od": 2040,
+   "do": 2190
+  },
+  {
+   "s": "tej",
+   "od": 2190,
+   "do": 2460
+  },
+  {
+   "s": "różowej,",
+   "od": 2460,
+   "do": 3280
+  },
+  {
+   "s": "co",
+   "od": 3280,
+   "do": 3430
+  },
+  {
+   "s": "wystaje",
+   "od": 3430,
+   "do": 4020
+  },
+  {
+   "s": "z",
+   "od": 4020,
+   "do": 4040
+  },
+  {
+   "s": "ziemi.",
+   "od": 4040,
+   "do": 4660
+  }
+ ],
+ "mumbo/pl-mrowka": [
+  {
+   "s": "Mrówka",
+   "od": 120,
+   "do": 660
+  }
+ ],
+ "mumbo/pl-mysz": [
+  {
+   "s": "Miesz.",
+   "od": 110,
+   "do": 920
+  }
+ ],
+ "mumbo/pl-na-gorze-wisi-zwiniety-daszek-dotknij-go-to-sie-rozwinie": [
+  {
+   "s": "Na",
+   "od": 110,
+   "do": 160
+  },
+  {
+   "s": "górze",
+   "od": 160,
+   "do": 560
+  },
+  {
+   "s": "wisi",
+   "od": 560,
+   "do": 880
+  },
+  {
+   "s": "zwinięty",
+   "od": 880,
+   "do": 1520
+  },
+  {
+   "s": "daszek.",
+   "od": 1520,
+   "do": 2040
+  },
+  {
+   "s": "Dotknij",
+   "od": 2920,
+   "do": 3030
+  },
+  {
+   "s": "go,",
+   "od": 3030,
+   "do": 3560
+  },
+  {
+   "s": "to",
+   "od": 3560,
+   "do": 3740
+  },
+  {
+   "s": "się",
+   "od": 3740,
+   "do": 4010
+  },
+  {
+   "s": "rozwinie.",
+   "od": 4010,
+   "do": 5040
+  }
+ ],
+ "mumbo/pl-nareszcie-cos-widze-to-gdzie-jest-ten-moj-rodzynek": [
+  {
+   "s": "Nareszcie",
+   "od": 110,
+   "do": 660
+  },
+  {
+   "s": "coś",
+   "od": 660,
+   "do": 880
+  },
+  {
+   "s": "widzę.",
+   "od": 880,
+   "do": 1680
+  },
+  {
+   "s": "To",
+   "od": 1680,
+   "do": 1760
+  },
+  {
+   "s": "gdzie",
+   "od": 1760,
+   "do": 2090
+  },
+  {
+   "s": "jest",
+   "od": 2090,
+   "do": 2380
+  },
+  {
+   "s": "ten",
+   "od": 2380,
+   "do": 2660
+  },
+  {
+   "s": "mój",
+   "od": 2660,
+   "do": 2830
+  },
+  {
+   "s": "rodzynek?",
+   "od": 2830,
+   "do": 3760
+  }
+ ],
+ "mumbo/pl-nie-ona-kopie-cichutko-jak-nikt-szepnij": [
+  {
+   "s": "Nie,",
+   "od": 110,
+   "do": 450
+  },
+  {
+   "s": "ona",
+   "od": 450,
+   "do": 770
+  },
+  {
+   "s": "kopie",
+   "od": 770,
+   "do": 1170
+  },
+  {
+   "s": "cichutko",
+   "od": 1170,
+   "do": 1890
+  },
+  {
+   "s": "jak",
+   "od": 1890,
+   "do": 2160
+  },
+  {
+   "s": "nikt.",
+   "od": 2160,
+   "do": 2540
+  },
+  {
+   "s": "Szepnij.",
+   "od": 3000,
+   "do": 3660
+  }
+ ],
+ "mumbo/pl-nie-tak-predko-pip-kto-tam-dopiero-szuka-swojego-kamienia": [
+  {
+   "s": "Nie",
+   "od": 110,
+   "do": 230
+  },
+  {
+   "s": "tak",
+   "od": 230,
+   "do": 460
+  },
+  {
+   "s": "prędko,",
+   "od": 460,
+   "do": 1060
+  },
+  {
+   "s": "Pip.",
+   "od": 1060,
+   "do": 1580
+  },
+  {
+   "s": "Kto",
+   "od": 1580,
+   "do": 1760
+  },
+  {
+   "s": "tam",
+   "od": 1760,
+   "do": 1890
+  },
+  {
+   "s": "dopiero",
+   "od": 1890,
+   "do": 2300
+  },
+  {
+   "s": "szuka",
+   "od": 2300,
+   "do": 2600
+  },
+  {
+   "s": "swojego",
+   "od": 2600,
+   "do": 3060
+  },
+  {
+   "s": "kamienia?",
+   "od": 3060,
+   "do": 3720
+  }
+ ],
+ "mumbo/pl-niebieski-to": [
+  {
+   "s": "Niebieski",
+   "od": 120,
+   "do": 740
+  },
+  {
+   "s": "to.",
+   "od": 740,
+   "do": 1180
+  }
+ ],
+ "mumbo/pl-no-i-pieknie": [
+  {
+   "s": "No",
+   "od": 110,
+   "do": 180
+  },
+  {
+   "s": "i",
+   "od": 180,
+   "do": 270
+  },
+  {
+   "s": "pięknie.",
+   "od": 270,
+   "do": 1200
+  }
+ ],
+ "mumbo/pl-no-pieknie-leci-trzeci-chetny-kto-to": [
+  {
+   "s": "No",
+   "od": 110,
+   "do": 210
+  },
+  {
+   "s": "pięknie,",
+   "od": 210,
+   "do": 1340
+  },
+  {
+   "s": "leci",
+   "od": 1340,
+   "do": 1530
+  },
+  {
+   "s": "trzeci",
+   "od": 1530,
+   "do": 2100
+  },
+  {
+   "s": "chętny.",
+   "od": 2100,
+   "do": 2680
+  },
+  {
+   "s": "Kto",
+   "od": 3240,
+   "do": 3300
+  },
+  {
+   "s": "to?",
+   "od": 3300,
+   "do": 3700
+  }
+ ],
+ "mumbo/pl-o-jaki-piekny-kwiatek-tylko-czemu-on-macha-platkami-dotknij-": [
+  {
+   "s": "O,",
+   "od": 80,
+   "do": 250
+  },
+  {
+   "s": "jaki",
+   "od": 250,
+   "do": 830
+  },
+  {
+   "s": "piękny",
+   "od": 830,
+   "do": 1170
+  },
+  {
+   "s": "kwiatek!",
+   "od": 1170,
+   "do": 2040
+  },
+  {
+   "s": "Tylko",
+   "od": 2560,
+   "do": 2700
+  },
+  {
+   "s": "czemu",
+   "od": 2700,
+   "do": 3400
+  },
+  {
+   "s": "on",
+   "od": 3400,
+   "do": 3640
+  },
+  {
+   "s": "macha",
+   "od": 3640,
+   "do": 4000
+  },
+  {
+   "s": "płatkami?",
+   "od": 4000,
+   "do": 4800
+  },
+  {
+   "s": "Dotknij",
+   "od": 5420,
+   "do": 5530
+  },
+  {
+   "s": "go.",
+   "od": 5530,
+   "do": 6040
+  }
+ ],
+ "mumbo/pl-o-jeszcze-jeden-slad-ogromny-dotknij-go": [
+  {
+   "s": "O,",
+   "od": 90,
+   "do": 280
+  },
+  {
+   "s": "jeszcze",
+   "od": 280,
+   "do": 970
+  },
+  {
+   "s": "jeden",
+   "od": 970,
+   "do": 1440
+  },
+  {
+   "s": "ślad.",
+   "od": 1440,
+   "do": 2230
+  },
+  {
+   "s": "Ogromny.",
+   "od": 2230,
+   "do": 3090
+  },
+  {
+   "s": "Dotknij",
+   "od": 3090,
+   "do": 3810
+  },
+  {
+   "s": "go.",
+   "od": 3810,
+   "do": 4360
+  }
+ ],
+ "mumbo/pl-o-tak-lezenie-idzie-mi-swietnie-rece-szeroko-i-jeszcze-raz": [
+  {
+   "s": "–",
+   "od": 70,
+   "do": 120
+  },
+  {
+   "s": "O",
+   "od": 120,
+   "do": 140
+  },
+  {
+   "s": "tak,",
+   "od": 140,
+   "do": 490
+  },
+  {
+   "s": "leżenie",
+   "od": 490,
+   "do": 1070
+  },
+  {
+   "s": "idzie",
+   "od": 1070,
+   "do": 1340
+  },
+  {
+   "s": "mi",
+   "od": 1340,
+   "do": 1480
+  },
+  {
+   "s": "świetnie.",
+   "od": 1480,
+   "do": 2290
+  },
+  {
+   "s": "Ręce",
+   "od": 2290,
+   "do": 2990
+  },
+  {
+   "s": "szeroko",
+   "od": 2990,
+   "do": 3370
+  },
+  {
+   "s": "i",
+   "od": 3370,
+   "do": 3460
+  },
+  {
+   "s": "jeszcze",
+   "od": 3460,
+   "do": 4120
+  },
+  {
+   "s": "raz.",
+   "od": 4120,
+   "do": 4720
+  }
+ ],
+ "mumbo/pl-od-razu-lepiej-niebieski-to": [
+  {
+   "s": "Od",
+   "od": 120,
+   "do": 200
+  },
+  {
+   "s": "razu",
+   "od": 200,
+   "do": 600
+  },
+  {
+   "s": "lepiej,",
+   "od": 600,
+   "do": 1610
+  },
+  {
+   "s": "niebieski",
+   "od": 1610,
+   "do": 2390
+  },
+  {
+   "s": "to",
+   "od": 2390,
+   "do": 2620
+  }
+ ],
+ "mumbo/pl-oj-musze-sie-o-cos-oprzec-gdzie-jest-ta-niebieska-skalka": [
+  {
+   "s": "Oj,",
+   "od": 120,
+   "do": 320
+  },
+  {
+   "s": "muszę",
+   "od": 320,
+   "do": 890
+  },
+  {
+   "s": "się",
+   "od": 890,
+   "do": 960
+  },
+  {
+   "s": "o",
+   "od": 960,
+   "do": 1040
+  },
+  {
+   "s": "coś",
+   "od": 1040,
+   "do": 1280
+  },
+  {
+   "s": "oprzeć.",
+   "od": 1280,
+   "do": 2080
+  },
+  {
+   "s": "Gdzie",
+   "od": 2980,
+   "do": 3100
+  },
+  {
+   "s": "jest",
+   "od": 3100,
+   "do": 3130
+  },
+  {
+   "s": "ta",
+   "od": 3130,
+   "do": 3360
+  },
+  {
+   "s": "niebieska",
+   "od": 3360,
+   "do": 4440
+  },
+  {
+   "s": "skałka?",
+   "od": 4440,
+   "do": 5100
+  }
+ ],
+ "mumbo/pl-ojej-tedy-przyszedlem-to-moj-slad-udalo-sie-powiedz": [
+  {
+   "s": "Ojej,",
+   "od": 80,
+   "do": 470
+  },
+  {
+   "s": "tędy",
+   "od": 470,
+   "do": 910
+  },
+  {
+   "s": "przyszedłem.",
+   "od": 910,
+   "do": 1960
+  },
+  {
+   "s": "To",
+   "od": 1960,
+   "do": 2300
+  },
+  {
+   "s": "mój",
+   "od": 2300,
+   "do": 2470
+  },
+  {
+   "s": "ślad.",
+   "od": 2470,
+   "do": 3090
+  },
+  {
+   "s": "Udało",
+   "od": 3090,
+   "do": 3700
+  },
+  {
+   "s": "się.",
+   "od": 3700,
+   "do": 4200
+  },
+  {
+   "s": "Powiedz.",
+   "od": 4200,
+   "do": 5240
+  }
+ ],
+ "mumbo/pl-on-tez-slyszal-ze-grzechocze-powtorz": [
+  {
+   "s": "On",
+   "od": 120,
+   "do": 160
+  },
+  {
+   "s": "też",
+   "od": 160,
+   "do": 410
+  },
+  {
+   "s": "słyszał,",
+   "od": 410,
+   "do": 1430
+  },
+  {
+   "s": "że",
+   "od": 1430,
+   "do": 1630
+  },
+  {
+   "s": "grzechocze.",
+   "od": 1630,
+   "do": 2700
+  },
+  {
+   "s": "Powtórz.",
+   "od": 3120,
+   "do": 3680
+  }
+ ],
+ "mumbo/pl-on-wyciaga-szyje-wysoko-wysoko-zrob-tak-samo-i-powiedz": [
+  {
+   "s": "On",
+   "od": 120,
+   "do": 170
+  },
+  {
+   "s": "wyciąga",
+   "od": 170,
+   "do": 750
+  },
+  {
+   "s": "szyję",
+   "od": 750,
+   "do": 1160
+  },
+  {
+   "s": "wysoko,",
+   "od": 1160,
+   "do": 2090
+  },
+  {
+   "s": "wysoko.",
+   "od": 2090,
+   "do": 2680
+  },
+  {
+   "s": "Zrób",
+   "od": 3280,
+   "do": 3400
+  },
+  {
+   "s": "tak",
+   "od": 3400,
+   "do": 3610
+  },
+  {
+   "s": "samo",
+   "od": 3610,
+   "do": 4150
+  },
+  {
+   "s": "i",
+   "od": 4150,
+   "do": 4280
+  },
+  {
+   "s": "powiedz.",
+   "od": 4280,
+   "do": 5260
+  }
+ ],
+ "mumbo/pl-ona-macha-wszystkimi-ramionami-naraz-pomachaj-czym-masz-i-po": [
+  {
+   "s": "Ona",
+   "od": 120,
+   "do": 250
+  },
+  {
+   "s": "macha",
+   "od": 250,
+   "do": 670
+  },
+  {
+   "s": "wszystkimi",
+   "od": 670,
+   "do": 1520
+  },
+  {
+   "s": "ramionami",
+   "od": 1520,
+   "do": 2270
+  },
+  {
+   "s": "naraz.",
+   "od": 2270,
+   "do": 2760
+  },
+  {
+   "s": "Pomachaj,",
+   "od": 3140,
+   "do": 3720
+  },
+  {
+   "s": "czym",
+   "od": 3720,
+   "do": 4140
+  },
+  {
+   "s": "masz",
+   "od": 4140,
+   "do": 4490
+  },
+  {
+   "s": "i",
+   "od": 4490,
+   "do": 4580
+  },
+  {
+   "s": "powiedz.",
+   "od": 4580,
+   "do": 5600
+  }
+ ],
+ "mumbo/pl-osiem-ramion-i-zadne-sie-nie-placze-popatrz-tylko-po-angiels": [
+  {
+   "s": "Osiem",
+   "od": 100,
+   "do": 300
+  },
+  {
+   "s": "ramion",
+   "od": 300,
+   "do": 660
+  },
+  {
+   "s": "i",
+   "od": 660,
+   "do": 720
+  },
+  {
+   "s": "żadne",
+   "od": 720,
+   "do": 1020
+  },
+  {
+   "s": "się",
+   "od": 1020,
+   "do": 1200
+  },
+  {
+   "s": "nie",
+   "od": 1200,
+   "do": 1380
+  },
+  {
+   "s": "plącze.",
+   "od": 1380,
+   "do": 2000
+  },
+  {
+   "s": "Popatrz",
+   "od": 2420,
+   "do": 2530
+  },
+  {
+   "s": "tylko.",
+   "od": 2530,
+   "do": 3180
+  },
+  {
+   "s": "Po",
+   "od": 3180,
+   "do": 3350
+  },
+  {
+   "s": "angielsku.",
+   "od": 3350,
+   "do": 4380
+  }
+ ],
+ "mumbo/pl-osiol": [
+  {
+   "s": "Osioł.",
+   "od": 110,
+   "do": 680
+  }
+ ],
+ "mumbo/pl-osiolku-przesun-sie-troszeczke-ej-mialo-byc-troszeczke-wysze": [
+  {
+   "s": "Osiołku,",
+   "od": 120,
+   "do": 600
+  },
+  {
+   "s": "przesuń",
+   "od": 600,
+   "do": 1120
+  },
+  {
+   "s": "się",
+   "od": 1120,
+   "do": 1330
+  },
+  {
+   "s": "troszeczkę.",
+   "od": 1330,
+   "do": 2280
+  },
+  {
+   "s": "Ej,",
+   "od": 2640,
+   "do": 2760
+  },
+  {
+   "s": "miało",
+   "od": 2760,
+   "do": 3100
+  },
+  {
+   "s": "być",
+   "od": 3100,
+   "do": 3370
+  },
+  {
+   "s": "troszeczkę.",
+   "od": 3370,
+   "do": 4620
+  },
+  {
+   "s": "Wyszedł",
+   "od": 5260,
+   "do": 5380
+  },
+  {
+   "s": "na",
+   "od": 5380,
+   "do": 5460
+  },
+  {
+   "s": "samo",
+   "od": 5460,
+   "do": 5840
+  },
+  {
+   "s": "słońce.",
+   "od": 5840,
+   "do": 6740
+  }
+ ],
+ "mumbo/pl-osmiornica": [
+  {
+   "s": "Ośmiornica",
+   "od": 100,
+   "do": 1040
+  }
+ ],
+ "mumbo/pl-patrz-na-dnie-lezy-gwiazdka-dotknij-jej": [
+  {
+   "s": "Patrz,",
+   "od": 120,
+   "do": 790
+  },
+  {
+   "s": "na",
+   "od": 790,
+   "do": 830
+  },
+  {
+   "s": "dnie",
+   "od": 830,
+   "do": 1140
+  },
+  {
+   "s": "leży",
+   "od": 1140,
+   "do": 1660
+  },
+  {
+   "s": "gwiazdka.",
+   "od": 1660,
+   "do": 2520
+  },
+  {
+   "s": "Dotknij",
+   "od": 3060,
+   "do": 3180
+  },
+  {
+   "s": "jej.",
+   "od": 3180,
+   "do": 3720
+  }
+ ],
+ "mumbo/pl-pieknie-brzmi": [
+  {
+   "s": "Pięknie",
+   "od": 70,
+   "do": 500
+  },
+  {
+   "s": "brzmi.",
+   "od": 500,
+   "do": 1140
+  }
+ ],
+ "mumbo/pl-pierwszy-trener-juz-plynie-ma-domek-na-plecach-dotknij-go": [
+  {
+   "s": "Pierwszy",
+   "od": 110,
+   "do": 440
+  },
+  {
+   "s": "trener",
+   "od": 440,
+   "do": 770
+  },
+  {
+   "s": "już",
+   "od": 770,
+   "do": 1010
+  },
+  {
+   "s": "płynie.",
+   "od": 1010,
+   "do": 1580
+  },
+  {
+   "s": "Ma",
+   "od": 1580,
+   "do": 1650
+  },
+  {
+   "s": "domek",
+   "od": 1650,
+   "do": 1880
+  },
+  {
+   "s": "na",
+   "od": 1880,
+   "do": 2000
+  },
+  {
+   "s": "plecach.",
+   "od": 2000,
+   "do": 2620
+  },
+  {
+   "s": "Dotknij",
+   "od": 3020,
+   "do": 3160
+  },
+  {
+   "s": "go!",
+   "od": 3160,
+   "do": 3580
+  }
+ ],
+ "mumbo/pl-plask-ktos-mnie-ochlapal-kto-ma-ogon-jak-wioslo": [
+  {
+   "s": "Plask!",
+   "od": 120,
+   "do": 560
+  },
+  {
+   "s": "Ktoś",
+   "od": 560,
+   "do": 950
+  },
+  {
+   "s": "mnie",
+   "od": 950,
+   "do": 1290
+  },
+  {
+   "s": "ochlapał.",
+   "od": 1290,
+   "do": 2270
+  },
+  {
+   "s": "Kto",
+   "od": 2270,
+   "do": 2480
+  },
+  {
+   "s": "ma",
+   "od": 2480,
+   "do": 2620
+  },
+  {
+   "s": "ogon",
+   "od": 2620,
+   "do": 2900
+  },
+  {
+   "s": "jak",
+   "od": 2900,
+   "do": 3110
+  },
+  {
+   "s": "wiosło?",
+   "od": 3110,
+   "do": 3760
+  }
+ ],
+ "mumbo/pl-po-takiej-gimnastyce-nalezy-mi-sie-siodmy-nalesnik-a-tobie-n": [
+  {
+   "s": "Po",
+   "od": 100,
+   "do": 110
+  },
+  {
+   "s": "takiej",
+   "od": 110,
+   "do": 450
+  },
+  {
+   "s": "gimnastyce",
+   "od": 450,
+   "do": 1020
+  },
+  {
+   "s": "należy",
+   "od": 1020,
+   "do": 1340
+  },
+  {
+   "s": "mi",
+   "od": 1340,
+   "do": 1450
+  },
+  {
+   "s": "się",
+   "od": 1450,
+   "do": 1680
+  },
+  {
+   "s": "siódmy",
+   "od": 1680,
+   "do": 1980
+  },
+  {
+   "s": "nalesznik.",
+   "od": 1980,
+   "do": 2620
+  },
+  {
+   "s": "A",
+   "od": 3020,
+   "do": 3020
+  },
+  {
+   "s": "tobie",
+   "od": 3020,
+   "do": 3270
+  },
+  {
+   "s": "naklejka!",
+   "od": 3270,
+   "do": 4480
+  }
+ ],
+ "mumbo/pl-posluchaj-kto-mowi-ze-to-jego-paczka-dotknij-go": [
+  {
+   "s": "Posłuchaj",
+   "od": 110,
+   "do": 680
+  },
+  {
+   "s": "kto",
+   "od": 680,
+   "do": 750
+  },
+  {
+   "s": "mówi,",
+   "od": 750,
+   "do": 1120
+  },
+  {
+   "s": "że",
+   "od": 1120,
+   "do": 1250
+  },
+  {
+   "s": "to",
+   "od": 1250,
+   "do": 1360
+  },
+  {
+   "s": "jego",
+   "od": 1360,
+   "do": 1640
+  },
+  {
+   "s": "paczka,",
+   "od": 1640,
+   "do": 2440
+  },
+  {
+   "s": "dotknij",
+   "od": 2440,
+   "do": 3050
+  },
+  {
+   "s": "go.",
+   "od": 3050,
+   "do": 3280
+  }
+ ],
+ "mumbo/pl-posluchaj-kto-pierwszy-chce-do-cienia-dotknij-go": [
+  {
+   "s": "Posłuchaj,",
+   "od": 110,
+   "do": 510
+  },
+  {
+   "s": "kto",
+   "od": 510,
+   "do": 660
+  },
+  {
+   "s": "pierwszy",
+   "od": 660,
+   "do": 1050
+  },
+  {
+   "s": "chce",
+   "od": 1050,
+   "do": 1250
+  },
+  {
+   "s": "do",
+   "od": 1250,
+   "do": 1350
+  },
+  {
+   "s": "cienia,",
+   "od": 1350,
+   "do": 2120
+  },
+  {
+   "s": "dotknij",
+   "od": 2120,
+   "do": 2650
+  },
+  {
+   "s": "go.",
+   "od": 2650,
+   "do": 2880
+  }
+ ],
+ "mumbo/pl-potrzebny-nam-dyrygent-najlepiej-ten-kto-idzie-najwolniej-i-": [
+  {
+   "s": "Potrzebny",
+   "od": 110,
+   "do": 570
+  },
+  {
+   "s": "nam",
+   "od": 570,
+   "do": 750
+  },
+  {
+   "s": "dyrygent.",
+   "od": 750,
+   "do": 1520
+  },
+  {
+   "s": "Najlepiej",
+   "od": 1520,
+   "do": 2260
+  },
+  {
+   "s": "ten,",
+   "od": 2260,
+   "do": 2700
+  },
+  {
+   "s": "kto",
+   "od": 2700,
+   "do": 2920
+  },
+  {
+   "s": "idzie",
+   "od": 2920,
+   "do": 3340
+  },
+  {
+   "s": "najwolniej",
+   "od": 3340,
+   "do": 4170
+  },
+  {
+   "s": "i",
+   "od": 4170,
+   "do": 4250
+  },
+  {
+   "s": "nosi",
+   "od": 4250,
+   "do": 4640
+  },
+  {
+   "s": "domek",
+   "od": 4640,
+   "do": 4990
+  },
+  {
+   "s": "na",
+   "od": 4990,
+   "do": 5160
+  },
+  {
+   "s": "plecach.",
+   "od": 5160,
+   "do": 6100
+  }
+ ],
+ "mumbo/pl-powiedz-glosno": [
+  {
+   "s": "Powiedz",
+   "od": 120,
+   "do": 550
+  },
+  {
+   "s": "głośno.",
+   "od": 550,
+   "do": 1040
+  }
+ ],
+ "mumbo/pl-powiedz": [
+  {
+   "s": "Powiedz.",
+   "od": 120,
+   "do": 540
+  }
+ ],
+ "mumbo/pl-przebiegla-tak-lekko-ze-nic-nie-skrzypnelo-powiedz": [
+  {
+   "s": "Przebiegła",
+   "od": 120,
+   "do": 680
+  },
+  {
+   "s": "tak",
+   "od": 680,
+   "do": 850
+  },
+  {
+   "s": "lekko,",
+   "od": 850,
+   "do": 1440
+  },
+  {
+   "s": "że",
+   "od": 1440,
+   "do": 1630
+  },
+  {
+   "s": "nic",
+   "od": 1630,
+   "do": 1640
+  },
+  {
+   "s": "nie",
+   "od": 1640,
+   "do": 1840
+  },
+  {
+   "s": "skrzypnęło.",
+   "od": 1840,
+   "do": 2780
+  },
+  {
+   "s": "Powiedz.",
+   "od": 3140,
+   "do": 3560
+  }
+ ],
+ "mumbo/pl-przeglada-sie-w-jablku-jak-w-lusterku-przyjrzyj-sie-po-angie": [
+  {
+   "s": "Przegląda",
+   "od": 120,
+   "do": 580
+  },
+  {
+   "s": "się",
+   "od": 580,
+   "do": 780
+  },
+  {
+   "s": "w",
+   "od": 780,
+   "do": 870
+  },
+  {
+   "s": "jabłku",
+   "od": 870,
+   "do": 1240
+  },
+  {
+   "s": "jak",
+   "od": 1240,
+   "do": 1440
+  },
+  {
+   "s": "w",
+   "od": 1440,
+   "do": 1510
+  },
+  {
+   "s": "lusterku.",
+   "od": 1510,
+   "do": 2490
+  },
+  {
+   "s": "Przyjrzyj",
+   "od": 2490,
+   "do": 2800
+  },
+  {
+   "s": "się.",
+   "od": 2800,
+   "do": 3180
+  },
+  {
+   "s": "Po",
+   "od": 3180,
+   "do": 3710
+  },
+  {
+   "s": "angielsku.",
+   "od": 3710,
+   "do": 4700
+  }
+ ],
+ "mumbo/pl-przeprasza-i-juz-nie-bedzie-chlapal-no-prawie-powiedz": [
+  {
+   "s": "Przeprasza",
+   "od": 120,
+   "do": 800
+  },
+  {
+   "s": "i",
+   "od": 800,
+   "do": 950
+  },
+  {
+   "s": "już",
+   "od": 950,
+   "do": 1120
+  },
+  {
+   "s": "nie",
+   "od": 1120,
+   "do": 1370
+  },
+  {
+   "s": "będzie",
+   "od": 1370,
+   "do": 1900
+  },
+  {
+   "s": "chlapał.",
+   "od": 1900,
+   "do": 2520
+  },
+  {
+   "s": "No,",
+   "od": 2920,
+   "do": 3050
+  },
+  {
+   "s": "prawie,",
+   "od": 3050,
+   "do": 3870
+  },
+  {
+   "s": "powiedz.",
+   "od": 3870,
+   "do": 5000
+  }
+ ],
+ "mumbo/pl-przestalo-kapac-i-robi-sie-jasno-witaj-slonce-po-angielsku": [
+  {
+   "s": "Przestało",
+   "od": 120,
+   "do": 540
+  },
+  {
+   "s": "kapać",
+   "od": 540,
+   "do": 840
+  },
+  {
+   "s": "i",
+   "od": 840,
+   "do": 930
+  },
+  {
+   "s": "robi",
+   "od": 930,
+   "do": 1140
+  },
+  {
+   "s": "się",
+   "od": 1140,
+   "do": 1320
+  },
+  {
+   "s": "jasno.",
+   "od": 1320,
+   "do": 1860
+  },
+  {
+   "s": "Witaj",
+   "od": 2460,
+   "do": 2610
+  },
+  {
+   "s": "słońce.",
+   "od": 2610,
+   "do": 3750
+  },
+  {
+   "s": "Po",
+   "od": 3750,
+   "do": 3890
+  },
+  {
+   "s": "angielsku.",
+   "od": 3890,
+   "do": 4780
+  }
+ ],
+ "mumbo/pl-przeszedl-na-paluszkach-pochwal-go": [
+  {
+   "s": "Przeszedł",
+   "od": 120,
+   "do": 580
+  },
+  {
+   "s": "na",
+   "od": 580,
+   "do": 710
+  },
+  {
+   "s": "paluszkach?",
+   "od": 710,
+   "do": 1630
+  },
+  {
+   "s": "Pochwal",
+   "od": 1630,
+   "do": 2260
+  },
+  {
+   "s": "go.",
+   "od": 2260,
+   "do": 2580
+  }
+ ],
+ "mumbo/pl-pszczola": [
+  {
+   "s": "Pszczoła.",
+   "od": 110,
+   "do": 880
+  }
+ ],
+ "mumbo/pl-ptak": [
+  {
+   "s": "Ptak.",
+   "od": 120,
+   "do": 520
+  }
+ ],
+ "mumbo/pl-pusta-lodka-to": [
+  {
+   "s": "Pusta.",
+   "od": 60,
+   "do": 500
+  },
+  {
+   "s": "Łódka",
+   "od": 500,
+   "do": 1030
+  },
+  {
+   "s": "to.",
+   "od": 1030,
+   "do": 1600
+  }
+ ],
+ "mumbo/pl-raz-dwa-trzy-pilki-dotknij-pudelka-rozdajemy": [
+  {
+   "s": "Raz,",
+   "od": 110,
+   "do": 580
+  },
+  {
+   "s": "dwa,",
+   "od": 580,
+   "do": 1460
+  },
+  {
+   "s": "trzy",
+   "od": 1460,
+   "do": 1620
+  },
+  {
+   "s": "piłki.",
+   "od": 1620,
+   "do": 2220
+  },
+  {
+   "s": "Dotknij",
+   "od": 3200,
+   "do": 3220
+  },
+  {
+   "s": "pudełka,",
+   "od": 3220,
+   "do": 4280
+  },
+  {
+   "s": "rozdajemy.",
+   "od": 4280,
+   "do": 5220
+  }
+ ],
+ "mumbo/pl-rodzynek-mniam-hola-ten-rodzynek-ma-nogi-dotknij-go-zanim-uc": [
+  {
+   "s": "Rodzynek,",
+   "od": 120,
+   "do": 1180
+  },
+  {
+   "s": "mniam!",
+   "od": 1180,
+   "do": 1660
+  },
+  {
+   "s": "Hola,",
+   "od": 2500,
+   "do": 2620
+  },
+  {
+   "s": "ten",
+   "od": 2620,
+   "do": 2880
+  },
+  {
+   "s": "rodzynek",
+   "od": 2880,
+   "do": 4000
+  },
+  {
+   "s": "ma",
+   "od": 4000,
+   "do": 4170
+  },
+  {
+   "s": "nogi.",
+   "od": 4170,
+   "do": 4540
+  },
+  {
+   "s": "Dotknij",
+   "od": 5060,
+   "do": 5270
+  },
+  {
+   "s": "go,",
+   "od": 5270,
+   "do": 5700
+  },
+  {
+   "s": "zanim",
+   "od": 5700,
+   "do": 6140
+  },
+  {
+   "s": "ucieknie.",
+   "od": 6140,
+   "do": 6940
+  }
+ ],
+ "mumbo/pl-rozlozyl-sie-na-samym-srodku-jak-na-kanapie-powiedz": [
+  {
+   "s": "Rozłożył",
+   "od": 120,
+   "do": 500
+  },
+  {
+   "s": "się",
+   "od": 500,
+   "do": 670
+  },
+  {
+   "s": "na",
+   "od": 670,
+   "do": 800
+  },
+  {
+   "s": "samym",
+   "od": 800,
+   "do": 1110
+  },
+  {
+   "s": "środku",
+   "od": 1110,
+   "do": 1510
+  },
+  {
+   "s": "jak",
+   "od": 1510,
+   "do": 1670
+  },
+  {
+   "s": "na",
+   "od": 1670,
+   "do": 1790
+  },
+  {
+   "s": "kanapie.",
+   "od": 1790,
+   "do": 2320
+  },
+  {
+   "s": "Powiedz.",
+   "od": 2720,
+   "do": 3120
+  }
+ ],
+ "mumbo/pl-sapie-ale-sie-nie-poddaje-dotknij-go-to-ruszy": [
+  {
+   "s": "Sapie,",
+   "od": 130,
+   "do": 500
+  },
+  {
+   "s": "ale",
+   "od": 500,
+   "do": 940
+  },
+  {
+   "s": "się",
+   "od": 940,
+   "do": 1030
+  },
+  {
+   "s": "nie",
+   "od": 1030,
+   "do": 1160
+  },
+  {
+   "s": "poddaje.",
+   "od": 1160,
+   "do": 1940
+  },
+  {
+   "s": "Dotknij",
+   "od": 2320,
+   "do": 2500
+  },
+  {
+   "s": "go,",
+   "od": 2500,
+   "do": 2820
+  },
+  {
+   "s": "to",
+   "od": 2820,
+   "do": 2970
+  },
+  {
+   "s": "ruszy.",
+   "od": 2970,
+   "do": 3680
+  }
+ ],
+ "mumbo/pl-slicznie": [
+  {
+   "s": "Ślicznie.",
+   "od": 60,
+   "do": 720
+  }
+ ],
+ "mumbo/pl-slimak": [
+  {
+   "s": "Ślimak",
+   "od": 130,
+   "do": 1360
+  }
+ ],
+ "mumbo/pl-slyszysz-jak-ktos-tupie-dotknij-jego-karty": [
+  {
+   "s": "Słyszysz,",
+   "od": 70,
+   "do": 690
+  },
+  {
+   "s": "jak",
+   "od": 690,
+   "do": 910
+  },
+  {
+   "s": "ktoś",
+   "od": 910,
+   "do": 1190
+  },
+  {
+   "s": "tupie?",
+   "od": 1190,
+   "do": 1800
+  },
+  {
+   "s": "Dotknij",
+   "od": 1800,
+   "do": 2580
+  },
+  {
+   "s": "jego",
+   "od": 2580,
+   "do": 2850
+  },
+  {
+   "s": "karty.",
+   "od": 2850,
+   "do": 3640
+  }
+ ],
+ "mumbo/pl-sowa": [
+  {
+   "s": "Sowa",
+   "od": 140,
+   "do": 1000
+  }
+ ],
+ "mumbo/pl-sprobuj-powolutku": [
+  {
+   "s": "Spróbuj",
+   "od": 130,
+   "do": 530
+  },
+  {
+   "s": "powolutku.",
+   "od": 530,
+   "do": 1480
+  }
+ ],
+ "mumbo/pl-sprobujmy-jeszcze-raz": [
+  {
+   "s": "Spróbujmy",
+   "od": 120,
+   "do": 630
+  },
+  {
+   "s": "jeszcze",
+   "od": 630,
+   "do": 1120
+  },
+  {
+   "s": "raz.",
+   "od": 1120,
+   "do": 1560
+  }
+ ],
+ "mumbo/pl-stop-stop-kazdy-gra-co-innego-a-pip-pogania-to-nie-koncert-t": [
+  {
+   "s": "Stop,",
+   "od": 120,
+   "do": 530
+  },
+  {
+   "s": "stop.",
+   "od": 530,
+   "do": 1260
+  },
+  {
+   "s": "Każdy",
+   "od": 1260,
+   "do": 1470
+  },
+  {
+   "s": "gra",
+   "od": 1470,
+   "do": 1690
+  },
+  {
+   "s": "co",
+   "od": 1690,
+   "do": 1830
+  },
+  {
+   "s": "innego,",
+   "od": 1830,
+   "do": 2460
+  },
+  {
+   "s": "a",
+   "od": 2460,
+   "do": 2640
+  },
+  {
+   "s": "Pip",
+   "od": 2640,
+   "do": 3020
+  },
+  {
+   "s": "pogania.",
+   "od": 3020,
+   "do": 4020
+  },
+  {
+   "s": "To",
+   "od": 4660,
+   "do": 4660
+  },
+  {
+   "s": "nie",
+   "od": 4660,
+   "do": 4760
+  },
+  {
+   "s": "koncert,",
+   "od": 4760,
+   "do": 5310
+  },
+  {
+   "s": "to",
+   "od": 5310,
+   "do": 5580
+  },
+  {
+   "s": "zupa.",
+   "od": 5580,
+   "do": 6180
+  }
+ ],
+ "mumbo/pl-super": [
+  {
+   "s": "Super!",
+   "od": 150,
+   "do": 540
+  }
+ ],
+ "mumbo/pl-swietnie": [
+  {
+   "s": "Świetnie!",
+   "od": 90,
+   "do": 1080
+  }
+ ],
+ "mumbo/pl-szedl-na-sam-wech-ale-trafil-powtorz": [
+  {
+   "s": "Szedł",
+   "od": 100,
+   "do": 480
+  },
+  {
+   "s": "na",
+   "od": 480,
+   "do": 680
+  },
+  {
+   "s": "sam",
+   "od": 680,
+   "do": 980
+  },
+  {
+   "s": "węch,",
+   "od": 980,
+   "do": 1680
+  },
+  {
+   "s": "ale",
+   "od": 1680,
+   "do": 1760
+  },
+  {
+   "s": "trafił.",
+   "od": 1760,
+   "do": 2440
+  },
+  {
+   "s": "Powtórz.",
+   "od": 3100,
+   "do": 3680
+  }
+ ],
+ "mumbo/pl-tak-jest": [
+  {
+   "s": "Tak",
+   "od": 120,
+   "do": 310
+  },
+  {
+   "s": "jest.",
+   "od": 310,
+   "do": 700
+  }
+ ],
+ "mumbo/pl-tak-trzymaj": [
+  {
+   "s": "Tak,",
+   "od": 120,
+   "do": 520
+  },
+  {
+   "s": "trzymaj!",
+   "od": 520,
+   "do": 1580
+  }
+ ],
+ "mumbo/pl-te-slady-nagle-sie-urywaja-kto-idzie-idzie-i-znika-dotknij-j": [
+  {
+   "s": "Te",
+   "od": 110,
+   "do": 150
+  },
+  {
+   "s": "ślady",
+   "od": 150,
+   "do": 560
+  },
+  {
+   "s": "nagle",
+   "od": 560,
+   "do": 900
+  },
+  {
+   "s": "się",
+   "od": 900,
+   "do": 1130
+  },
+  {
+   "s": "urywają.",
+   "od": 1130,
+   "do": 1740
+  },
+  {
+   "s": "Kto",
+   "od": 2140,
+   "do": 2250
+  },
+  {
+   "s": "idzie,",
+   "od": 2250,
+   "do": 2860
+  },
+  {
+   "s": "idzie",
+   "od": 2860,
+   "do": 3620
+  },
+  {
+   "s": "i",
+   "od": 3620,
+   "do": 3720
+  },
+  {
+   "s": "znika.",
+   "od": 3720,
+   "do": 4600
+  },
+  {
+   "s": "Dotknij",
+   "od": 5320,
+   "do": 5480
+  },
+  {
+   "s": "jej",
+   "od": 5480,
+   "do": 5870
+  },
+  {
+   "s": "karty.",
+   "od": 5870,
+   "do": 6880
+  }
+ ],
+ "mumbo/pl-ten-mostek-jest-stary-i-skrzypi-moze-po-nim-isc-tylko-jeden-": [
+  {
+   "s": "Ten",
+   "od": 120,
+   "do": 230
+  },
+  {
+   "s": "mostek",
+   "od": 230,
+   "do": 750
+  },
+  {
+   "s": "jest",
+   "od": 750,
+   "do": 1020
+  },
+  {
+   "s": "stary",
+   "od": 1020,
+   "do": 1380
+  },
+  {
+   "s": "i",
+   "od": 1380,
+   "do": 1450
+  },
+  {
+   "s": "skrzypi.",
+   "od": 1450,
+   "do": 2040
+  },
+  {
+   "s": "Może",
+   "od": 3040,
+   "do": 3160
+  },
+  {
+   "s": "po",
+   "od": 3160,
+   "do": 3370
+  },
+  {
+   "s": "nim",
+   "od": 3370,
+   "do": 4060
+  },
+  {
+   "s": "iść",
+   "od": 4060,
+   "do": 4520
+  },
+  {
+   "s": "tylko",
+   "od": 4520,
+   "do": 4780
+  },
+  {
+   "s": "jeden",
+   "od": 4780,
+   "do": 5040
+  },
+  {
+   "s": "zwierzak",
+   "od": 5040,
+   "do": 5450
+  },
+  {
+   "s": "naraz.",
+   "od": 5450,
+   "do": 5900
+  }
+ ],
+ "mumbo/pl-teraz-ten-czarny-co-ma-wielkie-lapy-do-kopania": [
+  {
+   "s": "Teraz",
+   "od": 120,
+   "do": 390
+  },
+  {
+   "s": "ten",
+   "od": 390,
+   "do": 640
+  },
+  {
+   "s": "czarny,",
+   "od": 640,
+   "do": 1300
+  },
+  {
+   "s": "co",
+   "od": 1300,
+   "do": 1430
+  },
+  {
+   "s": "ma",
+   "od": 1430,
+   "do": 1560
+  },
+  {
+   "s": "wielkie",
+   "od": 1560,
+   "do": 2070
+  },
+  {
+   "s": "łapy",
+   "od": 2070,
+   "do": 2260
+  },
+  {
+   "s": "do",
+   "od": 2260,
+   "do": 2390
+  },
+  {
+   "s": "kopania.",
+   "od": 2390,
+   "do": 3060
+  }
+ ],
+ "mumbo/pl-tez-sprobuje-lewa-lapa-prawa-lapa-noga-druga-noga-bec-nog-ma": [
+  {
+   "s": "Też",
+   "od": 120,
+   "do": 230
+  },
+  {
+   "s": "spróbuję.",
+   "od": 230,
+   "do": 1270
+  },
+  {
+   "s": "Lewa",
+   "od": 1270,
+   "do": 1420
+  },
+  {
+   "s": "łapa,",
+   "od": 1420,
+   "do": 1900
+  },
+  {
+   "s": "prawa",
+   "od": 1900,
+   "do": 2430
+  },
+  {
+   "s": "łapa,",
+   "od": 2430,
+   "do": 3040
+  },
+  {
+   "s": "noga,",
+   "od": 3040,
+   "do": 3920
+  },
+  {
+   "s": "druga",
+   "od": 3920,
+   "do": 4440
+  },
+  {
+   "s": "noga,",
+   "od": 4440,
+   "do": 5100
+  },
+  {
+   "s": "bęc.",
+   "od": 5100,
+   "do": 6060
+  },
+  {
+   "s": "Nóg",
+   "od": 6060,
+   "do": 6550
+  },
+  {
+   "s": "mam",
+   "od": 6550,
+   "do": 6580
+  },
+  {
+   "s": "jednak",
+   "od": 6580,
+   "do": 7050
+  },
+  {
+   "s": "za",
+   "od": 7050,
+   "do": 7210
+  },
+  {
+   "s": "mało.",
+   "od": 7210,
+   "do": 7820
+  }
+ ],
+ "mumbo/pl-to-motyl": [
+  {
+   "s": "To",
+   "od": 110,
+   "do": 200
+  },
+  {
+   "s": "motyl.",
+   "od": 200,
+   "do": 700
+  }
+ ],
+ "mumbo/pl-to-on-tak-szelesci-skrzydlami-a-teraz-usiadl-na-moim-jablku-": [
+  {
+   "s": "To",
+   "od": 120,
+   "do": 130
+  },
+  {
+   "s": "on",
+   "od": 130,
+   "do": 260
+  },
+  {
+   "s": "tak",
+   "od": 260,
+   "do": 460
+  },
+  {
+   "s": "szeleści",
+   "od": 460,
+   "do": 980
+  },
+  {
+   "s": "skrzydłami,",
+   "od": 980,
+   "do": 1940
+  },
+  {
+   "s": "a",
+   "od": 1940,
+   "do": 2060
+  },
+  {
+   "s": "teraz",
+   "od": 2060,
+   "do": 2320
+  },
+  {
+   "s": "usiadł",
+   "od": 2320,
+   "do": 2770
+  },
+  {
+   "s": "na",
+   "od": 2770,
+   "do": 2920
+  },
+  {
+   "s": "moim",
+   "od": 2920,
+   "do": 3220
+  },
+  {
+   "s": "jabłku.",
+   "od": 3220,
+   "do": 3960
+  },
+  {
+   "s": "Powiedz.",
+   "od": 4320,
+   "do": 4780
+  }
+ ],
+ "mumbo/pl-to-przywitajmy-sie-jeszcze-raz-juz-ze-wszystkimi-czesc-wam-p": [
+  {
+   "s": "To",
+   "od": 120,
+   "do": 120
+  },
+  {
+   "s": "przywitajmy",
+   "od": 120,
+   "do": 740
+  },
+  {
+   "s": "się",
+   "od": 740,
+   "do": 920
+  },
+  {
+   "s": "jeszcze",
+   "od": 920,
+   "do": 1330
+  },
+  {
+   "s": "raz,",
+   "od": 1330,
+   "do": 1920
+  },
+  {
+   "s": "już",
+   "od": 1920,
+   "do": 1970
+  },
+  {
+   "s": "ze",
+   "od": 1970,
+   "do": 2060
+  },
+  {
+   "s": "wszystkimi.",
+   "od": 2060,
+   "do": 2820
+  },
+  {
+   "s": "Cześć",
+   "od": 3440,
+   "do": 3500
+  },
+  {
+   "s": "Wam,",
+   "od": 3500,
+   "do": 3670
+  },
+  {
+   "s": "po",
+   "od": 3670,
+   "do": 3840
+  },
+  {
+   "s": "angielsku.",
+   "od": 3840,
+   "do": 4920
+  }
+ ],
+ "mumbo/pl-to-rozgwiazda": [
+  {
+   "s": "To",
+   "od": 120,
+   "do": 160
+  },
+  {
+   "s": "rozgwiazda.",
+   "od": 160,
+   "do": 1220
+  }
+ ],
+ "mumbo/pl-trzy-nosy-i-szesc-uszu-w-cieniu-wszystko-gotowe-po-angielsku": [
+  {
+   "s": "Trzy",
+   "od": 120,
+   "do": 360
+  },
+  {
+   "s": "nosy",
+   "od": 360,
+   "do": 720
+  },
+  {
+   "s": "i",
+   "od": 720,
+   "do": 820
+  },
+  {
+   "s": "sześć",
+   "od": 820,
+   "do": 1270
+  },
+  {
+   "s": "uszu",
+   "od": 1270,
+   "do": 1630
+  },
+  {
+   "s": "w",
+   "od": 1630,
+   "do": 1720
+  },
+  {
+   "s": "cieniu.",
+   "od": 1720,
+   "do": 2660
+  },
+  {
+   "s": "Wszystko",
+   "od": 2660,
+   "do": 3190
+  },
+  {
+   "s": "gotowe.",
+   "od": 3190,
+   "do": 3890
+  },
+  {
+   "s": "Po",
+   "od": 3890,
+   "do": 4300
+  },
+  {
+   "s": "angielsku.",
+   "od": 4300,
+   "do": 5180
+  }
+ ],
+ "mumbo/pl-uff-ale-grzeje-nawet-nos-mam-goracy-potrzebny-nam-cien-i-to-": [
+  {
+   "s": "Uff,",
+   "od": 100,
+   "do": 420
+  },
+  {
+   "s": "ale",
+   "od": 420,
+   "do": 1000
+  },
+  {
+   "s": "grzeje.",
+   "od": 1000,
+   "do": 1680
+  },
+  {
+   "s": "Nawet",
+   "od": 1680,
+   "do": 2270
+  },
+  {
+   "s": "nos",
+   "od": 2270,
+   "do": 2620
+  },
+  {
+   "s": "mam",
+   "od": 2620,
+   "do": 2910
+  },
+  {
+   "s": "gorący.",
+   "od": 2910,
+   "do": 3880
+  },
+  {
+   "s": "Potrzebny",
+   "od": 3880,
+   "do": 4820
+  },
+  {
+   "s": "nam",
+   "od": 4820,
+   "do": 5120
+  },
+  {
+   "s": "cień",
+   "od": 5120,
+   "do": 5520
+  },
+  {
+   "s": "i",
+   "od": 5520,
+   "do": 5620
+  },
+  {
+   "s": "to",
+   "od": 5620,
+   "do": 6050
+  },
+  {
+   "s": "szybko.",
+   "od": 6050,
+   "do": 6800
+  }
+ ],
+ "mumbo/pl-usiadl-przy-pudelku-i-czeka-powiedz": [
+  {
+   "s": "Usiadł",
+   "od": 110,
+   "do": 450
+  },
+  {
+   "s": "przy",
+   "od": 450,
+   "do": 820
+  },
+  {
+   "s": "pudełku",
+   "od": 820,
+   "do": 1340
+  },
+  {
+   "s": "i",
+   "od": 1340,
+   "do": 1700
+  },
+  {
+   "s": "czeka.",
+   "od": 1700,
+   "do": 2160
+  },
+  {
+   "s": "Powiedz.",
+   "od": 2600,
+   "do": 2980
+  }
+ ],
+ "mumbo/pl-uslyszeli-cie": [
+  {
+   "s": "Usłyszeli",
+   "od": 120,
+   "do": 630
+  },
+  {
+   "s": "Cię!",
+   "od": 630,
+   "do": 1060
+  }
+ ],
+ "mumbo/pl-wcale-nie-znikla-tylko-odleciala-powiedz-szeptem-jak-detekty": [
+  {
+   "s": "Wcale",
+   "od": 90,
+   "do": 460
+  },
+  {
+   "s": "nie",
+   "od": 460,
+   "do": 720
+  },
+  {
+   "s": "znikła,",
+   "od": 720,
+   "do": 1530
+  },
+  {
+   "s": "tylko",
+   "od": 1530,
+   "do": 1910
+  },
+  {
+   "s": "odleciała,",
+   "od": 1910,
+   "do": 3360
+  },
+  {
+   "s": "powiedz",
+   "od": 3360,
+   "do": 3640
+  },
+  {
+   "s": "szeptem",
+   "od": 3640,
+   "do": 4290
+  },
+  {
+   "s": "jak",
+   "od": 4290,
+   "do": 4680
+  },
+  {
+   "s": "detektyw.",
+   "od": 4680,
+   "do": 5660
+  }
+ ],
+ "mumbo/pl-wcisnelo-sie-oslu-pod-sama-brode-teraz-ty": [
+  {
+   "s": "Wcisnęło",
+   "od": 80,
+   "do": 640
+  },
+  {
+   "s": "się",
+   "od": 640,
+   "do": 870
+  },
+  {
+   "s": "osłu",
+   "od": 870,
+   "do": 1200
+  },
+  {
+   "s": "pod",
+   "od": 1200,
+   "do": 1440
+  },
+  {
+   "s": "samą",
+   "od": 1440,
+   "do": 1760
+  },
+  {
+   "s": "brodę.",
+   "od": 1760,
+   "do": 2460
+  },
+  {
+   "s": "Teraz",
+   "od": 2800,
+   "do": 2940
+  },
+  {
+   "s": "ty.",
+   "od": 2940,
+   "do": 3400
+  }
+ ],
+ "mumbo/pl-wez-gleboki-wdech-i-powiedz": [
+  {
+   "s": "Weź",
+   "od": 110,
+   "do": 250
+  },
+  {
+   "s": "głęboki",
+   "od": 250,
+   "do": 830
+  },
+  {
+   "s": "wdech",
+   "od": 830,
+   "do": 1330
+  },
+  {
+   "s": "i",
+   "od": 1330,
+   "do": 1370
+  },
+  {
+   "s": "powiedz.",
+   "od": 1370,
+   "do": 1960
+  }
+ ],
+ "mumbo/pl-wlasnie-tak": [
+  {
+   "s": "Właśnie",
+   "od": 70,
+   "do": 520
+  },
+  {
+   "s": "tak.",
+   "od": 520,
+   "do": 980
+  }
+ ],
+ "mumbo/pl-wole-cwiczenie-na-lezaco-kto-nam-takie-pokazal": [
+  {
+   "s": "Wolę",
+   "od": 120,
+   "do": 290
+  },
+  {
+   "s": "ćwiczenie",
+   "od": 290,
+   "do": 960
+  },
+  {
+   "s": "na",
+   "od": 960,
+   "do": 1110
+  },
+  {
+   "s": "leżąco.",
+   "od": 1110,
+   "do": 1600
+  },
+  {
+   "s": "Kto",
+   "od": 2000,
+   "do": 2050
+  },
+  {
+   "s": "nam",
+   "od": 2050,
+   "do": 2120
+  },
+  {
+   "s": "takie",
+   "od": 2120,
+   "do": 2440
+  },
+  {
+   "s": "pokazał?",
+   "od": 2440,
+   "do": 3240
+  }
+ ],
+ "mumbo/pl-wszyscy-wyschli-tylko-ja-nie-odsuncie-sie-bo-zaraz-sie-otrze": [
+  {
+   "s": "Wszyscy",
+   "od": 80,
+   "do": 590
+  },
+  {
+   "s": "wyschli,",
+   "od": 590,
+   "do": 1620
+  },
+  {
+   "s": "tylko",
+   "od": 1620,
+   "do": 1880
+  },
+  {
+   "s": "ja",
+   "od": 1880,
+   "do": 2080
+  },
+  {
+   "s": "nie.",
+   "od": 2080,
+   "do": 2580
+  },
+  {
+   "s": "Odsuńcie",
+   "od": 2580,
+   "do": 3290
+  },
+  {
+   "s": "się,",
+   "od": 3290,
+   "do": 3690
+  },
+  {
+   "s": "bo",
+   "od": 3690,
+   "do": 3850
+  },
+  {
+   "s": "zaraz",
+   "od": 3850,
+   "do": 4320
+  },
+  {
+   "s": "się",
+   "od": 4320,
+   "do": 4510
+  },
+  {
+   "s": "otrzepię.",
+   "od": 4510,
+   "do": 5480
+  }
+ ],
+ "mumbo/pl-zaba": [
+  {
+   "s": "Żaba.",
+   "od": 130,
+   "do": 560
+  }
+ ],
+ "mumbo/pl-zaczniemy-od-najmniejszego-kto-tu-jest-najmniejszy": [
+  {
+   "s": "Zaczniemy",
+   "od": 80,
+   "do": 720
+  },
+  {
+   "s": "od",
+   "od": 720,
+   "do": 880
+  },
+  {
+   "s": "najmniejszego.",
+   "od": 880,
+   "do": 1980
+  },
+  {
+   "s": "Kto",
+   "od": 2620,
+   "do": 2620
+  },
+  {
+   "s": "tu",
+   "od": 2620,
+   "do": 2730
+  },
+  {
+   "s": "jest",
+   "od": 2730,
+   "do": 2890
+  },
+  {
+   "s": "najmniejszy?",
+   "od": 2890,
+   "do": 4360
+  }
+ ],
+ "mumbo/pl-zadna-skarpetka-siedzi-juz-sucho-pod-listkiem-powiedz": [
+  {
+   "s": "Żadna",
+   "od": 100,
+   "do": 480
+  },
+  {
+   "s": "skarpetka.",
+   "od": 480,
+   "do": 1640
+  },
+  {
+   "s": "Siedzi",
+   "od": 1640,
+   "do": 1940
+  },
+  {
+   "s": "już",
+   "od": 1940,
+   "do": 2120
+  },
+  {
+   "s": "sucho",
+   "od": 2120,
+   "do": 2430
+  },
+  {
+   "s": "pod",
+   "od": 2430,
+   "do": 2630
+  },
+  {
+   "s": "listkiem.",
+   "od": 2630,
+   "do": 3330
+  },
+  {
+   "s": "Powiedz.",
+   "od": 3330,
+   "do": 4060
+  }
+ ],
+ "mumbo/pl-zawolajmy-razem": [
+  {
+   "s": "Zawołajmy",
+   "od": 60,
+   "do": 570
+  },
+  {
+   "s": "razem!",
+   "od": 570,
+   "do": 1160
+  }
+ ],
+ "mumbo/pl-zgadza-sie-jej-nikt-nie-przegoni-przypomnij-mi-to-dlugie-slo": [
+  {
+   "s": "Zgadza",
+   "od": 80,
+   "do": 480
+  },
+  {
+   "s": "się,",
+   "od": 480,
+   "do": 890
+  },
+  {
+   "s": "jej",
+   "od": 890,
+   "do": 1140
+  },
+  {
+   "s": "nikt",
+   "od": 1140,
+   "do": 1650
+  },
+  {
+   "s": "nie",
+   "od": 1650,
+   "do": 1720
+  },
+  {
+   "s": "przegoni.",
+   "od": 1720,
+   "do": 2900
+  },
+  {
+   "s": "Przypomnij",
+   "od": 2900,
+   "do": 3560
+  },
+  {
+   "s": "mi",
+   "od": 3560,
+   "do": 3740
+  },
+  {
+   "s": "to",
+   "od": 3740,
+   "do": 3910
+  },
+  {
+   "s": "długie",
+   "od": 3910,
+   "do": 4420
+  },
+  {
+   "s": "słowo.",
+   "od": 4420,
+   "do": 4920
+  }
+ ],
+ "mumbo/pl-zgadza-sie": [
+  {
+   "s": "Zgadza",
+   "od": 70,
+   "do": 440
+  },
+  {
+   "s": "się.",
+   "od": 440,
+   "do": 940
+  }
+ ],
+ "mumbo/pl-zjadlem-dzis-szesc-nalesnikow-i-ledwo-sie-ruszam-dobrze-ze-w": [
+  {
+   "s": "Zjadłem",
+   "od": 80,
+   "do": 580
+  },
+  {
+   "s": "dziś",
+   "od": 580,
+   "do": 910
+  },
+  {
+   "s": "sześć",
+   "od": 910,
+   "do": 1330
+  },
+  {
+   "s": "naleśników",
+   "od": 1330,
+   "do": 2220
+  },
+  {
+   "s": "i",
+   "od": 2220,
+   "do": 2400
+  },
+  {
+   "s": "ledwo",
+   "od": 2400,
+   "do": 2690
+  },
+  {
+   "s": "się",
+   "od": 2690,
+   "do": 2930
+  },
+  {
+   "s": "ruszam.",
+   "od": 2930,
+   "do": 3420
+  },
+  {
+   "s": "Dobrze,",
+   "od": 3860,
+   "do": 3970
+  },
+  {
+   "s": "że",
+   "od": 3970,
+   "do": 4080
+  },
+  {
+   "s": "w",
+   "od": 4080,
+   "do": 4140
+  },
+  {
+   "s": "zatoczce",
+   "od": 4140,
+   "do": 4660
+  },
+  {
+   "s": "jest",
+   "od": 4660,
+   "do": 4930
+  },
+  {
+   "s": "gimnastyka.",
+   "od": 4930,
+   "do": 5900
+  }
+ ],
+ "mumbo/pl-zmiescili-sie-wszyscy-oprocz-mnie-nic-nie-szkodzi-opale-sobi": [
+  {
+   "s": "Zmieścili",
+   "od": 70,
+   "do": 630
+  },
+  {
+   "s": "się",
+   "od": 630,
+   "do": 840
+  },
+  {
+   "s": "wszyscy",
+   "od": 840,
+   "do": 1340
+  },
+  {
+   "s": "oprócz",
+   "od": 1340,
+   "do": 1830
+  },
+  {
+   "s": "mnie.",
+   "od": 1830,
+   "do": 2300
+  },
+  {
+   "s": "Nic",
+   "od": 3520,
+   "do": 3520
+  },
+  {
+   "s": "nie",
+   "od": 3520,
+   "do": 3520
+  },
+  {
+   "s": "szkodzi,",
+   "od": 3520,
+   "do": 4010
+  },
+  {
+   "s": "opalę",
+   "od": 4010,
+   "do": 4640
+  },
+  {
+   "s": "sobie",
+   "od": 4640,
+   "do": 5150
+  },
+  {
+   "s": "brzuch.",
+   "od": 5150,
+   "do": 6220
+  }
+ ],
+ "mumbo/pl-znakomicie": [
+  {
+   "s": "Znakomicie.",
+   "od": 90,
+   "do": 1160
+  }
+ ],
+ "mumbo/pl-znowu-tylko-ze-teraz-szelesci-gdzies-wyzej": [
+  {
+   "s": "Znowu.",
+   "od": 90,
+   "do": 670
+  },
+  {
+   "s": "Tylko,",
+   "od": 670,
+   "do": 1350
+  },
+  {
+   "s": "że",
+   "od": 1350,
+   "do": 1520
+  },
+  {
+   "s": "teraz",
+   "od": 1520,
+   "do": 1940
+  },
+  {
+   "s": "szeleści",
+   "od": 1940,
+   "do": 2610
+  },
+  {
+   "s": "gdzieś",
+   "od": 2610,
+   "do": 3190
+  },
+  {
+   "s": "wyżej.",
+   "od": 3190,
+   "do": 3840
+  }
+ ],
+ "mumbo/pl-zolw": [
+  {
+   "s": "Żółw.",
+   "od": 130,
+   "do": 1420
+  }
+ ],
+ "mumbo/pl-zostal-najwiekszy-postawil-lape-mostek-zatrzeszczal-i-teraz-": [
+  {
+   "s": "Został",
+   "od": 70,
+   "do": 440
+  },
+  {
+   "s": "największy.",
+   "od": 440,
+   "do": 1570
+  },
+  {
+   "s": "Postawił",
+   "od": 1570,
+   "do": 2010
+  },
+  {
+   "s": "łapę,",
+   "od": 2010,
+   "do": 2480
+  },
+  {
+   "s": "mostek",
+   "od": 2480,
+   "do": 3030
+  },
+  {
+   "s": "zatrzeszczał",
+   "od": 3030,
+   "do": 4280
+  },
+  {
+   "s": "i",
+   "od": 4280,
+   "do": 4590
+  },
+  {
+   "s": "teraz",
+   "od": 4590,
+   "do": 4890
+  },
+  {
+   "s": "się",
+   "od": 4890,
+   "do": 5250
+  },
+  {
+   "s": "boi.",
+   "od": 5250,
+   "do": 6000
+  }
+ ],
+ "mumbo/pl-zrobilo-sie-miejsce-kto-tak-sie-po-nie-spieszy": [
+  {
+   "s": "Zrobiło",
+   "od": 90,
+   "do": 610
+  },
+  {
+   "s": "się",
+   "od": 610,
+   "do": 870
+  },
+  {
+   "s": "miejsce.",
+   "od": 870,
+   "do": 1960
+  },
+  {
+   "s": "Kto",
+   "od": 1960,
+   "do": 2180
+  },
+  {
+   "s": "tak",
+   "od": 2180,
+   "do": 2720
+  },
+  {
+   "s": "się",
+   "od": 2720,
+   "do": 2840
+  },
+  {
+   "s": "po",
+   "od": 2840,
+   "do": 3080
+  },
+  {
+   "s": "nie",
+   "od": 3080,
+   "do": 3390
+  },
+  {
+   "s": "spieszy?",
+   "od": 3390,
+   "do": 4560
+  }
+ ],
+ "pip/pl-a-kto-dalej-skacze-po-trawie-zapros-go-z-powrotem": [
+  {
+   "s": "A",
+   "od": 70,
+   "do": 120
+  },
+  {
+   "s": "kto",
+   "od": 120,
+   "do": 340
+  },
+  {
+   "s": "dalej",
+   "od": 340,
+   "do": 640
+  },
+  {
+   "s": "skacze",
+   "od": 640,
+   "do": 1060
+  },
+  {
+   "s": "po",
+   "od": 1060,
+   "do": 1200
+  },
+  {
+   "s": "trawie,",
+   "od": 1200,
+   "do": 1850
+  },
+  {
+   "s": "zaproś",
+   "od": 1850,
+   "do": 2480
+  },
+  {
+   "s": "go",
+   "od": 2480,
+   "do": 2680
+  },
+  {
+   "s": "z",
+   "od": 2680,
+   "do": 2780
+  },
+  {
+   "s": "powrotem.",
+   "od": 2780,
+   "do": 3600
+  }
+ ],
+ "pip/pl-a-kto-przyplynal-sprawdzic-skad-ten-halas-ma-bardzo-dluga-sz": [
+  {
+   "s": "A",
+   "od": 70,
+   "do": 110
+  },
+  {
+   "s": "kto",
+   "od": 110,
+   "do": 330
+  },
+  {
+   "s": "przypłynął",
+   "od": 330,
+   "do": 1000
+  },
+  {
+   "s": "sprawdzić,",
+   "od": 1000,
+   "do": 1940
+  },
+  {
+   "s": "skąd",
+   "od": 1940,
+   "do": 2180
+  },
+  {
+   "s": "ten",
+   "od": 2180,
+   "do": 2420
+  },
+  {
+   "s": "hałas",
+   "od": 2420,
+   "do": 2860
+  },
+  {
+   "s": "ma",
+   "od": 2860,
+   "do": 3520
+  },
+  {
+   "s": "bardzo",
+   "od": 3520,
+   "do": 4100
+  },
+  {
+   "s": "długą",
+   "od": 4100,
+   "do": 4410
+  },
+  {
+   "s": "szyję?",
+   "od": 4410,
+   "do": 4940
+  }
+ ],
+ "pip/pl-a-kto-sie-z-nia-kloci": [
+  {
+   "s": "A",
+   "od": 70,
+   "do": 110
+  },
+  {
+   "s": "kto",
+   "od": 110,
+   "do": 330
+  },
+  {
+   "s": "się",
+   "od": 330,
+   "do": 490
+  },
+  {
+   "s": "z",
+   "od": 490,
+   "do": 560
+  },
+  {
+   "s": "nią",
+   "od": 560,
+   "do": 770
+  },
+  {
+   "s": "kłóci?",
+   "od": 770,
+   "do": 1380
+  }
+ ],
+ "pip/pl-a-kto-tak-chrumka-i-ma-zakrecony-ogonek": [
+  {
+   "s": "A",
+   "od": 70,
+   "do": 110
+  },
+  {
+   "s": "kto",
+   "od": 110,
+   "do": 330
+  },
+  {
+   "s": "tak",
+   "od": 330,
+   "do": 530
+  },
+  {
+   "s": "chrumka",
+   "od": 530,
+   "do": 1080
+  },
+  {
+   "s": "i",
+   "od": 1080,
+   "do": 1150
+  },
+  {
+   "s": "ma",
+   "od": 1150,
+   "do": 1290
+  },
+  {
+   "s": "zakręcony",
+   "od": 1290,
+   "do": 1920
+  },
+  {
+   "s": "ogonek?",
+   "od": 1920,
+   "do": 2580
+  }
+ ],
+ "pip/pl-a-kto-tak-ladnie-uderza-w-wode-mamy-beben": [
+  {
+   "s": "A",
+   "od": 60,
+   "do": 110
+  },
+  {
+   "s": "kto",
+   "od": 110,
+   "do": 260
+  },
+  {
+   "s": "tak",
+   "od": 260,
+   "do": 460
+  },
+  {
+   "s": "ładnie",
+   "od": 460,
+   "do": 840
+  },
+  {
+   "s": "uderza",
+   "od": 840,
+   "do": 1200
+  },
+  {
+   "s": "w",
+   "od": 1200,
+   "do": 1260
+  },
+  {
+   "s": "wodę?",
+   "od": 1260,
+   "do": 1780
+  },
+  {
+   "s": "Mamy",
+   "od": 2220,
+   "do": 2330
+  },
+  {
+   "s": "benben!",
+   "od": 2330,
+   "do": 3180
+  }
+ ],
+ "pip/pl-a-kto-wola-ze-wcale-nie-bo-jego": [
+  {
+   "s": "A",
+   "od": 70,
+   "do": 110
+  },
+  {
+   "s": "kto",
+   "od": 110,
+   "do": 330
+  },
+  {
+   "s": "woła,",
+   "od": 330,
+   "do": 740
+  },
+  {
+   "s": "że",
+   "od": 740,
+   "do": 890
+  },
+  {
+   "s": "wcale",
+   "od": 890,
+   "do": 1260
+  },
+  {
+   "s": "nie,",
+   "od": 1260,
+   "do": 1620
+  },
+  {
+   "s": "bo",
+   "od": 1620,
+   "do": 1890
+  },
+  {
+   "s": "jego?",
+   "od": 1890,
+   "do": 2360
+  }
+ ],
+ "pip/pl-a-z-tylu-napisano-pip-wracaj-na-kolacje-twoj-mumbo-przeciez-": [
+  {
+   "s": "A",
+   "od": 90,
+   "do": 110
+  },
+  {
+   "s": "z",
+   "od": 110,
+   "do": 180
+  },
+  {
+   "s": "tyłu",
+   "od": 180,
+   "do": 540
+  },
+  {
+   "s": "napisano,",
+   "od": 540,
+   "do": 1740
+  },
+  {
+   "s": "Pip,",
+   "od": 1740,
+   "do": 1980
+  },
+  {
+   "s": "wracaj",
+   "od": 1980,
+   "do": 2470
+  },
+  {
+   "s": "na",
+   "od": 2470,
+   "do": 2580
+  },
+  {
+   "s": "kolację,",
+   "od": 2580,
+   "do": 3320
+  },
+  {
+   "s": "twój",
+   "od": 3320,
+   "do": 3760
+  },
+  {
+   "s": "mumbo,",
+   "od": 3760,
+   "do": 4340
+  },
+  {
+   "s": "przecież",
+   "od": 4340,
+   "do": 4800
+  },
+  {
+   "s": "my",
+   "od": 4800,
+   "do": 4910
+  },
+  {
+   "s": "mieszkamy",
+   "od": 4910,
+   "do": 5420
+  },
+  {
+   "s": "razem.",
+   "od": 5420,
+   "do": 5920
+  }
+ ],
+ "pip/pl-aaa-cos-mi-swisnelo-nad-uszami-co-to-bylo": [
+  {
+   "s": "A,",
+   "od": 100,
+   "do": 300
+  },
+  {
+   "s": "coś",
+   "od": 300,
+   "do": 600
+  },
+  {
+   "s": "mi",
+   "od": 600,
+   "do": 800
+  },
+  {
+   "s": "świsnęło",
+   "od": 800,
+   "do": 1600
+  },
+  {
+   "s": "nad",
+   "od": 1600,
+   "do": 1930
+  },
+  {
+   "s": "uszami.",
+   "od": 1930,
+   "do": 2880
+  },
+  {
+   "s": "Co",
+   "od": 3920,
+   "do": 3920
+  },
+  {
+   "s": "to",
+   "od": 3920,
+   "do": 4030
+  },
+  {
+   "s": "było?",
+   "od": 4030,
+   "do": 4940
+  }
+ ],
+ "pip/pl-ahoj-swietnie": [
+  {
+   "s": "Ahoj!",
+   "od": 110,
+   "do": 1140
+  },
+  {
+   "s": "Świetnie!",
+   "od": 1140,
+   "do": 2040
+  }
+ ],
+ "pip/pl-ale-odwaga": [
+  {
+   "s": "Ale",
+   "od": 120,
+   "do": 290
+  },
+  {
+   "s": "odwaga!",
+   "od": 290,
+   "do": 1160
+  }
+ ],
+ "pip/pl-ale-sila": [
+  {
+   "s": "Ale",
+   "od": 120,
+   "do": 390
+  },
+  {
+   "s": "siła!",
+   "od": 390,
+   "do": 920
+  }
+ ],
+ "pip/pl-az-echo-poszlo": [
+  {
+   "s": "Aż",
+   "od": 90,
+   "do": 170
+  },
+  {
+   "s": "echo",
+   "od": 170,
+   "do": 520
+  },
+  {
+   "s": "poszło.",
+   "od": 520,
+   "do": 1340
+  }
+ ],
+ "pip/pl-az-rzy-z-radosci-jedno-slowo-i-jedziemy": [
+  {
+   "s": "Aż",
+   "od": 110,
+   "do": 250
+  },
+  {
+   "s": "rży",
+   "od": 250,
+   "do": 630
+  },
+  {
+   "s": "z",
+   "od": 630,
+   "do": 760
+  },
+  {
+   "s": "radości",
+   "od": 760,
+   "do": 1680
+  },
+  {
+   "s": "Jedno",
+   "od": 1680,
+   "do": 2460
+  },
+  {
+   "s": "słowo",
+   "od": 2460,
+   "do": 3260
+  },
+  {
+   "s": "i",
+   "od": 3260,
+   "do": 3360
+  },
+  {
+   "s": "jedziemy",
+   "od": 3360,
+   "do": 4240
+  }
+ ],
+ "pip/pl-bis-bis": [
+  {
+   "s": "Bis",
+   "od": 100,
+   "do": 280
+  },
+  {
+   "s": "bis.",
+   "od": 280,
+   "do": 840
+  }
+ ],
+ "pip/pl-bomba": [
+  {
+   "s": "BOMBA!",
+   "od": 100,
+   "do": 2000
+  }
+ ],
+ "pip/pl-brawo": [
+  {
+   "s": "Brawo!",
+   "od": 110,
+   "do": 2000
+  }
+ ],
+ "pip/pl-chwila-ona-nie-kradnie-ona-jest-listonoszem-przepros-ja-ladn": [
+  {
+   "s": "Chwila,",
+   "od": 100,
+   "do": 580
+  },
+  {
+   "s": "ona",
+   "od": 580,
+   "do": 800
+  },
+  {
+   "s": "nie",
+   "od": 800,
+   "do": 1020
+  },
+  {
+   "s": "kradnie,",
+   "od": 1020,
+   "do": 1720
+  },
+  {
+   "s": "ona",
+   "od": 1720,
+   "do": 1950
+  },
+  {
+   "s": "jest",
+   "od": 1950,
+   "do": 2260
+  },
+  {
+   "s": "listonoszem,",
+   "od": 2260,
+   "do": 3630
+  },
+  {
+   "s": "przeproś",
+   "od": 3630,
+   "do": 4290
+  },
+  {
+   "s": "ją",
+   "od": 4290,
+   "do": 4520
+  },
+  {
+   "s": "ładnie.",
+   "od": 4520,
+   "do": 5240
+  }
+ ],
+ "pip/pl-chwila-ramka-sie-zakurzyla-dotknij-jej-to-ja-przetrzemy": [
+  {
+   "s": "Chwila,",
+   "od": 100,
+   "do": 940
+  },
+  {
+   "s": "ramka",
+   "od": 940,
+   "do": 1110
+  },
+  {
+   "s": "się",
+   "od": 1110,
+   "do": 1370
+  },
+  {
+   "s": "zakurzyła",
+   "od": 1370,
+   "do": 2220
+  },
+  {
+   "s": "Dotknij",
+   "od": 2220,
+   "do": 3170
+  },
+  {
+   "s": "jej,",
+   "od": 3170,
+   "do": 3620
+  },
+  {
+   "s": "to",
+   "od": 3620,
+   "do": 3800
+  },
+  {
+   "s": "ją",
+   "od": 3800,
+   "do": 3980
+  },
+  {
+   "s": "przetrzemy",
+   "od": 3980,
+   "do": 4900
+  }
+ ],
+ "pip/pl-ciii-teraz-naprawde-spia-to-ja-tez-ide-pod-koldre": [
+  {
+   "s": "Ci",
+   "od": 110,
+   "do": 250
+  },
+  {
+   "s": "teraz",
+   "od": 250,
+   "do": 990
+  },
+  {
+   "s": "naprawdę",
+   "od": 990,
+   "do": 1880
+  },
+  {
+   "s": "śpią,",
+   "od": 1880,
+   "do": 2470
+  },
+  {
+   "s": "to",
+   "od": 2470,
+   "do": 2960
+  },
+  {
+   "s": "ja",
+   "od": 2960,
+   "do": 2980
+  },
+  {
+   "s": "też",
+   "od": 2980,
+   "do": 3310
+  },
+  {
+   "s": "idę",
+   "od": 3310,
+   "do": 3530
+  },
+  {
+   "s": "pod",
+   "od": 3530,
+   "do": 3810
+  },
+  {
+   "s": "kołdrę.",
+   "od": 3810,
+   "do": 4700
+  }
+ ],
+ "pip/pl-cisza-prosze-przez-was-nic-nie-slychac-a-ktos-tu-jeszcze-jes": [
+  {
+   "s": "Cisza,",
+   "od": 100,
+   "do": 920
+  },
+  {
+   "s": "proszę,",
+   "od": 920,
+   "do": 1470
+  },
+  {
+   "s": "przez",
+   "od": 1470,
+   "do": 1860
+  },
+  {
+   "s": "was",
+   "od": 1860,
+   "do": 2090
+  },
+  {
+   "s": "nic",
+   "od": 2090,
+   "do": 2320
+  },
+  {
+   "s": "nie",
+   "od": 2320,
+   "do": 2550
+  },
+  {
+   "s": "słychać,",
+   "od": 2550,
+   "do": 3290
+  },
+  {
+   "s": "a",
+   "od": 3290,
+   "do": 3590
+  },
+  {
+   "s": "ktoś",
+   "od": 3590,
+   "do": 3660
+  },
+  {
+   "s": "tu",
+   "od": 3660,
+   "do": 3810
+  },
+  {
+   "s": "jeszcze",
+   "od": 3810,
+   "do": 4350
+  },
+  {
+   "s": "jest.",
+   "od": 4350,
+   "do": 4920
+  }
+ ],
+ "pip/pl-cos-mi-laskocze-nos-zaraz-kichne-kto-tak-lata": [
+  {
+   "s": "Coś",
+   "od": 120,
+   "do": 270
+  },
+  {
+   "s": "mi",
+   "od": 270,
+   "do": 450
+  },
+  {
+   "s": "łaskocze",
+   "od": 450,
+   "do": 1170
+  },
+  {
+   "s": "nos,",
+   "od": 1170,
+   "do": 1740
+  },
+  {
+   "s": "zaraz",
+   "od": 1740,
+   "do": 2140
+  },
+  {
+   "s": "kichnę,",
+   "od": 2140,
+   "do": 3180
+  },
+  {
+   "s": "kto",
+   "od": 3180,
+   "do": 3390
+  },
+  {
+   "s": "tak",
+   "od": 3390,
+   "do": 3770
+  },
+  {
+   "s": "lata",
+   "od": 3770,
+   "do": 4300
+  }
+ ],
+ "pip/pl-cos-szura-i-sapie-jak-nic-potwor-dotknij-go-a-ja-zaslonie-oc": [
+  {
+   "s": "Coś",
+   "od": 100,
+   "do": 280
+  },
+  {
+   "s": "szura",
+   "od": 280,
+   "do": 760
+  },
+  {
+   "s": "i",
+   "od": 760,
+   "do": 850
+  },
+  {
+   "s": "sapie,",
+   "od": 850,
+   "do": 1770
+  },
+  {
+   "s": "jak",
+   "od": 1770,
+   "do": 1980
+  },
+  {
+   "s": "nic,",
+   "od": 1980,
+   "do": 2620
+  },
+  {
+   "s": "potwór.",
+   "od": 2620,
+   "do": 3080
+  },
+  {
+   "s": "Dotknij",
+   "od": 3480,
+   "do": 3680
+  },
+  {
+   "s": "go,",
+   "od": 3680,
+   "do": 4020
+  },
+  {
+   "s": "a",
+   "od": 4020,
+   "do": 4100
+  },
+  {
+   "s": "ja",
+   "od": 4100,
+   "do": 4270
+  },
+  {
+   "s": "zasłonię",
+   "od": 4270,
+   "do": 5030
+  },
+  {
+   "s": "oczy.",
+   "od": 5030,
+   "do": 5640
+  }
+ ],
+ "pip/pl-czeka-od-rana-i-ani-razu-nie-krzyknelo-powiedz-cichutko": [
+  {
+   "s": "Czeka",
+   "od": 90,
+   "do": 460
+  },
+  {
+   "s": "od",
+   "od": 460,
+   "do": 650
+  },
+  {
+   "s": "rana",
+   "od": 650,
+   "do": 1060
+  },
+  {
+   "s": "i",
+   "od": 1060,
+   "do": 1360
+  },
+  {
+   "s": "ani",
+   "od": 1360,
+   "do": 1550
+  },
+  {
+   "s": "razu",
+   "od": 1550,
+   "do": 2060
+  },
+  {
+   "s": "nie",
+   "od": 2060,
+   "do": 2230
+  },
+  {
+   "s": "krzyknęło.",
+   "od": 2230,
+   "do": 2940
+  },
+  {
+   "s": "Powiedz",
+   "od": 3520,
+   "do": 3860
+  },
+  {
+   "s": "sichutko...",
+   "od": 3860,
+   "do": 4900
+  }
+ ],
+ "pip/pl-czysto-zaspiewane": [
+  {
+   "s": "Czysto",
+   "od": 100,
+   "do": 440
+  },
+  {
+   "s": "zaśpiewane.",
+   "od": 440,
+   "do": 1220
+  }
+ ],
+ "pip/pl-dobra-proba": [
+  {
+   "s": "Dobra",
+   "od": 80,
+   "do": 400
+  },
+  {
+   "s": "próba!",
+   "od": 400,
+   "do": 1060
+  }
+ ],
+ "pip/pl-doplynelismy-zawolajmy-czesc-wam-po-angielsku": [
+  {
+   "s": "Dopłynęliśmy.",
+   "od": 100,
+   "do": 1260
+  },
+  {
+   "s": "Zawołajmy.",
+   "od": 1260,
+   "do": 2480
+  },
+  {
+   "s": "Cześć",
+   "od": 2480,
+   "do": 3030
+  },
+  {
+   "s": "Wam",
+   "od": 3030,
+   "do": 3360
+  },
+  {
+   "s": "po",
+   "od": 3360,
+   "do": 3580
+  },
+  {
+   "s": "angielsku.",
+   "od": 3580,
+   "do": 4960
+  }
+ ],
+ "pip/pl-dotknij-dzwonka-uslysza-go-az-za-stawem": [
+  {
+   "s": "Dotknij",
+   "od": 100,
+   "do": 640
+  },
+  {
+   "s": "dzwonka,",
+   "od": 640,
+   "do": 1540
+  },
+  {
+   "s": "usłyszą",
+   "od": 1540,
+   "do": 2180
+  },
+  {
+   "s": "go,",
+   "od": 2180,
+   "do": 2710
+  },
+  {
+   "s": "aż",
+   "od": 2710,
+   "do": 2760
+  },
+  {
+   "s": "za",
+   "od": 2760,
+   "do": 2930
+  },
+  {
+   "s": "stawem.",
+   "od": 2930,
+   "do": 3700
+  }
+ ],
+ "pip/pl-dotknij-furtki-otwieramy": [
+  {
+   "s": "Dotknij",
+   "od": 110,
+   "do": 600
+  },
+  {
+   "s": "furtki,",
+   "od": 600,
+   "do": 1280
+  },
+  {
+   "s": "otwieramy!",
+   "od": 1280,
+   "do": 2400
+  }
+ ],
+ "pip/pl-dotknij-koperty-zanim-ja-zwieje": [
+  {
+   "s": "Dotknij",
+   "od": 110,
+   "do": 630
+  },
+  {
+   "s": "koperty,",
+   "od": 630,
+   "do": 1490
+  },
+  {
+   "s": "zanim",
+   "od": 1490,
+   "do": 1980
+  },
+  {
+   "s": "ją",
+   "od": 1980,
+   "do": 2180
+  },
+  {
+   "s": "zwieje.",
+   "od": 2180,
+   "do": 3100
+  }
+ ],
+ "pip/pl-droga-wolna-to-kto-nas-pociagnie": [
+  {
+   "s": "Droga",
+   "od": 100,
+   "do": 410
+  },
+  {
+   "s": "wolna,",
+   "od": 410,
+   "do": 1020
+  },
+  {
+   "s": "to",
+   "od": 1020,
+   "do": 1370
+  },
+  {
+   "s": "kto",
+   "od": 1370,
+   "do": 1400
+  },
+  {
+   "s": "nas",
+   "od": 1400,
+   "do": 1630
+  },
+  {
+   "s": "pociągnie?",
+   "od": 1630,
+   "do": 2580
+  }
+ ],
+ "pip/pl-dyrygent-daje-znak-posluchaj-kto-teraz-gra": [
+  {
+   "s": "Dyrygent",
+   "od": 100,
+   "do": 890
+  },
+  {
+   "s": "daje",
+   "od": 890,
+   "do": 1320
+  },
+  {
+   "s": "znak.",
+   "od": 1320,
+   "do": 1820
+  },
+  {
+   "s": "Posłuchaj,",
+   "od": 2360,
+   "do": 3000
+  },
+  {
+   "s": "kto",
+   "od": 3000,
+   "do": 3310
+  },
+  {
+   "s": "teraz",
+   "od": 3310,
+   "do": 3860
+  },
+  {
+   "s": "gra?",
+   "od": 3860,
+   "do": 4520
+  }
+ ],
+ "pip/pl-dzis-parada-i-ja-prowadze-wio-no-wio-czemu-to-nie-jedzie": [
+  {
+   "s": "Dziś",
+   "od": 70,
+   "do": 280
+  },
+  {
+   "s": "parada",
+   "od": 280,
+   "do": 720
+  },
+  {
+   "s": "i",
+   "od": 720,
+   "do": 790
+  },
+  {
+   "s": "ja",
+   "od": 790,
+   "do": 930
+  },
+  {
+   "s": "prowadzę.",
+   "od": 930,
+   "do": 1560
+  },
+  {
+   "s": "Wio,",
+   "od": 2080,
+   "do": 2310
+  },
+  {
+   "s": "no,",
+   "od": 2310,
+   "do": 2910
+  },
+  {
+   "s": "wio.",
+   "od": 2910,
+   "do": 3860
+  },
+  {
+   "s": "Czemu",
+   "od": 4460,
+   "do": 4460
+  },
+  {
+   "s": "to",
+   "od": 4460,
+   "do": 4560
+  },
+  {
+   "s": "nie",
+   "od": 4560,
+   "do": 4690
+  },
+  {
+   "s": "jedzie?",
+   "od": 4690,
+   "do": 5500
+  }
+ ],
+ "pip/pl-dzwonek-to": [
+  {
+   "s": "dzwonek",
+   "od": 100,
+   "do": 1090
+  },
+  {
+   "s": "to",
+   "od": 1090,
+   "do": 1440
+  }
+ ],
+ "pip/pl-foka": [
+  {
+   "s": "Foka.",
+   "od": 80,
+   "do": 560
+  }
+ ],
+ "pip/pl-furtka-jest-zielona-a-zielony-to": [
+  {
+   "s": "Furtka",
+   "od": 110,
+   "do": 690
+  },
+  {
+   "s": "jest",
+   "od": 690,
+   "do": 1160
+  },
+  {
+   "s": "zielona,",
+   "od": 1160,
+   "do": 2150
+  },
+  {
+   "s": "a",
+   "od": 2150,
+   "do": 2210
+  },
+  {
+   "s": "zielony",
+   "od": 2210,
+   "do": 2710
+  },
+  {
+   "s": "to.",
+   "od": 2710,
+   "do": 2900
+  }
+ ],
+ "pip/pl-ges": [
+  {
+   "s": "Gęś",
+   "od": 110,
+   "do": 780
+  }
+ ],
+ "pip/pl-gra-najglosniej-na-calym-stawie-zapowiedz-ja": [
+  {
+   "s": "Gra",
+   "od": 110,
+   "do": 250
+  },
+  {
+   "s": "najgłośniej",
+   "od": 250,
+   "do": 1150
+  },
+  {
+   "s": "na",
+   "od": 1150,
+   "do": 1300
+  },
+  {
+   "s": "całym",
+   "od": 1300,
+   "do": 1720
+  },
+  {
+   "s": "stawie",
+   "od": 1720,
+   "do": 2260
+  },
+  {
+   "s": "Zapowiedz",
+   "od": 2260,
+   "do": 3850
+  },
+  {
+   "s": "ją",
+   "od": 3850,
+   "do": 4240
+  }
+ ],
+ "pip/pl-hop-hop-i-juz-pozuje-dlugie-slowo-ale-dasz-rade": [
+  {
+   "s": "Hop,",
+   "od": 110,
+   "do": 450
+  },
+  {
+   "s": "hop",
+   "od": 450,
+   "do": 730
+  },
+  {
+   "s": "i",
+   "od": 730,
+   "do": 810
+  },
+  {
+   "s": "już",
+   "od": 810,
+   "do": 1140
+  },
+  {
+   "s": "pozuję",
+   "od": 1140,
+   "do": 1640
+  },
+  {
+   "s": "Długie",
+   "od": 1640,
+   "do": 2390
+  },
+  {
+   "s": "słowo,",
+   "od": 2390,
+   "do": 3310
+  },
+  {
+   "s": "ale",
+   "od": 3310,
+   "do": 3830
+  },
+  {
+   "s": "dasz",
+   "od": 3830,
+   "do": 4270
+  },
+  {
+   "s": "radę",
+   "od": 4270,
+   "do": 4860
+  }
+ ],
+ "pip/pl-hurra": [
+  {
+   "s": "Hurra!",
+   "od": 170,
+   "do": 2000
+  }
+ ],
+ "pip/pl-i-dalej-nic-kto-nam-obgryza-trawe-przed-samym-koniem": [
+  {
+   "s": "I",
+   "od": 70,
+   "do": 120
+  },
+  {
+   "s": "dalej",
+   "od": 120,
+   "do": 430
+  },
+  {
+   "s": "nic.",
+   "od": 430,
+   "do": 880
+  },
+  {
+   "s": "Kto",
+   "od": 1240,
+   "do": 1350
+  },
+  {
+   "s": "nam",
+   "od": 1350,
+   "do": 1440
+  },
+  {
+   "s": "obgryza",
+   "od": 1440,
+   "do": 2100
+  },
+  {
+   "s": "trawę",
+   "od": 2100,
+   "do": 2600
+  },
+  {
+   "s": "przed",
+   "od": 2600,
+   "do": 2870
+  },
+  {
+   "s": "samym",
+   "od": 2870,
+   "do": 3140
+  },
+  {
+   "s": "koniem?",
+   "od": 3140,
+   "do": 3660
+  }
+ ],
+ "pip/pl-i-juz-nie-jest-tak-strasznie-powiedz": [
+  {
+   "s": "I",
+   "od": 80,
+   "do": 110
+  },
+  {
+   "s": "już",
+   "od": 110,
+   "do": 330
+  },
+  {
+   "s": "nie",
+   "od": 330,
+   "do": 580
+  },
+  {
+   "s": "jest",
+   "od": 580,
+   "do": 890
+  },
+  {
+   "s": "tak",
+   "od": 890,
+   "do": 1160
+  },
+  {
+   "s": "strasznie.",
+   "od": 1160,
+   "do": 1920
+  },
+  {
+   "s": "Powiedz.",
+   "od": 2280,
+   "do": 2840
+  }
+ ],
+ "pip/pl-jak-jeszcze-cos-zaszura-powiem-po-prostu-dobry-wieczor-jezu-": [
+  {
+   "s": "Jak",
+   "od": 100,
+   "do": 210
+  },
+  {
+   "s": "jeszcze",
+   "od": 210,
+   "do": 710
+  },
+  {
+   "s": "coś",
+   "od": 710,
+   "do": 920
+  },
+  {
+   "s": "zaszura,",
+   "od": 920,
+   "do": 1730
+  },
+  {
+   "s": "powiem",
+   "od": 1730,
+   "do": 2020
+  },
+  {
+   "s": "po",
+   "od": 2020,
+   "do": 2170
+  },
+  {
+   "s": "prostu.",
+   "od": 2170,
+   "do": 2560
+  },
+  {
+   "s": "Dobry",
+   "od": 3120,
+   "do": 3220
+  },
+  {
+   "s": "wieczór,",
+   "od": 3220,
+   "do": 3840
+  },
+  {
+   "s": "jeżu,",
+   "od": 3840,
+   "do": 4440
+  },
+  {
+   "s": "a",
+   "od": 4440,
+   "do": 4520
+  },
+  {
+   "s": "naklejka",
+   "od": 4520,
+   "do": 5170
+  },
+  {
+   "s": "z",
+   "od": 5170,
+   "do": 5290
+  },
+  {
+   "s": "nim",
+   "od": 5290,
+   "do": 5500
+  },
+  {
+   "s": "jest",
+   "od": 5500,
+   "do": 5820
+  },
+  {
+   "s": "dla",
+   "od": 5820,
+   "do": 6220
+  },
+  {
+   "s": "ciebie.",
+   "od": 6220,
+   "do": 6860
+  }
+ ],
+ "pip/pl-jak-zawodowiec": [
+  {
+   "s": "Jak",
+   "od": 100,
+   "do": 350
+  },
+  {
+   "s": "zawodowiec",
+   "od": 350,
+   "do": 1380
+  }
+ ],
+ "pip/pl-jaki-tam-potwor-to-jez": [
+  {
+   "s": "Jaki",
+   "od": 100,
+   "do": 470
+  },
+  {
+   "s": "tam",
+   "od": 470,
+   "do": 770
+  },
+  {
+   "s": "potwór",
+   "od": 770,
+   "do": 1570
+  },
+  {
+   "s": "to",
+   "od": 1570,
+   "do": 1650
+  },
+  {
+   "s": "jesz?",
+   "od": 1650,
+   "do": 2100
+  }
+ ],
+ "pip/pl-jedno-machniecie-ogonem-i-caly-rytm-gotowy-powiedz": [
+  {
+   "s": "Jedno",
+   "od": 110,
+   "do": 430
+  },
+  {
+   "s": "machnięcie",
+   "od": 430,
+   "do": 1300
+  },
+  {
+   "s": "ogonem",
+   "od": 1300,
+   "do": 1830
+  },
+  {
+   "s": "i",
+   "od": 1830,
+   "do": 2200
+  },
+  {
+   "s": "cały",
+   "od": 2200,
+   "do": 2490
+  },
+  {
+   "s": "rytm",
+   "od": 2490,
+   "do": 3030
+  },
+  {
+   "s": "gotowy.",
+   "od": 3030,
+   "do": 3800
+  },
+  {
+   "s": "Powiedz.",
+   "od": 4220,
+   "do": 4680
+  }
+ ],
+ "pip/pl-jedziemy-koza-macha-broda-owca-juz-ziewa-a-choragiewki-trzep": [
+  {
+   "s": "Jedziemy.",
+   "od": 100,
+   "do": 730
+  },
+  {
+   "s": "Koza",
+   "od": 730,
+   "do": 1190
+  },
+  {
+   "s": "macha",
+   "od": 1190,
+   "do": 1620
+  },
+  {
+   "s": "brodą,",
+   "od": 1620,
+   "do": 2340
+  },
+  {
+   "s": "owca",
+   "od": 2340,
+   "do": 2790
+  },
+  {
+   "s": "już",
+   "od": 2790,
+   "do": 3040
+  },
+  {
+   "s": "ziewa,",
+   "od": 3040,
+   "do": 3760
+  },
+  {
+   "s": "a",
+   "od": 3760,
+   "do": 3930
+  },
+  {
+   "s": "chorągiewki",
+   "od": 3930,
+   "do": 4620
+  },
+  {
+   "s": "trzepoczą.",
+   "od": 4620,
+   "do": 5400
+  },
+  {
+   "s": "Ale",
+   "od": 5400,
+   "do": 6140
+  },
+  {
+   "s": "parada!",
+   "od": 6140,
+   "do": 6900
+  }
+ ],
+ "pip/pl-juz-wiem-nikt-go-nie-ciagnie-kto-sie-zglasza-do-pomocy": [
+  {
+   "s": "Już",
+   "od": 100,
+   "do": 270
+  },
+  {
+   "s": "wiem,",
+   "od": 270,
+   "do": 900
+  },
+  {
+   "s": "nikt",
+   "od": 900,
+   "do": 1170
+  },
+  {
+   "s": "go",
+   "od": 1170,
+   "do": 1350
+  },
+  {
+   "s": "nie",
+   "od": 1350,
+   "do": 1620
+  },
+  {
+   "s": "ciągnie.",
+   "od": 1620,
+   "do": 2260
+  },
+  {
+   "s": "Kto",
+   "od": 2800,
+   "do": 2800
+  },
+  {
+   "s": "się",
+   "od": 2800,
+   "do": 2900
+  },
+  {
+   "s": "zgłasza",
+   "od": 2900,
+   "do": 3360
+  },
+  {
+   "s": "do",
+   "od": 3360,
+   "do": 3520
+  },
+  {
+   "s": "pomocy?",
+   "od": 3520,
+   "do": 4380
+  }
+ ],
+ "pip/pl-kaczka": [
+  {
+   "s": "Kaczka",
+   "od": 110,
+   "do": 680
+  }
+ ],
+ "pip/pl-kapie-z-niej-na-wszystkie-strony-powiedz": [
+  {
+   "s": "Kap",
+   "od": 130,
+   "do": 360
+  },
+  {
+   "s": "je",
+   "od": 360,
+   "do": 420
+  },
+  {
+   "s": "z",
+   "od": 420,
+   "do": 500
+  },
+  {
+   "s": "niej",
+   "od": 500,
+   "do": 830
+  },
+  {
+   "s": "na",
+   "od": 830,
+   "do": 1000
+  },
+  {
+   "s": "wszystkie",
+   "od": 1000,
+   "do": 1760
+  },
+  {
+   "s": "strony,",
+   "od": 1760,
+   "do": 2910
+  },
+  {
+   "s": "powiedz.",
+   "od": 2910,
+   "do": 3440
+  }
+ ],
+ "pip/pl-kola-sa-siedzenie-jest-dotknij-wozu-sprawdzimy-go-razem": [
+  {
+   "s": "Koła",
+   "od": 150,
+   "do": 360
+  },
+  {
+   "s": "są,",
+   "od": 360,
+   "do": 720
+  },
+  {
+   "s": "siedzenie",
+   "od": 720,
+   "do": 1560
+  },
+  {
+   "s": "jest.",
+   "od": 1560,
+   "do": 2260
+  },
+  {
+   "s": "Dotknij",
+   "od": 2800,
+   "do": 3030
+  },
+  {
+   "s": "wozu,",
+   "od": 3030,
+   "do": 3950
+  },
+  {
+   "s": "sprawdzimy",
+   "od": 3950,
+   "do": 4630
+  },
+  {
+   "s": "go",
+   "od": 4630,
+   "do": 4800
+  },
+  {
+   "s": "razem.",
+   "od": 4800,
+   "do": 5580
+  }
+ ],
+ "pip/pl-kon": [
+  {
+   "s": "Koń.",
+   "od": 120,
+   "do": 540
+  }
+ ],
+ "pip/pl-konik-polny": [
+  {
+   "s": "Konik",
+   "od": 170,
+   "do": 1030
+  },
+  {
+   "s": "polny?",
+   "od": 1030,
+   "do": 2080
+  }
+ ],
+ "pip/pl-koza": [
+  {
+   "s": "koza",
+   "od": 110,
+   "do": 700
+  }
+ ],
+ "pip/pl-krab": [
+  {
+   "s": "krab",
+   "od": 110,
+   "do": 1540
+  }
+ ],
+ "pip/pl-krowa-czyli": [
+  {
+   "s": "Krowa,",
+   "od": 110,
+   "do": 950
+  },
+  {
+   "s": "czyli",
+   "od": 950,
+   "do": 1540
+  }
+ ],
+ "pip/pl-ksiezyc": [
+  {
+   "s": "Księżyc",
+   "od": 110,
+   "do": 1060
+  }
+ ],
+ "pip/pl-kto-go-dogoni-musi-swietnie-plywac": [
+  {
+   "s": "Kto",
+   "od": 100,
+   "do": 340
+  },
+  {
+   "s": "go",
+   "od": 340,
+   "do": 560
+  },
+  {
+   "s": "dogoni,",
+   "od": 560,
+   "do": 1540
+  },
+  {
+   "s": "musi",
+   "od": 1540,
+   "do": 1740
+  },
+  {
+   "s": "świetnie",
+   "od": 1740,
+   "do": 2620
+  },
+  {
+   "s": "pływać",
+   "od": 2620,
+   "do": 3320
+  }
+ ],
+ "pip/pl-kto-siedzi-z-samego-przodu-i-ma-szeroki-dziob": [
+  {
+   "s": "Kto",
+   "od": 80,
+   "do": 250
+  },
+  {
+   "s": "siedzi",
+   "od": 250,
+   "do": 750
+  },
+  {
+   "s": "z",
+   "od": 750,
+   "do": 830
+  },
+  {
+   "s": "samego",
+   "od": 830,
+   "do": 1380
+  },
+  {
+   "s": "przodu",
+   "od": 1380,
+   "do": 1880
+  },
+  {
+   "s": "i",
+   "od": 1880,
+   "do": 2010
+  },
+  {
+   "s": "ma",
+   "od": 2010,
+   "do": 2390
+  },
+  {
+   "s": "szeroki",
+   "od": 2390,
+   "do": 2950
+  },
+  {
+   "s": "dziób?",
+   "od": 2950,
+   "do": 3520
+  }
+ ],
+ "pip/pl-kto-wejdzie-pierwszy-ten-kto-najladniej-czekal-pokaz-go": [
+  {
+   "s": "Kto",
+   "od": 50,
+   "do": 200
+  },
+  {
+   "s": "wejdzie",
+   "od": 200,
+   "do": 490
+  },
+  {
+   "s": "pierwszy?",
+   "od": 490,
+   "do": 1100
+  },
+  {
+   "s": "Ten,",
+   "od": 1100,
+   "do": 1550
+  },
+  {
+   "s": "kto",
+   "od": 1550,
+   "do": 1660
+  },
+  {
+   "s": "najładniej",
+   "od": 1660,
+   "do": 2350
+  },
+  {
+   "s": "czekał.",
+   "od": 2350,
+   "do": 3220
+  },
+  {
+   "s": "Pokaż",
+   "od": 3220,
+   "do": 3420
+  },
+  {
+   "s": "go.",
+   "od": 3420,
+   "do": 3800
+  }
+ ],
+ "pip/pl-ktos-gra-w-trawie-jak-na-skrzypkach-dotknij-go-to-wskoczy-do": [
+  {
+   "s": "Ktoś",
+   "od": 80,
+   "do": 320
+  },
+  {
+   "s": "gra",
+   "od": 320,
+   "do": 560
+  },
+  {
+   "s": "w",
+   "od": 560,
+   "do": 640
+  },
+  {
+   "s": "trawie",
+   "od": 640,
+   "do": 1120
+  },
+  {
+   "s": "jak",
+   "od": 1120,
+   "do": 1360
+  },
+  {
+   "s": "na",
+   "od": 1360,
+   "do": 1530
+  },
+  {
+   "s": "skrzypkach.",
+   "od": 1530,
+   "do": 2380
+  },
+  {
+   "s": "Dotknij",
+   "od": 3040,
+   "do": 3260
+  },
+  {
+   "s": "go,",
+   "od": 3260,
+   "do": 3800
+  },
+  {
+   "s": "to",
+   "od": 3800,
+   "do": 3990
+  },
+  {
+   "s": "wskoczy",
+   "od": 3990,
+   "do": 4430
+  },
+  {
+   "s": "do",
+   "od": 4430,
+   "do": 4560
+  },
+  {
+   "s": "ramki.",
+   "od": 4560,
+   "do": 5180
+  }
+ ],
+ "pip/pl-ktos-nie-spi-posluchaj-kto-to-i-dotknij": [
+  {
+   "s": "Ktoś",
+   "od": 90,
+   "do": 370
+  },
+  {
+   "s": "nie",
+   "od": 370,
+   "do": 650
+  },
+  {
+   "s": "śpi.",
+   "od": 650,
+   "do": 960
+  },
+  {
+   "s": "Posłuchaj,",
+   "od": 2020,
+   "do": 2700
+  },
+  {
+   "s": "kto",
+   "od": 2700,
+   "do": 3220
+  },
+  {
+   "s": "to",
+   "od": 3220,
+   "do": 3580
+  },
+  {
+   "s": "i",
+   "od": 3580,
+   "do": 3660
+  },
+  {
+   "s": "dotknij.",
+   "od": 3660,
+   "do": 4460
+  }
+ ],
+ "pip/pl-ktos-przybiegl-prosto-ze-stawu-kto-to": [
+  {
+   "s": "Ktoś",
+   "od": 80,
+   "do": 320
+  },
+  {
+   "s": "przybiegł",
+   "od": 320,
+   "do": 1060
+  },
+  {
+   "s": "prosto",
+   "od": 1060,
+   "do": 1560
+  },
+  {
+   "s": "ze",
+   "od": 1560,
+   "do": 1720
+  },
+  {
+   "s": "stawu.",
+   "od": 1720,
+   "do": 2440
+  },
+  {
+   "s": "Kto",
+   "od": 3220,
+   "do": 3230
+  },
+  {
+   "s": "to?",
+   "od": 3230,
+   "do": 3720
+  }
+ ],
+ "pip/pl-kura": [
+  {
+   "s": "Kura",
+   "od": 170,
+   "do": 700
+  }
+ ],
+ "pip/pl-labedz": [
+  {
+   "s": "Łabęć.",
+   "od": 130,
+   "do": 760
+  }
+ ],
+ "pip/pl-ladnie-powiedziane": [
+  {
+   "s": "Ładnie",
+   "od": 60,
+   "do": 360
+  },
+  {
+   "s": "powiedziane.",
+   "od": 360,
+   "do": 1220
+  }
+ ],
+ "pip/pl-lampka-swieci-i-nareszcie-jest-cicho-chociaz-zaraz-zaraz": [
+  {
+   "s": "Lampka",
+   "od": 70,
+   "do": 440
+  },
+  {
+   "s": "świeci",
+   "od": 440,
+   "do": 840
+  },
+  {
+   "s": "i",
+   "od": 840,
+   "do": 930
+  },
+  {
+   "s": "nareszcie",
+   "od": 930,
+   "do": 1540
+  },
+  {
+   "s": "jest",
+   "od": 1540,
+   "do": 1820
+  },
+  {
+   "s": "cicho.",
+   "od": 1820,
+   "do": 2440
+  },
+  {
+   "s": "Chociaż",
+   "od": 3060,
+   "do": 3560
+  },
+  {
+   "s": "zaraz,",
+   "od": 3560,
+   "do": 4670
+  },
+  {
+   "s": "zaraz!",
+   "od": 4670,
+   "do": 5500
+  }
+ ],
+ "pip/pl-lap-zlodzieja-kto-porwal-nam-list-do-gory": [
+  {
+   "s": "Łap",
+   "od": 80,
+   "do": 240
+  },
+  {
+   "s": "złodzieja,",
+   "od": 240,
+   "do": 1180
+  },
+  {
+   "s": "kto",
+   "od": 1180,
+   "do": 1570
+  },
+  {
+   "s": "porwał",
+   "od": 1570,
+   "do": 1930
+  },
+  {
+   "s": "nam",
+   "od": 1930,
+   "do": 2180
+  },
+  {
+   "s": "list",
+   "od": 2180,
+   "do": 2510
+  },
+  {
+   "s": "do",
+   "od": 2510,
+   "do": 2670
+  },
+  {
+   "s": "góry?",
+   "od": 2670,
+   "do": 3280
+  }
+ ],
+ "pip/pl-leci-dalej-kto-zlapie-go-w-szczypce": [
+  {
+   "s": "Leci",
+   "od": 110,
+   "do": 290
+  },
+  {
+   "s": "dalej.",
+   "od": 290,
+   "do": 900
+  },
+  {
+   "s": "Kto",
+   "od": 1260,
+   "do": 1270
+  },
+  {
+   "s": "złapie",
+   "od": 1270,
+   "do": 1570
+  },
+  {
+   "s": "go",
+   "od": 1570,
+   "do": 1720
+  },
+  {
+   "s": "w",
+   "od": 1720,
+   "do": 1790
+  },
+  {
+   "s": "szczypce?",
+   "od": 1790,
+   "do": 2640
+  }
+ ],
+ "pip/pl-leci-szukac-kolacji-a-lisow-nie-jada-powiedz": [
+  {
+   "s": "Leci",
+   "od": 110,
+   "do": 320
+  },
+  {
+   "s": "szukać",
+   "od": 320,
+   "do": 800
+  },
+  {
+   "s": "kolacji,",
+   "od": 800,
+   "do": 1550
+  },
+  {
+   "s": "a",
+   "od": 1550,
+   "do": 1630
+  },
+  {
+   "s": "lisów",
+   "od": 1630,
+   "do": 2060
+  },
+  {
+   "s": "nie",
+   "od": 2060,
+   "do": 2320
+  },
+  {
+   "s": "jada.",
+   "od": 2320,
+   "do": 2700
+  },
+  {
+   "s": "Powiedz.",
+   "od": 3280,
+   "do": 3700
+  }
+ ],
+ "pip/pl-list-ktos-napisal-do-nas-list-lezy-na-piasku-i-tylko-czeka": [
+  {
+   "s": "List.",
+   "od": 110,
+   "do": 780
+  },
+  {
+   "s": "Ktoś",
+   "od": 780,
+   "do": 1160
+  },
+  {
+   "s": "napisał",
+   "od": 1160,
+   "do": 1730
+  },
+  {
+   "s": "do",
+   "od": 1730,
+   "do": 1910
+  },
+  {
+   "s": "nas",
+   "od": 1910,
+   "do": 2180
+  },
+  {
+   "s": "list.",
+   "od": 2180,
+   "do": 2840
+  },
+  {
+   "s": "Leży",
+   "od": 2840,
+   "do": 3530
+  },
+  {
+   "s": "na",
+   "od": 3530,
+   "do": 3570
+  },
+  {
+   "s": "piasku",
+   "od": 3570,
+   "do": 4270
+  },
+  {
+   "s": "i",
+   "od": 4270,
+   "do": 4390
+  },
+  {
+   "s": "tylko",
+   "od": 4390,
+   "do": 4980
+  },
+  {
+   "s": "czeka.",
+   "od": 4980,
+   "do": 5620
+  }
+ ],
+ "pip/pl-list-przelecial-jej-tuz-nad-nosem-kibicuj-jej": [
+  {
+   "s": "List",
+   "od": 110,
+   "do": 300
+  },
+  {
+   "s": "przeleciał",
+   "od": 300,
+   "do": 1040
+  },
+  {
+   "s": "jej",
+   "od": 1040,
+   "do": 1260
+  },
+  {
+   "s": "tuż",
+   "od": 1260,
+   "do": 1480
+  },
+  {
+   "s": "nad",
+   "od": 1480,
+   "do": 1700
+  },
+  {
+   "s": "nosem.",
+   "od": 1700,
+   "do": 2360
+  },
+  {
+   "s": "Kibicuj",
+   "od": 3040,
+   "do": 3200
+  },
+  {
+   "s": "jej.",
+   "od": 3200,
+   "do": 3940
+  }
+ ],
+ "pip/pl-mamy-go-z-powrotem-otworzmy-zanim-znow-cos-go-porwie-po-angi": [
+  {
+   "s": "Mamy",
+   "od": 70,
+   "do": 280
+  },
+  {
+   "s": "go",
+   "od": 280,
+   "do": 420
+  },
+  {
+   "s": "z",
+   "od": 420,
+   "do": 490
+  },
+  {
+   "s": "powrotem.",
+   "od": 490,
+   "do": 1320
+  },
+  {
+   "s": "Otwórzmy,",
+   "od": 1780,
+   "do": 2440
+  },
+  {
+   "s": "zanim",
+   "od": 2440,
+   "do": 2940
+  },
+  {
+   "s": "znów",
+   "od": 2940,
+   "do": 3540
+  },
+  {
+   "s": "coś",
+   "od": 3540,
+   "do": 3590
+  },
+  {
+   "s": "go",
+   "od": 3590,
+   "do": 3780
+  },
+  {
+   "s": "porwie.",
+   "od": 3780,
+   "do": 4220
+  },
+  {
+   "s": "Po",
+   "od": 5060,
+   "do": 5130
+  },
+  {
+   "s": "angielsku",
+   "od": 5130,
+   "do": 6240
+  }
+ ],
+ "pip/pl-mewa": [
+  {
+   "s": "Mewa.",
+   "od": 110,
+   "do": 600
+  }
+ ],
+ "pip/pl-mowi-ze-byla-tu-pierwsza-powiedz-jeszcze-glosniej-niz-ona": [
+  {
+   "s": "Mówi,",
+   "od": 100,
+   "do": 600
+  },
+  {
+   "s": "że",
+   "od": 600,
+   "do": 980
+  },
+  {
+   "s": "była",
+   "od": 980,
+   "do": 1200
+  },
+  {
+   "s": "tu",
+   "od": 1200,
+   "do": 1400
+  },
+  {
+   "s": "pierwsza.",
+   "od": 1400,
+   "do": 2220
+  },
+  {
+   "s": "Powiedz",
+   "od": 2620,
+   "do": 2810
+  },
+  {
+   "s": "jeszcze",
+   "od": 2810,
+   "do": 3330
+  },
+  {
+   "s": "głośniej",
+   "od": 3330,
+   "do": 4120
+  },
+  {
+   "s": "niż",
+   "od": 4120,
+   "do": 4380
+  },
+  {
+   "s": "ona.",
+   "od": 4380,
+   "do": 4920
+  }
+ ],
+ "pip/pl-mowi-ze-nieprawda-bo-ona-krotko-i-glosno": [
+  {
+   "s": "Mówi,",
+   "od": 70,
+   "do": 440
+  },
+  {
+   "s": "że",
+   "od": 440,
+   "do": 590
+  },
+  {
+   "s": "nieprawda,",
+   "od": 590,
+   "do": 1440
+  },
+  {
+   "s": "bo",
+   "od": 1440,
+   "do": 1630
+  },
+  {
+   "s": "ona.",
+   "od": 1630,
+   "do": 2220
+  },
+  {
+   "s": "Krótko",
+   "od": 3120,
+   "do": 3130
+  },
+  {
+   "s": "i",
+   "od": 3130,
+   "do": 3220
+  },
+  {
+   "s": "głośno.",
+   "od": 3220,
+   "do": 4360
+  }
+ ],
+ "pip/pl-mucha": [
+  {
+   "s": "Mucha.",
+   "od": 100,
+   "do": 560
+  }
+ ],
+ "pip/pl-mumbo-patrz-paczka-ciekawe-dla-kogo": [
+  {
+   "s": "Mumbo,",
+   "od": 110,
+   "do": 500
+  },
+  {
+   "s": "patrz,",
+   "od": 500,
+   "do": 1030
+  },
+  {
+   "s": "paczka.",
+   "od": 1030,
+   "do": 1720
+  },
+  {
+   "s": "Ciekawe,",
+   "od": 2280,
+   "do": 2530
+  },
+  {
+   "s": "dla",
+   "od": 2530,
+   "do": 2800
+  },
+  {
+   "s": "kogo.",
+   "od": 2800,
+   "do": 3460
+  }
+ ],
+ "pip/pl-myslala-ze-dzwonie-na-sniadanie-teraz-ty": [
+  {
+   "s": "Myślała,",
+   "od": 100,
+   "do": 630
+  },
+  {
+   "s": "że",
+   "od": 630,
+   "do": 770
+  },
+  {
+   "s": "dzwonię",
+   "od": 770,
+   "do": 1260
+  },
+  {
+   "s": "na",
+   "od": 1260,
+   "do": 1400
+  },
+  {
+   "s": "śniadanie.",
+   "od": 1400,
+   "do": 2100
+  },
+  {
+   "s": "Teraz",
+   "od": 2620,
+   "do": 2720
+  },
+  {
+   "s": "ty?",
+   "od": 2720,
+   "do": 3240
+  }
+ ],
+ "pip/pl-nadstaw-ucha-kto-mowi-najciszej-ze-wszystkich": [
+  {
+   "s": "Nadstaw",
+   "od": 100,
+   "do": 780
+  },
+  {
+   "s": "ucha.",
+   "od": 780,
+   "do": 1330
+  },
+  {
+   "s": "Kto",
+   "od": 1330,
+   "do": 1580
+  },
+  {
+   "s": "mówi",
+   "od": 1580,
+   "do": 1760
+  },
+  {
+   "s": "najciszej",
+   "od": 1760,
+   "do": 2330
+  },
+  {
+   "s": "ze",
+   "od": 2330,
+   "do": 2450
+  },
+  {
+   "s": "wszystkich?",
+   "od": 2450,
+   "do": 3340
+  }
+ ],
+ "pip/pl-naleza-jej-sie-wielkie-brawa-powiedz": [
+  {
+   "s": "Należą",
+   "od": 70,
+   "do": 440
+  },
+  {
+   "s": "jej",
+   "od": 440,
+   "do": 660
+  },
+  {
+   "s": "się",
+   "od": 660,
+   "do": 880
+  },
+  {
+   "s": "wielkie",
+   "od": 880,
+   "do": 1440
+  },
+  {
+   "s": "brawa?",
+   "od": 1440,
+   "do": 2040
+  },
+  {
+   "s": "Powiedz!",
+   "od": 2560,
+   "do": 3240
+  }
+ ],
+ "pip/pl-nawet-nie-zdazyla-sie-wytrzec-powiedz": [
+  {
+   "s": "Nawet",
+   "od": 100,
+   "do": 480
+  },
+  {
+   "s": "nie",
+   "od": 480,
+   "do": 770
+  },
+  {
+   "s": "zdążyła",
+   "od": 770,
+   "do": 1430
+  },
+  {
+   "s": "się",
+   "od": 1430,
+   "do": 1760
+  },
+  {
+   "s": "wytrzeć",
+   "od": 1760,
+   "do": 2640
+  },
+  {
+   "s": "\"Powiedz\".",
+   "od": 2640,
+   "do": 3680
+  }
+ ],
+ "pip/pl-no-i-uciekla-wiatr-niesie-nasz-list-prosto-do-morza": [
+  {
+   "s": "No",
+   "od": 110,
+   "do": 280
+  },
+  {
+   "s": "i",
+   "od": 280,
+   "do": 420
+  },
+  {
+   "s": "uciekła.",
+   "od": 420,
+   "do": 1840
+  },
+  {
+   "s": "Wiatr",
+   "od": 1840,
+   "do": 2360
+  },
+  {
+   "s": "niesie",
+   "od": 2360,
+   "do": 3080
+  },
+  {
+   "s": "nasz",
+   "od": 3080,
+   "do": 3410
+  },
+  {
+   "s": "list",
+   "od": 3410,
+   "do": 3760
+  },
+  {
+   "s": "prosto",
+   "od": 3760,
+   "do": 4360
+  },
+  {
+   "s": "do",
+   "od": 4360,
+   "do": 4550
+  },
+  {
+   "s": "morza.",
+   "od": 4550,
+   "do": 5360
+  }
+ ],
+ "pip/pl-no-nie-teraz-obudzil-sie-ktos-inny-kto": [
+  {
+   "s": "No",
+   "od": 100,
+   "do": 170
+  },
+  {
+   "s": "nie,",
+   "od": 170,
+   "do": 600
+  },
+  {
+   "s": "teraz",
+   "od": 600,
+   "do": 1190
+  },
+  {
+   "s": "obudził",
+   "od": 1190,
+   "do": 1630
+  },
+  {
+   "s": "się",
+   "od": 1630,
+   "do": 1890
+  },
+  {
+   "s": "ktoś",
+   "od": 1890,
+   "do": 2240
+  },
+  {
+   "s": "inny.",
+   "od": 2240,
+   "do": 2960
+  },
+  {
+   "s": "Kto?",
+   "od": 3580,
+   "do": 3960
+  }
+ ],
+ "pip/pl-no-pewnie-ani-troche-sie-nie-balem-prawie-powiedz-po-angiels": [
+  {
+   "s": "No",
+   "od": 100,
+   "do": 180
+  },
+  {
+   "s": "pewnie,",
+   "od": 180,
+   "do": 890
+  },
+  {
+   "s": "ani",
+   "od": 890,
+   "do": 1310
+  },
+  {
+   "s": "trochę",
+   "od": 1310,
+   "do": 1710
+  },
+  {
+   "s": "się",
+   "od": 1710,
+   "do": 1980
+  },
+  {
+   "s": "nie",
+   "od": 1980,
+   "do": 2250
+  },
+  {
+   "s": "bałem,",
+   "od": 2250,
+   "do": 2970
+  },
+  {
+   "s": "prawie.",
+   "od": 2970,
+   "do": 3460
+  },
+  {
+   "s": "Powiedz",
+   "od": 4000,
+   "do": 4510
+  },
+  {
+   "s": "po",
+   "od": 4510,
+   "do": 4810
+  },
+  {
+   "s": "angielsku.",
+   "od": 4810,
+   "do": 6660
+  }
+ ],
+ "pip/pl-obiecal-ze-teraz-ani-drgnie-zobaczymy-zawolaj-go": [
+  {
+   "s": "Obiecał,",
+   "od": 100,
+   "do": 670
+  },
+  {
+   "s": "że",
+   "od": 670,
+   "do": 820
+  },
+  {
+   "s": "teraz",
+   "od": 820,
+   "do": 1210
+  },
+  {
+   "s": "ani",
+   "od": 1210,
+   "do": 1440
+  },
+  {
+   "s": "drgnie.",
+   "od": 1440,
+   "do": 2270
+  },
+  {
+   "s": "Zobaczymy.",
+   "od": 2270,
+   "do": 3100
+  },
+  {
+   "s": "Zawołaj",
+   "od": 3100,
+   "do": 3800
+  },
+  {
+   "s": "go.",
+   "od": 3800,
+   "do": 4320
+  }
+ ],
+ "pip/pl-od-razu-ciszej": [
+  {
+   "s": "Od",
+   "od": 100,
+   "do": 200
+  },
+  {
+   "s": "razu",
+   "od": 200,
+   "do": 590
+  },
+  {
+   "s": "ciszej.",
+   "od": 590,
+   "do": 1200
+  }
+ ],
+ "pip/pl-od-razu-razniej": [
+  {
+   "s": "Od",
+   "od": 100,
+   "do": 160
+  },
+  {
+   "s": "razu",
+   "od": 160,
+   "do": 480
+  },
+  {
+   "s": "raźniej.",
+   "od": 480,
+   "do": 1300
+  }
+ ],
+ "pip/pl-od-razu-slychac": [
+  {
+   "s": "Od",
+   "od": 100,
+   "do": 160
+  },
+  {
+   "s": "razu",
+   "od": 160,
+   "do": 490
+  },
+  {
+   "s": "słychać.",
+   "od": 490,
+   "do": 1340
+  }
+ ],
+ "pip/pl-od-razu-znalezli-sie-chetni-i-to-dwaj-naraz": [
+  {
+   "s": "Od",
+   "od": 100,
+   "do": 180
+  },
+  {
+   "s": "razu",
+   "od": 180,
+   "do": 530
+  },
+  {
+   "s": "znaleźli",
+   "od": 530,
+   "do": 1260
+  },
+  {
+   "s": "się",
+   "od": 1260,
+   "do": 1530
+  },
+  {
+   "s": "chętni.",
+   "od": 1530,
+   "do": 2080
+  },
+  {
+   "s": "I",
+   "od": 3420,
+   "do": 3420
+  },
+  {
+   "s": "to",
+   "od": 3420,
+   "do": 3420
+  },
+  {
+   "s": "dwaj",
+   "od": 3420,
+   "do": 3530
+  },
+  {
+   "s": "naraz.",
+   "od": 3530,
+   "do": 4660
+  }
+ ],
+ "pip/pl-ona-chce-jeszcze-jedna-bajke-poglaskaj-ja-wtedy-usnie": [
+  {
+   "s": "Ona",
+   "od": 100,
+   "do": 200
+  },
+  {
+   "s": "chce",
+   "od": 200,
+   "do": 460
+  },
+  {
+   "s": "jeszcze",
+   "od": 460,
+   "do": 930
+  },
+  {
+   "s": "jedną",
+   "od": 930,
+   "do": 1260
+  },
+  {
+   "s": "bajkę.",
+   "od": 1260,
+   "do": 1820
+  },
+  {
+   "s": "Pogłaskaj",
+   "od": 2440,
+   "do": 2630
+  },
+  {
+   "s": "ją,",
+   "od": 2630,
+   "do": 2990
+  },
+  {
+   "s": "wtedy",
+   "od": 2990,
+   "do": 3450
+  },
+  {
+   "s": "uśnie.",
+   "od": 3450,
+   "do": 4240
+  }
+ ],
+ "pip/pl-ona-chce-jeszcze-jedna-bajke-uspij-ja-cichutko": [
+  {
+   "s": "Ona",
+   "od": 110,
+   "do": 210
+  },
+  {
+   "s": "chce",
+   "od": 210,
+   "do": 510
+  },
+  {
+   "s": "jeszcze",
+   "od": 510,
+   "do": 980
+  },
+  {
+   "s": "jedną",
+   "od": 980,
+   "do": 1330
+  },
+  {
+   "s": "bajkę.",
+   "od": 1330,
+   "do": 1970
+  },
+  {
+   "s": "Uśpij",
+   "od": 1970,
+   "do": 2430
+  },
+  {
+   "s": "ją",
+   "od": 2430,
+   "do": 2600
+  },
+  {
+   "s": "cichutko.",
+   "od": 2600,
+   "do": 3340
+  }
+ ],
+ "pip/pl-pajak": [
+  {
+   "s": "Pająk.",
+   "od": 80,
+   "do": 640
+  }
+ ],
+ "pip/pl-patrz-jak-dumnie-idzie-a-te-dwie-krzykaczki-nareszcie-umilkl": [
+  {
+   "s": "Patrz,",
+   "od": 110,
+   "do": 520
+  },
+  {
+   "s": "jak",
+   "od": 520,
+   "do": 740
+  },
+  {
+   "s": "dumnie",
+   "od": 740,
+   "do": 1180
+  },
+  {
+   "s": "idzie.",
+   "od": 1180,
+   "do": 1580
+  },
+  {
+   "s": "A",
+   "od": 2540,
+   "do": 2540
+  },
+  {
+   "s": "te",
+   "od": 2540,
+   "do": 2540
+  },
+  {
+   "s": "dwie",
+   "od": 2540,
+   "do": 2560
+  },
+  {
+   "s": "krzykaczki",
+   "od": 2560,
+   "do": 3700
+  },
+  {
+   "s": "nareszcie",
+   "od": 3700,
+   "do": 4350
+  },
+  {
+   "s": "umilkły.",
+   "od": 4350,
+   "do": 4900
+  },
+  {
+   "s": "Zaczynamy",
+   "od": 5420,
+   "do": 5670
+  },
+  {
+   "s": "zabawę.",
+   "od": 5670,
+   "do": 6500
+  }
+ ],
+ "pip/pl-pieknie-brzmi": [
+  {
+   "s": "Pięknie",
+   "od": 100,
+   "do": 980
+  },
+  {
+   "s": "brzmi.",
+   "od": 980,
+   "do": 1700
+  }
+ ],
+ "pip/pl-pieknie": [
+  {
+   "s": "Pięknie.",
+   "od": 70,
+   "do": 720
+  }
+ ],
+ "pip/pl-pies": [
+  {
+   "s": "Pies.",
+   "od": 60,
+   "do": 480
+  }
+ ],
+ "pip/pl-piskle": [
+  {
+   "s": "Pisklę",
+   "od": 90,
+   "do": 800
+  }
+ ],
+ "pip/pl-pocztowka-z-nasza-latarnia-a-kto-pierwszy-gonil-ja-nad-woda": [
+  {
+   "s": "Pocztówka",
+   "od": 80,
+   "do": 720
+  },
+  {
+   "s": "z",
+   "od": 720,
+   "do": 800
+  },
+  {
+   "s": "naszą",
+   "od": 800,
+   "do": 1200
+  },
+  {
+   "s": "latarnią.",
+   "od": 1200,
+   "do": 1860
+  },
+  {
+   "s": "A",
+   "od": 2560,
+   "do": 2560
+  },
+  {
+   "s": "kto",
+   "od": 2560,
+   "do": 2660
+  },
+  {
+   "s": "pierwszy",
+   "od": 2660,
+   "do": 3020
+  },
+  {
+   "s": "gonił",
+   "od": 3020,
+   "do": 3490
+  },
+  {
+   "s": "ją",
+   "od": 3490,
+   "do": 3680
+  },
+  {
+   "s": "nad",
+   "od": 3680,
+   "do": 3960
+  },
+  {
+   "s": "wodą?",
+   "od": 3960,
+   "do": 4720
+  }
+ ],
+ "pip/pl-posluchaj-uwaznie-kto-to-zrobil": [
+  {
+   "s": "Posłuchaj",
+   "od": 100,
+   "do": 720
+  },
+  {
+   "s": "uważnie,",
+   "od": 720,
+   "do": 1550
+  },
+  {
+   "s": "kto",
+   "od": 1550,
+   "do": 2100
+  },
+  {
+   "s": "to",
+   "od": 2100,
+   "do": 2220
+  },
+  {
+   "s": "zrobił.",
+   "od": 2220,
+   "do": 3040
+  }
+ ],
+ "pip/pl-potrzebny-nam-ktos-spokojny-kto-ma-osiem-nog-i-wcale-nie-ska": [
+  {
+   "s": "Potrzebny",
+   "od": 100,
+   "do": 570
+  },
+  {
+   "s": "nam",
+   "od": 570,
+   "do": 760
+  },
+  {
+   "s": "ktoś",
+   "od": 760,
+   "do": 1020
+  },
+  {
+   "s": "spokojny.",
+   "od": 1020,
+   "do": 1780
+  },
+  {
+   "s": "Kto",
+   "od": 2360,
+   "do": 2410
+  },
+  {
+   "s": "ma",
+   "od": 2410,
+   "do": 2460
+  },
+  {
+   "s": "osiem",
+   "od": 2460,
+   "do": 3040
+  },
+  {
+   "s": "nóg",
+   "od": 3040,
+   "do": 3460
+  },
+  {
+   "s": "i",
+   "od": 3460,
+   "do": 3510
+  },
+  {
+   "s": "wcale",
+   "od": 3510,
+   "do": 3780
+  },
+  {
+   "s": "nie",
+   "od": 3780,
+   "do": 3950
+  },
+  {
+   "s": "skacze?",
+   "od": 3950,
+   "do": 4480
+  }
+ ],
+ "pip/pl-powiedz-szybko": [
+  {
+   "s": "Powiedz",
+   "od": 260,
+   "do": 730
+  },
+  {
+   "s": "szybko",
+   "od": 730,
+   "do": 1380
+  }
+ ],
+ "pip/pl-powiedz": [
+  {
+   "s": "Powiedz!",
+   "od": 100,
+   "do": 720
+  }
+ ],
+ "pip/pl-powiedzmy-im-to-dla-was-po-angielsku": [
+  {
+   "s": "Powiedzmy",
+   "od": 100,
+   "do": 770
+  },
+  {
+   "s": "im",
+   "od": 770,
+   "do": 960
+  },
+  {
+   "s": "to",
+   "od": 960,
+   "do": 1280
+  },
+  {
+   "s": "dla",
+   "od": 1280,
+   "do": 1600
+  },
+  {
+   "s": "was",
+   "od": 1600,
+   "do": 2000
+  },
+  {
+   "s": "po",
+   "od": 2000,
+   "do": 2370
+  },
+  {
+   "s": "angielsku.",
+   "od": 2370,
+   "do": 3320
+  }
+ ],
+ "pip/pl-powiedzmy-mu-dobry-wieczor-po-angielsku": [
+  {
+   "s": "Powiedzmy",
+   "od": 100,
+   "do": 770
+  },
+  {
+   "s": "mu",
+   "od": 770,
+   "do": 960
+  },
+  {
+   "s": "\"Dobry",
+   "od": 960,
+   "do": 1590
+  },
+  {
+   "s": "wieczór\"",
+   "od": 1590,
+   "do": 2770
+  },
+  {
+   "s": "po",
+   "od": 2770,
+   "do": 2800
+  },
+  {
+   "s": "angielsku.",
+   "od": 2800,
+   "do": 4020
+  }
+ ],
+ "pip/pl-prawdziwy-lis": [
+  {
+   "s": "Prawdziwy",
+   "od": 80,
+   "do": 730
+  },
+  {
+   "s": "lis.",
+   "od": 730,
+   "do": 1000
+  }
+ ],
+ "pip/pl-przydaloby-sie-wiecej-swiatla-dotknij-tego-co-swieci-nad-drz": [
+  {
+   "s": "Przydałoby",
+   "od": 110,
+   "do": 660
+  },
+  {
+   "s": "się",
+   "od": 660,
+   "do": 860
+  },
+  {
+   "s": "więcej",
+   "od": 860,
+   "do": 1270
+  },
+  {
+   "s": "światła.",
+   "od": 1270,
+   "do": 2020
+  },
+  {
+   "s": "Dotknij",
+   "od": 2680,
+   "do": 2800
+  },
+  {
+   "s": "tego,",
+   "od": 2800,
+   "do": 3200
+  },
+  {
+   "s": "co",
+   "od": 3200,
+   "do": 3380
+  },
+  {
+   "s": "świeci",
+   "od": 3380,
+   "do": 3930
+  },
+  {
+   "s": "nad",
+   "od": 3930,
+   "do": 4230
+  },
+  {
+   "s": "drzewami.",
+   "od": 4230,
+   "do": 5260
+  }
+ ],
+ "pip/pl-pstryk-cala-trojka-w-ramce-i-nikt-nie-uciekl-wieszamy-zdjeci": [
+  {
+   "s": "Pstryk!",
+   "od": 80,
+   "do": 680
+  },
+  {
+   "s": "Cała",
+   "od": 680,
+   "do": 1450
+  },
+  {
+   "s": "trójka",
+   "od": 1450,
+   "do": 2120
+  },
+  {
+   "s": "w",
+   "od": 2120,
+   "do": 2200
+  },
+  {
+   "s": "ramce",
+   "od": 2200,
+   "do": 2620
+  },
+  {
+   "s": "i",
+   "od": 2620,
+   "do": 2700
+  },
+  {
+   "s": "nikt",
+   "od": 2700,
+   "do": 3020
+  },
+  {
+   "s": "nie",
+   "od": 3020,
+   "do": 3250
+  },
+  {
+   "s": "uciekł.",
+   "od": 3250,
+   "do": 3740
+  },
+  {
+   "s": "Wieszamy",
+   "od": 4180,
+   "do": 4490
+  },
+  {
+   "s": "zdjęcie",
+   "od": 4490,
+   "do": 5150
+  },
+  {
+   "s": "w",
+   "od": 5150,
+   "do": 5260
+  },
+  {
+   "s": "latarni.",
+   "od": 5260,
+   "do": 6240
+  }
+ ],
+ "pip/pl-raz-dwa-trzy-gramy-koncert-szybko-szybko-poki-swieci-slonce": [
+  {
+   "s": "Raz,",
+   "od": 130,
+   "do": 690
+  },
+  {
+   "s": "dwa,",
+   "od": 690,
+   "do": 920
+  },
+  {
+   "s": "trzy",
+   "od": 920,
+   "do": 1290
+  },
+  {
+   "s": "gramy",
+   "od": 1290,
+   "do": 1750
+  },
+  {
+   "s": "koncert.",
+   "od": 1750,
+   "do": 2460
+  },
+  {
+   "s": "Szybko,",
+   "od": 2880,
+   "do": 3000
+  },
+  {
+   "s": "szybko,",
+   "od": 3000,
+   "do": 3580
+  },
+  {
+   "s": "póki",
+   "od": 3580,
+   "do": 3760
+  },
+  {
+   "s": "świeci",
+   "od": 3760,
+   "do": 4160
+  },
+  {
+   "s": "słońce.",
+   "od": 4160,
+   "do": 4880
+  }
+ ],
+ "pip/pl-rety-az-podskoczylem-kto-ma-taki-donosny-glos": [
+  {
+   "s": "Rety,",
+   "od": 110,
+   "do": 680
+  },
+  {
+   "s": "aż",
+   "od": 680,
+   "do": 1190
+  },
+  {
+   "s": "podskoczyłem.",
+   "od": 1190,
+   "do": 2420
+  },
+  {
+   "s": "Kto",
+   "od": 3120,
+   "do": 3120
+  },
+  {
+   "s": "ma",
+   "od": 3120,
+   "do": 3230
+  },
+  {
+   "s": "taki",
+   "od": 3230,
+   "do": 3330
+  },
+  {
+   "s": "donośny",
+   "od": 3330,
+   "do": 4310
+  },
+  {
+   "s": "głos?",
+   "od": 4310,
+   "do": 4800
+  }
+ ],
+ "pip/pl-rety-klebek-ma-nogi-to-owca": [
+  {
+   "s": "Rety,",
+   "od": 120,
+   "do": 1130
+  },
+  {
+   "s": "kłębek",
+   "od": 1130,
+   "do": 1520
+  },
+  {
+   "s": "ma",
+   "od": 1520,
+   "do": 1650
+  },
+  {
+   "s": "nogi.",
+   "od": 1650,
+   "do": 2250
+  },
+  {
+   "s": "To",
+   "od": 2250,
+   "do": 2310
+  },
+  {
+   "s": "owca.",
+   "od": 2310,
+   "do": 2860
+  }
+ ],
+ "pip/pl-rewelacja": [
+  {
+   "s": "REWELACJA",
+   "od": 110,
+   "do": 1420
+  }
+ ],
+ "pip/pl-ryba": [
+  {
+   "s": "RYBA!",
+   "od": 100,
+   "do": 700
+  }
+ ],
+ "pip/pl-silny-jak-dziesieciu-pipow-powiedz": [
+  {
+   "s": "Silny",
+   "od": 120,
+   "do": 430
+  },
+  {
+   "s": "jak",
+   "od": 430,
+   "do": 690
+  },
+  {
+   "s": "dziesięciu",
+   "od": 690,
+   "do": 1550
+  },
+  {
+   "s": "pipów,",
+   "od": 1550,
+   "do": 2620
+  },
+  {
+   "s": "powiedz:",
+   "od": 2620,
+   "do": 3440
+  }
+ ],
+ "pip/pl-slicznie": [
+  {
+   "s": "Ślicznie.",
+   "od": 80,
+   "do": 920
+  }
+ ],
+ "pip/pl-slonce-juz-zaszlo-a-zagroda-pusta-ktos-tu-zapomnial-o-spaniu": [
+  {
+   "s": "Słońce",
+   "od": 70,
+   "do": 440
+  },
+  {
+   "s": "już",
+   "od": 440,
+   "do": 670
+  },
+  {
+   "s": "zaszło,",
+   "od": 670,
+   "do": 1340
+  },
+  {
+   "s": "a",
+   "od": 1340,
+   "do": 1550
+  },
+  {
+   "s": "zagroda",
+   "od": 1550,
+   "do": 2140
+  },
+  {
+   "s": "pusta.",
+   "od": 2140,
+   "do": 2660
+  },
+  {
+   "s": "Ktoś",
+   "od": 3260,
+   "do": 3360
+  },
+  {
+   "s": "tu",
+   "od": 3360,
+   "do": 3400
+  },
+  {
+   "s": "zapomniał",
+   "od": 3400,
+   "do": 4460
+  },
+  {
+   "s": "o",
+   "od": 4460,
+   "do": 4580
+  },
+  {
+   "s": "spaniu.",
+   "od": 4580,
+   "do": 5680
+  }
+ ],
+ "pip/pl-slyszysz-ten-chichot-kto-sie-z-nas-smieje": [
+  {
+   "s": "Słyszysz",
+   "od": 60,
+   "do": 480
+  },
+  {
+   "s": "ten",
+   "od": 480,
+   "do": 660
+  },
+  {
+   "s": "sichot?",
+   "od": 660,
+   "do": 1250
+  },
+  {
+   "s": "Kto",
+   "od": 1250,
+   "do": 1740
+  },
+  {
+   "s": "się",
+   "od": 1740,
+   "do": 1760
+  },
+  {
+   "s": "z",
+   "od": 1760,
+   "do": 1840
+  },
+  {
+   "s": "nas",
+   "od": 1840,
+   "do": 2090
+  },
+  {
+   "s": "śmieje?",
+   "od": 2090,
+   "do": 2880
+  }
+ ],
+ "pip/pl-sprobujmy-jeszcze-raz": [
+  {
+   "s": "Spróbujmy",
+   "od": 100,
+   "do": 770
+  },
+  {
+   "s": "jeszcze",
+   "od": 770,
+   "do": 1390
+  },
+  {
+   "s": "raz.",
+   "od": 1390,
+   "do": 1700
+  }
+ ],
+ "pip/pl-stoi-jak-krol-i-nawet-nie-mrugnie-powiedz": [
+  {
+   "s": "Stoi",
+   "od": 110,
+   "do": 500
+  },
+  {
+   "s": "jak",
+   "od": 500,
+   "do": 1010
+  },
+  {
+   "s": "król",
+   "od": 1010,
+   "do": 1420
+  },
+  {
+   "s": "i",
+   "od": 1420,
+   "do": 1460
+  },
+  {
+   "s": "nawet",
+   "od": 1460,
+   "do": 1940
+  },
+  {
+   "s": "nie",
+   "od": 1940,
+   "do": 2150
+  },
+  {
+   "s": "mrugnie.",
+   "od": 2150,
+   "do": 2780
+  },
+  {
+   "s": "Powiedz.",
+   "od": 3220,
+   "do": 3780
+  }
+ ],
+ "pip/pl-super": [
+  {
+   "s": "Super!",
+   "od": 120,
+   "do": 580
+  }
+ ],
+ "pip/pl-swietnie": [
+  {
+   "s": "Świetnie!",
+   "od": 90,
+   "do": 1040
+  }
+ ],
+ "pip/pl-swinka-po-angielsku": [
+  {
+   "s": "Świnka",
+   "od": 100,
+   "do": 740
+  },
+  {
+   "s": "po",
+   "od": 740,
+   "do": 1180
+  },
+  {
+   "s": "angielsku",
+   "od": 1180,
+   "do": 2160
+  }
+ ],
+ "pip/pl-szybko-i-celnie": [
+  {
+   "s": "Szybko",
+   "od": 90,
+   "do": 540
+  },
+  {
+   "s": "i",
+   "od": 540,
+   "do": 630
+  },
+  {
+   "s": "celnie.",
+   "od": 630,
+   "do": 1200
+  }
+ ],
+ "pip/pl-tak-jest": [
+  {
+   "s": "Tak",
+   "od": 110,
+   "do": 330
+  },
+  {
+   "s": "jest.",
+   "od": 330,
+   "do": 760
+  }
+ ],
+ "pip/pl-tak-merda-ogonem-ze-az-wieje-powiedz": [
+  {
+   "s": "Tak",
+   "od": 110,
+   "do": 330
+  },
+  {
+   "s": "merda,",
+   "od": 330,
+   "do": 840
+  },
+  {
+   "s": "ogonem,",
+   "od": 840,
+   "do": 1560
+  },
+  {
+   "s": "że",
+   "od": 1560,
+   "do": 1740
+  },
+  {
+   "s": "aż",
+   "od": 1740,
+   "do": 1920
+  },
+  {
+   "s": "wieje,",
+   "od": 1920,
+   "do": 2610
+  },
+  {
+   "s": "powiedz.",
+   "od": 2610,
+   "do": 3060
+  }
+ ],
+ "pip/pl-tak-merda-ze-az-wieje-powiedz": [
+  {
+   "s": "Tak",
+   "od": 110,
+   "do": 330
+  },
+  {
+   "s": "merda,",
+   "od": 330,
+   "do": 940
+  },
+  {
+   "s": "że",
+   "od": 940,
+   "do": 1130
+  },
+  {
+   "s": "aż",
+   "od": 1130,
+   "do": 1320
+  },
+  {
+   "s": "wieje,",
+   "od": 1320,
+   "do": 2160
+  },
+  {
+   "s": "powiedz.",
+   "od": 2160,
+   "do": 2600
+  }
+ ],
+ "pip/pl-taki-sam-jak-ja-powiedz-do-nas-obu": [
+  {
+   "s": "Taki",
+   "od": 110,
+   "do": 480
+  },
+  {
+   "s": "sam",
+   "od": 480,
+   "do": 840
+  },
+  {
+   "s": "jak",
+   "od": 840,
+   "do": 1200
+  },
+  {
+   "s": "ja,",
+   "od": 1200,
+   "do": 1970
+  },
+  {
+   "s": "powiedz",
+   "od": 1970,
+   "do": 2300
+  },
+  {
+   "s": "do",
+   "od": 2300,
+   "do": 2450
+  },
+  {
+   "s": "nas",
+   "od": 2450,
+   "do": 2720
+  },
+  {
+   "s": "obu.",
+   "od": 2720,
+   "do": 3280
+  }
+ ],
+ "pip/pl-teraz-cala-orkiestra-gramy-po-angielsku": [
+  {
+   "s": "Teraz",
+   "od": 120,
+   "do": 500
+  },
+  {
+   "s": "cała",
+   "od": 500,
+   "do": 830
+  },
+  {
+   "s": "orkiestra",
+   "od": 830,
+   "do": 1700
+  },
+  {
+   "s": "gramy",
+   "od": 1700,
+   "do": 2730
+  },
+  {
+   "s": "po",
+   "od": 2730,
+   "do": 3140
+  },
+  {
+   "s": "angielsku.",
+   "od": 3140,
+   "do": 4220
+  }
+ ],
+ "pip/pl-teraz-lsni-ramka-jest-niebieska-czyli": [
+  {
+   "s": "Teraz",
+   "od": 120,
+   "do": 580
+  },
+  {
+   "s": "lśni,",
+   "od": 580,
+   "do": 1230
+  },
+  {
+   "s": "ramka",
+   "od": 1230,
+   "do": 1650
+  },
+  {
+   "s": "jest",
+   "od": 1650,
+   "do": 1990
+  },
+  {
+   "s": "niebieska,",
+   "od": 1990,
+   "do": 2960
+  },
+  {
+   "s": "czyli...",
+   "od": 2960,
+   "do": 3620
+  }
+ ],
+ "pip/pl-teraz-na-drodze-stoi-klebek-welny-dotknij-go-to-sie-odsunie": [
+  {
+   "s": "Teraz",
+   "od": 120,
+   "do": 370
+  },
+  {
+   "s": "na",
+   "od": 370,
+   "do": 510
+  },
+  {
+   "s": "drodze",
+   "od": 510,
+   "do": 940
+  },
+  {
+   "s": "stoi",
+   "od": 940,
+   "do": 1260
+  },
+  {
+   "s": "kłębek",
+   "od": 1260,
+   "do": 1710
+  },
+  {
+   "s": "wełny.",
+   "od": 1710,
+   "do": 2340
+  },
+  {
+   "s": "Dotknij",
+   "od": 3080,
+   "do": 3280
+  },
+  {
+   "s": "go,",
+   "od": 3280,
+   "do": 3840
+  },
+  {
+   "s": "to",
+   "od": 3840,
+   "do": 3990
+  },
+  {
+   "s": "się",
+   "od": 3990,
+   "do": 4210
+  },
+  {
+   "s": "odsunie.",
+   "od": 4210,
+   "do": 4980
+  }
+ ],
+ "pip/pl-teraz-odpowiedzieli-wszyscy-zostajemy-tu-na-caly-dzien": [
+  {
+   "s": "Teraz",
+   "od": 120,
+   "do": 340
+  },
+  {
+   "s": "odpowiedzieli",
+   "od": 340,
+   "do": 1220
+  },
+  {
+   "s": "wszyscy",
+   "od": 1220,
+   "do": 1700
+  },
+  {
+   "s": "Zostajemy",
+   "od": 1700,
+   "do": 2710
+  },
+  {
+   "s": "tu",
+   "od": 2710,
+   "do": 2930
+  },
+  {
+   "s": "na",
+   "od": 2930,
+   "do": 3150
+  },
+  {
+   "s": "cały",
+   "od": 3150,
+   "do": 4030
+  },
+  {
+   "s": "dzień",
+   "od": 4030,
+   "do": 4200
+  }
+ ],
+ "pip/pl-teraz-zadzwon-swoim-glosem": [
+  {
+   "s": "Teraz",
+   "od": 130,
+   "do": 400
+  },
+  {
+   "s": "zadzwoń",
+   "od": 400,
+   "do": 960
+  },
+  {
+   "s": "swoim",
+   "od": 960,
+   "do": 1360
+  },
+  {
+   "s": "głosem.",
+   "od": 1360,
+   "do": 2120
+  }
+ ],
+ "pip/pl-to-lustro-duch-czy-ktos-prawdziwy-dotknij-i-sprawdz": [
+  {
+   "s": "To",
+   "od": 120,
+   "do": 130
+  },
+  {
+   "s": "lustro,",
+   "od": 130,
+   "do": 610
+  },
+  {
+   "s": "duch,",
+   "od": 610,
+   "do": 980
+  },
+  {
+   "s": "czy",
+   "od": 980,
+   "do": 1170
+  },
+  {
+   "s": "ktoś",
+   "od": 1170,
+   "do": 1440
+  },
+  {
+   "s": "prawdziwy?",
+   "od": 1440,
+   "do": 2240
+  },
+  {
+   "s": "Dotknij",
+   "od": 2940,
+   "do": 3500
+  },
+  {
+   "s": "i",
+   "od": 3500,
+   "do": 3640
+  },
+  {
+   "s": "sprawdź.",
+   "od": 3640,
+   "do": 4900
+  }
+ ],
+ "pip/pl-to-nasze-haslo-podaj-haslo": [
+  {
+   "s": "To",
+   "od": 130,
+   "do": 170
+  },
+  {
+   "s": "nasze",
+   "od": 170,
+   "do": 630
+  },
+  {
+   "s": "hasło.",
+   "od": 630,
+   "do": 1370
+  },
+  {
+   "s": "Podaj",
+   "od": 1370,
+   "do": 1560
+  },
+  {
+   "s": "hasło.",
+   "od": 1560,
+   "do": 2140
+  }
+ ],
+ "pip/pl-to-on-tak-szural-w-trawie-sprobuj-powoli": [
+  {
+   "s": "To",
+   "od": 110,
+   "do": 160
+  },
+  {
+   "s": "on",
+   "od": 160,
+   "do": 320
+  },
+  {
+   "s": "tak",
+   "od": 320,
+   "do": 560
+  },
+  {
+   "s": "szurał",
+   "od": 560,
+   "do": 1040
+  },
+  {
+   "s": "w",
+   "od": 1040,
+   "do": 1150
+  },
+  {
+   "s": "trawie.",
+   "od": 1150,
+   "do": 2100
+  },
+  {
+   "s": "Spróbuj",
+   "od": 2100,
+   "do": 2440
+  },
+  {
+   "s": "powoli.",
+   "od": 2440,
+   "do": 3220
+  }
+ ],
+ "pip/pl-to-ona-bujala-nasza-lodka-powiedz": [
+  {
+   "s": "To",
+   "od": 110,
+   "do": 150
+  },
+  {
+   "s": "ona",
+   "od": 150,
+   "do": 380
+  },
+  {
+   "s": "bujała",
+   "od": 380,
+   "do": 830
+  },
+  {
+   "s": "naszą",
+   "od": 830,
+   "do": 1210
+  },
+  {
+   "s": "łódką.",
+   "od": 1210,
+   "do": 1880
+  },
+  {
+   "s": "Powiedz.",
+   "od": 2320,
+   "do": 2780
+  }
+ ],
+ "pip/pl-trafione-i-ani-odrobine-za-szybko-wywolaj-ja-na-bis": [
+  {
+   "s": "Trafi",
+   "od": 130,
+   "do": 490
+  },
+  {
+   "s": "one",
+   "od": 490,
+   "do": 790
+  },
+  {
+   "s": "i",
+   "od": 790,
+   "do": 890
+  },
+  {
+   "s": "ani",
+   "od": 890,
+   "do": 1430
+  },
+  {
+   "s": "odrobinę",
+   "od": 1430,
+   "do": 2180
+  },
+  {
+   "s": "za",
+   "od": 2180,
+   "do": 2410
+  },
+  {
+   "s": "szybko",
+   "od": 2410,
+   "do": 3160
+  },
+  {
+   "s": "wywołaj",
+   "od": 3160,
+   "do": 4000
+  },
+  {
+   "s": "ją",
+   "od": 4000,
+   "do": 4240
+  },
+  {
+   "s": "na",
+   "od": 4240,
+   "do": 4560
+  },
+  {
+   "s": "bis.",
+   "od": 4560,
+   "do": 5240
+  }
+ ],
+ "pip/pl-trzech-gosci-i-jedna-paczka-oj-bedzie-klotnia-chyba-ze-otwor": [
+  {
+   "s": "Trzech",
+   "od": 110,
+   "do": 510
+  },
+  {
+   "s": "gości",
+   "od": 510,
+   "do": 890
+  },
+  {
+   "s": "i",
+   "od": 890,
+   "do": 970
+  },
+  {
+   "s": "jedna",
+   "od": 970,
+   "do": 1380
+  },
+  {
+   "s": "paczka",
+   "od": 1380,
+   "do": 1920
+  },
+  {
+   "s": "Oj,",
+   "od": 1920,
+   "do": 2360
+  },
+  {
+   "s": "będzie",
+   "od": 2360,
+   "do": 3020
+  },
+  {
+   "s": "kłótnia",
+   "od": 3020,
+   "do": 3800
+  },
+  {
+   "s": "Chyba,",
+   "od": 3800,
+   "do": 4380
+  },
+  {
+   "s": "że",
+   "od": 4380,
+   "do": 4550
+  },
+  {
+   "s": "otworzymy",
+   "od": 4550,
+   "do": 5290
+  },
+  {
+   "s": "i",
+   "od": 5290,
+   "do": 5370
+  },
+  {
+   "s": "policzymy",
+   "od": 5370,
+   "do": 6180
+  }
+ ],
+ "pip/pl-trzyma-mocno-ani-mysli-puscic-powiedz": [
+  {
+   "s": "Trzyma",
+   "od": 120,
+   "do": 510
+  },
+  {
+   "s": "mocno,",
+   "od": 510,
+   "do": 1110
+  },
+  {
+   "s": "a",
+   "od": 1110,
+   "do": 1190
+  },
+  {
+   "s": "nie",
+   "od": 1190,
+   "do": 1450
+  },
+  {
+   "s": "myśli",
+   "od": 1450,
+   "do": 1910
+  },
+  {
+   "s": "puścić.",
+   "od": 1910,
+   "do": 2440
+  },
+  {
+   "s": "Powiedz.",
+   "od": 2820,
+   "do": 3500
+  }
+ ],
+ "pip/pl-udaje-powaznego-ale-chyba-sie-usmiecha-powiedz-elegancko": [
+  {
+   "s": "Udaje",
+   "od": 80,
+   "do": 400
+  },
+  {
+   "s": "poważnego,",
+   "od": 400,
+   "do": 1300
+  },
+  {
+   "s": "ale",
+   "od": 1300,
+   "do": 1800
+  },
+  {
+   "s": "chyba",
+   "od": 1800,
+   "do": 2050
+  },
+  {
+   "s": "się",
+   "od": 2050,
+   "do": 2290
+  },
+  {
+   "s": "uśmiecha.",
+   "od": 2290,
+   "do": 3020
+  },
+  {
+   "s": "Powiedz",
+   "od": 3460,
+   "do": 3570
+  },
+  {
+   "s": "elegancko.",
+   "od": 3570,
+   "do": 4540
+  }
+ ],
+ "pip/pl-uff-to-tylko-nietoperz": [
+  {
+   "s": "Uff,",
+   "od": 100,
+   "do": 500
+  },
+  {
+   "s": "to",
+   "od": 500,
+   "do": 1100
+  },
+  {
+   "s": "tylko",
+   "od": 1100,
+   "do": 1240
+  },
+  {
+   "s": "nietoperz.",
+   "od": 1240,
+   "do": 2200
+  }
+ ],
+ "pip/pl-uslyszeli-cie": [
+  {
+   "s": "Usłyszeliście!",
+   "od": 100,
+   "do": 960
+  }
+ ],
+ "pip/pl-uwaga-robie-do-zdjecia-wolamy-usmiech-po-angielsku": [
+  {
+   "s": "Uwaga",
+   "od": 70,
+   "do": 350
+  },
+  {
+   "s": "robię!",
+   "od": 350,
+   "do": 930
+  },
+  {
+   "s": "Do",
+   "od": 930,
+   "do": 1140
+  },
+  {
+   "s": "zdjęcia",
+   "od": 1140,
+   "do": 1700
+  },
+  {
+   "s": "wołamy!",
+   "od": 1700,
+   "do": 2630
+  },
+  {
+   "s": "Uśmiech",
+   "od": 2630,
+   "do": 3240
+  },
+  {
+   "s": "po",
+   "od": 3240,
+   "do": 3490
+  },
+  {
+   "s": "angielsku.",
+   "od": 3490,
+   "do": 4720
+  }
+ ],
+ "pip/pl-wcale-nie-boje-sie-ciemnosci-no-moze-troszeczke-ale-tylko-w-": [
+  {
+   "s": "Wcale",
+   "od": 70,
+   "do": 350
+  },
+  {
+   "s": "nie",
+   "od": 350,
+   "do": 560
+  },
+  {
+   "s": "boję",
+   "od": 560,
+   "do": 840
+  },
+  {
+   "s": "się",
+   "od": 840,
+   "do": 1050
+  },
+  {
+   "s": "ciemności.",
+   "od": 1050,
+   "do": 1940
+  },
+  {
+   "s": "No,",
+   "od": 2600,
+   "do": 2830
+  },
+  {
+   "s": "może",
+   "od": 2830,
+   "do": 2930
+  },
+  {
+   "s": "troszeczkę,",
+   "od": 2930,
+   "do": 4430
+  },
+  {
+   "s": "ale",
+   "od": 4430,
+   "do": 5160
+  },
+  {
+   "s": "tylko",
+   "od": 5160,
+   "do": 5170
+  },
+  {
+   "s": "w",
+   "od": 5170,
+   "do": 5250
+  },
+  {
+   "s": "lesie.",
+   "od": 5250,
+   "do": 6000
+  }
+ ],
+ "pip/pl-wlasnie-ono-kura-az-dziob-otworzyla-powiedz-to-dumnie": [
+  {
+   "s": "Właśnie",
+   "od": 100,
+   "do": 800
+  },
+  {
+   "s": "ono,",
+   "od": 800,
+   "do": 1350
+  },
+  {
+   "s": "kura",
+   "od": 1350,
+   "do": 1610
+  },
+  {
+   "s": "aż",
+   "od": 1610,
+   "do": 1760
+  },
+  {
+   "s": "dziób",
+   "od": 1760,
+   "do": 2140
+  },
+  {
+   "s": "otworzyła.",
+   "od": 2140,
+   "do": 3120
+  },
+  {
+   "s": "Powiedz",
+   "od": 3680,
+   "do": 3950
+  },
+  {
+   "s": "to",
+   "od": 3950,
+   "do": 4190
+  },
+  {
+   "s": "dumnie...",
+   "od": 4190,
+   "do": 4920
+  }
+ ],
+ "pip/pl-wszyscy-trzymaja-sie-mocno-ruszamy-po-angielsku": [
+  {
+   "s": "Wszyscy",
+   "od": 70,
+   "do": 530
+  },
+  {
+   "s": "trzymają",
+   "od": 530,
+   "do": 1140
+  },
+  {
+   "s": "się",
+   "od": 1140,
+   "do": 1370
+  },
+  {
+   "s": "mocno.",
+   "od": 1370,
+   "do": 2040
+  },
+  {
+   "s": "Ruszamy",
+   "od": 2760,
+   "do": 3440
+  },
+  {
+   "s": "po",
+   "od": 3440,
+   "do": 3720
+  },
+  {
+   "s": "angielsku.",
+   "od": 3720,
+   "do": 5160
+  }
+ ],
+ "pip/pl-wszyscy-w-srodku-powiedzmy-im-szeptem-dobranoc-po-angielsku": [
+  {
+   "s": "Wszyscy",
+   "od": 60,
+   "do": 450
+  },
+  {
+   "s": "w",
+   "od": 450,
+   "do": 510
+  },
+  {
+   "s": "środku.",
+   "od": 510,
+   "do": 1120
+  },
+  {
+   "s": "Powiedzmy",
+   "od": 1380,
+   "do": 1880
+  },
+  {
+   "s": "im",
+   "od": 1880,
+   "do": 2000
+  },
+  {
+   "s": "szeptem.",
+   "od": 2000,
+   "do": 2580
+  },
+  {
+   "s": "Dobranoc.",
+   "od": 2840,
+   "do": 3580
+  },
+  {
+   "s": "Po",
+   "od": 4020,
+   "do": 4080
+  },
+  {
+   "s": "angielsku.",
+   "od": 4080,
+   "do": 4980
+  }
+ ],
+ "pip/pl-wszystko-gra-i-jaki-kolor-czerwony-to": [
+  {
+   "s": "Wszystko",
+   "od": 70,
+   "do": 570
+  },
+  {
+   "s": "gra",
+   "od": 570,
+   "do": 800
+  },
+  {
+   "s": "i",
+   "od": 800,
+   "do": 1220
+  },
+  {
+   "s": "jaki",
+   "od": 1220,
+   "do": 1520
+  },
+  {
+   "s": "kolor",
+   "od": 1520,
+   "do": 2280
+  },
+  {
+   "s": "czerwony",
+   "od": 2280,
+   "do": 2880
+  },
+  {
+   "s": "to?",
+   "od": 2880,
+   "do": 3360
+  }
+ ],
+ "pip/pl-wydra": [
+  {
+   "s": "Wydra",
+   "od": 100,
+   "do": 780
+  }
+ ],
+ "pip/pl-wyszlo-swietnie": [
+  {
+   "s": "Wyszło",
+   "od": 100,
+   "do": 580
+  },
+  {
+   "s": "świetnie",
+   "od": 580,
+   "do": 1400
+  }
+ ],
+ "pip/pl-za-pozno-nasz-skrzypek-wyskoczyl-w-ostatniej-chwili": [
+  {
+   "s": "—",
+   "od": 70,
+   "do": 110
+  },
+  {
+   "s": "Za",
+   "od": 110,
+   "do": 220
+  },
+  {
+   "s": "późno!",
+   "od": 220,
+   "do": 840
+  },
+  {
+   "s": "—",
+   "od": 840,
+   "do": 950
+  },
+  {
+   "s": "nasz",
+   "od": 950,
+   "do": 1360
+  },
+  {
+   "s": "skrzypek",
+   "od": 1360,
+   "do": 2260
+  },
+  {
+   "s": "wyskoczył",
+   "od": 2260,
+   "do": 2730
+  },
+  {
+   "s": "w",
+   "od": 2730,
+   "do": 2750
+  },
+  {
+   "s": "ostatniej",
+   "od": 2750,
+   "do": 3300
+  },
+  {
+   "s": "chwili.",
+   "od": 3300,
+   "do": 3780
+  }
+ ],
+ "pip/pl-zabawa-jeszcze-sie-nie-zaczela-a-przy-furtce-juz-awantura-kt": [
+  {
+   "s": "Zabawa",
+   "od": 70,
+   "do": 420
+  },
+  {
+   "s": "jeszcze",
+   "od": 420,
+   "do": 920
+  },
+  {
+   "s": "się",
+   "od": 920,
+   "do": 1130
+  },
+  {
+   "s": "nie",
+   "od": 1130,
+   "do": 1340
+  },
+  {
+   "s": "zaczęła,",
+   "od": 1340,
+   "do": 2000
+  },
+  {
+   "s": "a",
+   "od": 2000,
+   "do": 2250
+  },
+  {
+   "s": "przy",
+   "od": 2250,
+   "do": 2390
+  },
+  {
+   "s": "furtce",
+   "od": 2390,
+   "do": 2920
+  },
+  {
+   "s": "już",
+   "od": 2920,
+   "do": 3060
+  },
+  {
+   "s": "awantura.",
+   "od": 3060,
+   "do": 3940
+  },
+  {
+   "s": "Kto",
+   "od": 4520,
+   "do": 4520
+  },
+  {
+   "s": "tak",
+   "od": 4520,
+   "do": 4600
+  },
+  {
+   "s": "krzyczy?",
+   "od": 4600,
+   "do": 5500
+  }
+ ],
+ "pip/pl-zagapila-sie-na-srodku-drogi-zawolaj-ja": [
+  {
+   "s": "Zagapiła",
+   "od": 70,
+   "do": 560
+  },
+  {
+   "s": "się",
+   "od": 560,
+   "do": 780
+  },
+  {
+   "s": "na",
+   "od": 780,
+   "do": 920
+  },
+  {
+   "s": "środku",
+   "od": 920,
+   "do": 1350
+  },
+  {
+   "s": "drogi.",
+   "od": 1350,
+   "do": 1980
+  },
+  {
+   "s": "Zawołaj",
+   "od": 2680,
+   "do": 3310
+  },
+  {
+   "s": "ją.",
+   "od": 3310,
+   "do": 3700
+  }
+ ],
+ "pip/pl-zaprosmy-je-do-srodka-prosze-wejdz-po-angielsku": [
+  {
+   "s": "Zaprośmy",
+   "od": 100,
+   "do": 700
+  },
+  {
+   "s": "je",
+   "od": 700,
+   "do": 870
+  },
+  {
+   "s": "do",
+   "od": 870,
+   "do": 1060
+  },
+  {
+   "s": "środka.",
+   "od": 1060,
+   "do": 2040
+  },
+  {
+   "s": "Proszę,",
+   "od": 2040,
+   "do": 2720
+  },
+  {
+   "s": "wejdź",
+   "od": 2720,
+   "do": 3220
+  },
+  {
+   "s": "po",
+   "od": 3220,
+   "do": 3610
+  },
+  {
+   "s": "angielsku.",
+   "od": 3610,
+   "do": 4640
+  }
+ ],
+ "pip/pl-zaraz-zaraz-ktos-tam-ma-moj-ogon-rudy-z-bialym-koncem-wszyst": [
+  {
+   "s": "Zaraz,",
+   "od": 130,
+   "do": 490
+  },
+  {
+   "s": "zaraz,",
+   "od": 490,
+   "do": 1020
+  },
+  {
+   "s": "ktoś",
+   "od": 1020,
+   "do": 1370
+  },
+  {
+   "s": "tam",
+   "od": 1370,
+   "do": 1630
+  },
+  {
+   "s": "ma",
+   "od": 1630,
+   "do": 1800
+  },
+  {
+   "s": "mój",
+   "od": 1800,
+   "do": 2050
+  },
+  {
+   "s": "ogon.",
+   "od": 2050,
+   "do": 2440
+  },
+  {
+   "s": "Rudy",
+   "od": 3240,
+   "do": 3240
+  },
+  {
+   "s": "z",
+   "od": 3240,
+   "do": 3240
+  },
+  {
+   "s": "białym",
+   "od": 3240,
+   "do": 3880
+  },
+  {
+   "s": "końcem",
+   "od": 3880,
+   "do": 4700
+  },
+  {
+   "s": "wszystko",
+   "od": 4700,
+   "do": 5170
+  },
+  {
+   "s": "się",
+   "od": 5170,
+   "do": 5350
+  },
+  {
+   "s": "zgadza.",
+   "od": 5350,
+   "do": 5900
+  }
+ ],
+ "pip/pl-zdazyla-do-ramki-zanim-powiedzialem-apsik-powtorz-szybciutko": [
+  {
+   "s": "Zdążyła",
+   "od": 70,
+   "do": 510
+  },
+  {
+   "s": "do",
+   "od": 510,
+   "do": 660
+  },
+  {
+   "s": "ramki,",
+   "od": 660,
+   "do": 1220
+  },
+  {
+   "s": "zanim",
+   "od": 1220,
+   "do": 1590
+  },
+  {
+   "s": "powiedziałem",
+   "od": 1590,
+   "do": 2360
+  },
+  {
+   "s": "apsik.",
+   "od": 2360,
+   "do": 2720
+  },
+  {
+   "s": "Powtórz",
+   "od": 3300,
+   "do": 3400
+  },
+  {
+   "s": "szybciutko.",
+   "od": 3400,
+   "do": 4620
+  }
+ ],
+ "pip/pl-ziewa-jeszcze-szerzej-niz-ja-powtorz": [
+  {
+   "s": "Ziewaj",
+   "od": 80,
+   "do": 480
+  },
+  {
+   "s": "jeszcze",
+   "od": 480,
+   "do": 1050
+  },
+  {
+   "s": "szerzej",
+   "od": 1050,
+   "do": 1610
+  },
+  {
+   "s": "niż",
+   "od": 1610,
+   "do": 1850
+  },
+  {
+   "s": "ja,",
+   "od": 1850,
+   "do": 2560
+  },
+  {
+   "s": "powtórz.",
+   "od": 2560,
+   "do": 3340
+  }
+ ],
+ "pip/pl-ziewnela-tak-ze-az-mnie-zdmuchnelo-ostatni-raz-szeptem": [
+  {
+   "s": "Ziewnęła",
+   "od": 100,
+   "do": 720
+  },
+  {
+   "s": "tak,",
+   "od": 720,
+   "do": 1100
+  },
+  {
+   "s": "że",
+   "od": 1100,
+   "do": 1230
+  },
+  {
+   "s": "aż",
+   "od": 1230,
+   "do": 1380
+  },
+  {
+   "s": "mnie",
+   "od": 1380,
+   "do": 1680
+  },
+  {
+   "s": "zdmuchnęło.",
+   "od": 1680,
+   "do": 2460
+  },
+  {
+   "s": "Ostatni",
+   "od": 3340,
+   "do": 3870
+  },
+  {
+   "s": "raz,",
+   "od": 3870,
+   "do": 4730
+  },
+  {
+   "s": "szeptem,",
+   "od": 4730,
+   "do": 5540
+  }
+ ],
+ "pip/pl-zjadlaby-nawet-moja-kamizelke-powiedz": [
+  {
+   "s": "Zjadłaby",
+   "od": 80,
+   "do": 650
+  },
+  {
+   "s": "nawet",
+   "od": 650,
+   "do": 1060
+  },
+  {
+   "s": "moją",
+   "od": 1060,
+   "do": 1400
+  },
+  {
+   "s": "kamizelkę?",
+   "od": 1400,
+   "do": 2460
+  },
+  {
+   "s": "Powiedz.",
+   "od": 2940,
+   "do": 3740
+  }
+ ],
+ "pip/pl-znakomicie": [
+  {
+   "s": "Znakomitie!",
+   "od": 70,
+   "do": 1000
+  }
+ ],
+ "pip/pl-znowu-ktos-szura-ale-teraz-juz-wiem-ze-to-nie-potwor-kto-to": [
+  {
+   "s": "Znowu",
+   "od": 90,
+   "do": 470
+  },
+  {
+   "s": "ktoś",
+   "od": 470,
+   "do": 820
+  },
+  {
+   "s": "szura,",
+   "od": 820,
+   "do": 1490
+  },
+  {
+   "s": "ale",
+   "od": 1490,
+   "do": 1940
+  },
+  {
+   "s": "teraz",
+   "od": 1940,
+   "do": 2230
+  },
+  {
+   "s": "już",
+   "od": 2230,
+   "do": 2500
+  },
+  {
+   "s": "wiem,",
+   "od": 2500,
+   "do": 3080
+  },
+  {
+   "s": "że",
+   "od": 3080,
+   "do": 3400
+  },
+  {
+   "s": "to",
+   "od": 3400,
+   "do": 3400
+  },
+  {
+   "s": "nie",
+   "od": 3400,
+   "do": 3640
+  },
+  {
+   "s": "potwór.",
+   "od": 3640,
+   "do": 4360
+  },
+  {
+   "s": "Kto",
+   "od": 4360,
+   "do": 4860
+  },
+  {
+   "s": "to?",
+   "od": 4860,
+   "do": 5320
+  }
+ ],
+ "pip/pl-znowu-ona-mowi-ze-gosci-trzeba-rozbujac-powiedz": [
+  {
+   "s": "Znowu",
+   "od": 100,
+   "do": 490
+  },
+  {
+   "s": "ona",
+   "od": 490,
+   "do": 800
+  },
+  {
+   "s": "mówi,",
+   "od": 800,
+   "do": 1420
+  },
+  {
+   "s": "że",
+   "od": 1420,
+   "do": 1580
+  },
+  {
+   "s": "gości",
+   "od": 1580,
+   "do": 2000
+  },
+  {
+   "s": "trzeba",
+   "od": 2000,
+   "do": 2460
+  },
+  {
+   "s": "rozbujać.",
+   "od": 2460,
+   "do": 3080
+  },
+  {
+   "s": "Powiedz.",
+   "od": 3440,
+   "do": 3880
+  }
+ ],
+ "pip/pl-zolta-po-angielsku": [
+  {
+   "s": "Żółta",
+   "od": 100,
+   "do": 520
+  },
+  {
+   "s": "po",
+   "od": 520,
+   "do": 850
+  },
+  {
+   "s": "angielsku.",
+   "od": 850,
+   "do": 2000
+  }
+ ],
+ "pip/pl-zrobimy-zdjecie-do-naszej-latarni-tylko-kogo-by-tu-sfotograf": [
+  {
+   "s": "Zrobimy",
+   "od": 70,
+   "do": 530
+  },
+  {
+   "s": "zdjęcie",
+   "od": 530,
+   "do": 1070
+  },
+  {
+   "s": "do",
+   "od": 1070,
+   "do": 1220
+  },
+  {
+   "s": "naszej",
+   "od": 1220,
+   "do": 1690
+  },
+  {
+   "s": "latarni.",
+   "od": 1690,
+   "do": 2300
+  },
+  {
+   "s": "Tylko",
+   "od": 3100,
+   "do": 3100
+  },
+  {
+   "s": "kogo",
+   "od": 3100,
+   "do": 3200
+  },
+  {
+   "s": "by",
+   "od": 3200,
+   "do": 3330
+  },
+  {
+   "s": "tu",
+   "od": 3330,
+   "do": 3520
+  },
+  {
+   "s": "sfotografować?",
+   "od": 3520,
+   "do": 5060
+  }
+ ],
+ "mumbo/all-set": [
+  {
+   "s": "All",
+   "od": 120,
+   "do": 500
+  },
+  {
+   "s": "set!",
+   "od": 500,
+   "do": 1060
+  }
+ ],
+ "mumbo/ant": [
+  {
+   "s": "Ant.",
+   "od": 110,
+   "do": 500
+  }
+ ],
+ "mumbo/badger": [
+  {
+   "s": "Badger.",
+   "od": 120,
+   "do": 2000
+  }
+ ],
+ "mumbo/beaver": [
+  {
+   "s": "Beaver.",
+   "od": 110,
+   "do": 1000
+  },
+  {
+   "s": "A-C-H-E-R.",
+   "od": 1000,
+   "do": 2000
+  }
+ ],
+ "mumbo/bee": [
+  {
+   "s": "B.",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/beetle": [
+  {
+   "s": "beetle.",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/bird": [
+  {
+   "s": "Bird.",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/blue": [
+  {
+   "s": "Blue.",
+   "od": 110,
+   "do": 500
+  }
+ ],
+ "mumbo/boat": [
+  {
+   "s": "Boat.",
+   "od": 110,
+   "do": 560
+  }
+ ],
+ "mumbo/butterfly": [
+  {
+   "s": "Butterfly",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/calf": [
+  {
+   "s": "Calf.",
+   "od": 120,
+   "do": 640
+  }
+ ],
+ "mumbo/cat": [
+  {
+   "s": "cat.",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/caterpillar": [
+  {
+   "s": "Caterpillar.t",
+   "od": 70,
+   "do": 1760
+  }
+ ],
+ "mumbo/deer": [
+  {
+   "s": "Dear.",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/donkey": [
+  {
+   "s": "Donkey.",
+   "od": 120,
+   "do": 1000
+  }
+ ],
+ "mumbo/fish": [
+  {
+   "s": "Fish.",
+   "od": 250,
+   "do": 1000
+  }
+ ],
+ "mumbo/frog": [
+  {
+   "s": "Frog.",
+   "od": 260,
+   "do": 1000
+  }
+ ],
+ "mumbo/gift": [
+  {
+   "s": "Gift.",
+   "od": 130,
+   "do": 640
+  }
+ ],
+ "mumbo/hello-sun": [
+  {
+   "s": "Hello,",
+   "od": 120,
+   "do": 470
+  },
+  {
+   "s": "son.",
+   "od": 470,
+   "do": 900
+  }
+ ],
+ "mumbo/hello-there": [
+  {
+   "s": "Hello",
+   "od": 120,
+   "do": 380
+  },
+  {
+   "s": "there!",
+   "od": 380,
+   "do": 1000
+  }
+ ],
+ "mumbo/lamb": [
+  {
+   "s": "lamb.",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/look-at-that": [
+  {
+   "s": "Look",
+   "od": 110,
+   "do": 250
+  },
+  {
+   "s": "at",
+   "od": 250,
+   "do": 400
+  },
+  {
+   "s": "that.",
+   "od": 400,
+   "do": 780
+  }
+ ],
+ "mumbo/look-closely": [
+  {
+   "s": "Look",
+   "od": 100,
+   "do": 570
+  },
+  {
+   "s": "closely.",
+   "od": 570,
+   "do": 1160
+  }
+ ],
+ "mumbo/mole": [
+  {
+   "s": "Mole.",
+   "od": 110,
+   "do": 500
+  }
+ ],
+ "mumbo/mouse": [
+  {
+   "s": "mouse.",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/octopus": [
+  {
+   "s": "Octopus",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "mumbo/owl": [
+  {
+   "s": "OWL",
+   "od": 110,
+   "do": 500
+  }
+ ],
+ "mumbo/rabbit": [
+  {
+   "s": "Rabbit.",
+   "od": 110,
+   "do": 380
+  }
+ ],
+ "mumbo/red": [
+  {
+   "s": "Red.",
+   "od": 110,
+   "do": 460
+  }
+ ],
+ "mumbo/snail": [
+  {
+   "s": "Snail",
+   "od": 140,
+   "do": 1000
+  }
+ ],
+ "mumbo/star": [
+  {
+   "s": "Star.",
+   "od": 130,
+   "do": 640
+  }
+ ],
+ "mumbo/starfish": [
+  {
+   "s": "Starfish.",
+   "od": 110,
+   "do": 720
+  }
+ ],
+ "mumbo/turtle": [
+  {
+   "s": "Turtle.",
+   "od": 120,
+   "do": 500
+  }
+ ],
+ "mumbo/we-did-it": [
+  {
+   "s": "We",
+   "od": 120,
+   "do": 140
+  },
+  {
+   "s": "did",
+   "od": 140,
+   "do": 390
+  },
+  {
+   "s": "it.",
+   "od": 390,
+   "do": 740
+  }
+ ],
+ "mumbo/worm": [
+  {
+   "s": "Worm.",
+   "od": 70,
+   "do": 500
+  }
+ ],
+ "mumbo/yellow": [
+  {
+   "s": "Yellow.",
+   "od": 110,
+   "do": 720
+  }
+ ],
+ "mumbo/your-turn": [
+  {
+   "s": "Your",
+   "od": 120,
+   "do": 510
+  },
+  {
+   "s": "turn.",
+   "od": 510,
+   "do": 1020
+  }
+ ],
+ "pip/bat": [
+  {
+   "s": "Bat.",
+   "od": 110,
+   "do": 460
+  }
+ ],
+ "pip/bell": [
+  {
+   "s": "Bell.",
+   "od": 100,
+   "do": 500
+  }
+ ],
+ "pip/blue": [
+  {
+   "s": "Blue.",
+   "od": 100,
+   "do": 320
+  }
+ ],
+ "pip/chick": [
+  {
+   "s": "Chick.",
+   "od": 100,
+   "do": 400
+  }
+ ],
+ "pip/come-in": [
+  {
+   "s": "Come",
+   "od": 130,
+   "do": 220
+  },
+  {
+   "s": "in!",
+   "od": 220,
+   "do": 500
+  }
+ ],
+ "pip/cow": [
+  {
+   "s": "Cow",
+   "od": 110,
+   "do": 700
+  }
+ ],
+ "pip/crab": [
+  {
+   "s": "Crab.",
+   "od": 110,
+   "do": 520
+  }
+ ],
+ "pip/dog": [
+  {
+   "s": "Dog.",
+   "od": 100,
+   "do": 560
+  }
+ ],
+ "pip/duck": [
+  {
+   "s": "Duck.",
+   "od": 110,
+   "do": 400
+  }
+ ],
+ "pip/fish": [
+  {
+   "s": "Fish.",
+   "od": 180,
+   "do": 500
+  }
+ ],
+ "pip/fly": [
+  {
+   "s": "Fly.",
+   "od": 120,
+   "do": 440
+  }
+ ],
+ "pip/for-you": [
+  {
+   "s": "For",
+   "od": 150,
+   "do": 320
+  },
+  {
+   "s": "you.",
+   "od": 320,
+   "do": 660
+  }
+ ],
+ "pip/fox": [
+  {
+   "s": "Fox.",
+   "od": 120,
+   "do": 500
+  }
+ ],
+ "pip/frog": [
+  {
+   "s": "Frog.",
+   "od": 190,
+   "do": 500
+  }
+ ],
+ "pip/goat": [
+  {
+   "s": "Goat.",
+   "od": 100,
+   "do": 560
+  }
+ ],
+ "pip/good-evening": [
+  {
+   "s": "Good",
+   "od": 100,
+   "do": 280
+  },
+  {
+   "s": "evening.",
+   "od": 280,
+   "do": 1000
+  }
+ ],
+ "pip/good-night": [
+  {
+   "s": "Good",
+   "od": 100,
+   "do": 240
+  },
+  {
+   "s": "night.",
+   "od": 240,
+   "do": 560
+  }
+ ],
+ "pip/goose": [
+  {
+   "s": "Goose.",
+   "od": 100,
+   "do": 1000
+  }
+ ],
+ "pip/grasshopper": [
+  {
+   "s": "Grasshopper",
+   "od": 110,
+   "do": 980
+  }
+ ],
+ "pip/green": [
+  {
+   "s": "Green.",
+   "od": 100,
+   "do": 520
+  }
+ ],
+ "pip/hedgehog": [
+  {
+   "s": "Hedgehog.",
+   "od": 80,
+   "do": 660
+  }
+ ],
+ "pip/hello-there": [
+  {
+   "s": "Hello",
+   "od": 110,
+   "do": 340
+  },
+  {
+   "s": "there.",
+   "od": 340,
+   "do": 680
+  }
+ ],
+ "pip/hen": [
+  {
+   "s": "Hen.",
+   "od": 120,
+   "do": 380
+  }
+ ],
+ "pip/horse": [
+  {
+   "s": "Horse.",
+   "od": 100,
+   "do": 1000
+  }
+ ],
+ "pip/let-s-go": [
+  {
+   "s": "Let's",
+   "od": 100,
+   "do": 350
+  },
+  {
+   "s": "go.",
+   "od": 350,
+   "do": 720
+  }
+ ],
+ "pip/let-s-play": [
+  {
+   "s": "Let's",
+   "od": 100,
+   "do": 300
+  },
+  {
+   "s": "play.",
+   "od": 300,
+   "do": 620
+  }
+ ],
+ "pip/moon": [
+  {
+   "s": "Moon.",
+   "od": 110,
+   "do": 480
+  }
+ ],
+ "pip/open-it": [
+  {
+   "s": "Open",
+   "od": 110,
+   "do": 440
+  },
+  {
+   "s": "it!",
+   "od": 440,
+   "do": 1000
+  }
+ ],
+ "pip/otter": [
+  {
+   "s": "Otter.",
+   "od": 110,
+   "do": 1000
+  }
+ ],
+ "pip/pig": [
+  {
+   "s": "Pig.",
+   "od": 120,
+   "do": 940
+  }
+ ],
+ "pip/red": [
+  {
+   "s": "Red.",
+   "od": 100,
+   "do": 520
+  }
+ ],
+ "pip/say-cheese": [
+  {
+   "s": "Say",
+   "od": 120,
+   "do": 300
+  },
+  {
+   "s": "cheese.",
+   "od": 300,
+   "do": 920
+  }
+ ],
+ "pip/seagull": [
+  {
+   "s": "seagull",
+   "od": 120,
+   "do": 2000
+  }
+ ],
+ "pip/seal": [
+  {
+   "s": "Seal",
+   "od": 100,
+   "do": 680
+  }
+ ],
+ "pip/sheep": [
+  {
+   "s": "Sheep.",
+   "od": 100,
+   "do": 600
+  }
+ ],
+ "pip/spider": [
+  {
+   "s": "Spider.",
+   "od": 100,
+   "do": 1000
+  }
+ ],
+ "pip/swan": [
+  {
+   "s": "Swan",
+   "od": 100,
+   "do": 820
+  }
+ ],
+ "pip/yellow": [
+  {
+   "s": "Yellow.",
+   "od": 100,
+   "do": 2000
+  }
+ ]
+}

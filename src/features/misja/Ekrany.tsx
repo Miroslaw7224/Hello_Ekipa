@@ -93,7 +93,7 @@ export function EkranGlowny({ naGraj, bajki, ukonczone, cisza, przelaczCisze, ot
       <GwiazdkaPostepu bajki={bajki} ukonczone={ukonczone} />
       <Klodka otworz={otworzRodzica} />
       <PrzyciskDzwieku cisza={cisza} przelacz={przelaczCisze} style={{ left: "12vmin", top: "3vmin" }} />
-      <div style={{ position: "absolute", top: "5%", width: "100%", textAlign: "center", fontSize: "11vmin", fontWeight: 900, color: "#ffd54a", WebkitTextStroke: "0.6vmin #b4561a", textShadow: "0 1vmin 0 #b4561a, 0 1.6vmin 2vmin rgba(0,0,0,0.35)", letterSpacing: "0.2vmin", pointerEvents: "none" }}>Ekipa Hello</div>
+      <h1 className="tytul-ekranu-glownego">Ekipa <span>Hello</span></h1>
       <button data-testid="graj" aria-label="graj" onPointerDown={naGraj} style={{ position: "relative", width: "26vmin", height: "26vmin", borderRadius: "50%", background: "#e53935", border: "1.4vmin solid #ffd54a", color: "white", fontSize: "13vmin", paddingLeft: "1.6vmin", boxShadow: "0 1.2vmin 0 #b4561a, 0 2vmin 3vmin rgba(0,0,0,0.4)" }}>
         ▶
       </button>

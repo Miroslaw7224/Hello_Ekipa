@@ -25,61 +25,73 @@
       "scena": "lesna-polanka",
       "obraz": "/przedmioty/karta-krolik.png",
       "podpis": "królik",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 61,
       "y": 79,
-      "szer": 17
+      "szer": 17,
+      "odglos": "krolik"
     },
     "karta-krolik-miejsce": {
       "scena": "lesna-polanka",
       "obraz": "/przedmioty/karta-krolik.png",
       "podpis": "królik",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 42.5,
       "y": 31.5,
       "szer": 10,
-      "z": 40
+      "z": 40,
+      "odglos": "krolik"
     },
     "karta-sowa": {
       "scena": "lesna-polanka",
       "obraz": "/przedmioty/karta-sowa.png",
       "podpis": "sowa",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 61,
       "y": 79,
-      "szer": 17
+      "szer": 17,
+      "odglos": "sowa"
     },
     "karta-sowa-miejsce": {
       "scena": "lesna-polanka",
       "obraz": "/przedmioty/karta-sowa.png",
       "podpis": "sowa",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 61,
       "y": 31.5,
       "szer": 10,
-      "z": 40
+      "z": 40,
+      "odglos": "sowa"
     },
     "karta-jelen": {
       "scena": "lesna-polanka",
       "obraz": "/przedmioty/karta-jelen.png",
       "podpis": "jeleń",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 61,
       "y": 79,
-      "szer": 17
+      "szer": 17,
+      "odglos": "jelen"
     },
     "karta-jelen-miejsce": {
       "scena": "lesna-polanka",
       "obraz": "/przedmioty/karta-jelen.png",
       "podpis": "jeleń",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 79.5,
       "y": 31.5,
       "szer": 10,
-      "z": 40
+      "z": 40,
+      "odglos": "jelen"
     },
     "swiatelka-tropow": {
       "scena": "lesna-polanka",
@@ -91,6 +103,27 @@
       "y": 61,
       "szer": 44,
       "z": 84
+    },
+    "wielki-slad": {
+      "scena": "lesna-polanka",
+      "obraz": "/przedmioty/wielki-slad.png",
+      "podpis": "wielki ślad",
+      "poczatkowo": false,
+      "x": 38.3,
+      "y": 89.7,
+      "szer": 9,
+      "spokojny": true
+    },
+    "wielki-slad-miejsce": {
+      "scena": "lesna-polanka",
+      "obraz": "/przedmioty/wielki-slad.png",
+      "podpis": "wielki ślad",
+      "poczatkowo": false,
+      "x": 29.7,
+      "y": 90.5,
+      "szer": 8.7,
+      "spokojny": true,
+      "dotykalny": false
     }
   },
   "frazy": {
@@ -98,25 +131,25 @@
       [
         {
           "jez": "pl",
-          "tekst": "Brawo!"
+          "tekst": "Dobra robota!"
         }
       ],
       [
         {
           "jez": "pl",
-          "tekst": "Super!"
+          "tekst": "Brawo, detektywie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Zgadza się!"
         }
       ],
       [
         {
           "jez": "pl",
           "tekst": "Świetnie!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Hurra!"
         }
       ]
     ],
@@ -141,54 +174,17 @@
   },
   "kroki": [
     {
-      "typ": "kwestia",
       "scena": "lesna-polanka",
       "postac": "mumbo",
+      "typ": "kwestia",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Hej, tu Mumbo! O, ślady! Chciałem przymierzyć łapę, ale jest za duża. Sprawdzimy, kto tędy szedł?"
+          "tekst": "Detektyw Mumbo na tropie! Na niebieskiej tablicy są trzy ślady. Kto je zostawił?"
         }
-      ],
-      "poza": "wave"
+      ]
     },
     {
-      "typ": "znajdz_i_powiedz",
-      "scena": "lesna-polanka",
-      "postac": "mumbo",
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Pokaż niebieską tablicę!"
-        }
-      ],
-      "cel": "niebieska-tablica-tropow",
-      "pochwala": [
-        {
-          "jez": "pl",
-          "tekst": "Niebieska jak niebo!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
-        },
-        {
-          "jez": "en",
-          "tekst": "blue"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powiesz ze mną?"
-        },
-        {
-          "jez": "en",
-          "tekst": "Blue!"
-        }
-      ],
-      "efekt": "podskok"
-    },
-    {
-      "typ": "znajdz_i_powiedz",
       "scena": "lesna-polanka",
       "postac": "mumbo",
       "ustaw": {
@@ -198,21 +194,19 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "krolik",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "O, ale uszy! Pokaż królika."
+          "tekst": "Słyszysz, jak ktoś tupie? Dotknij jego karty."
         }
       ],
       "cel": "karta-krolik",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Super! To królik."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Królik,"
         },
         {
           "jez": "en",
@@ -220,7 +214,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Dwie łapki długie i dwie małe, zgadza się z tablicą! Powiedz:"
         },
         {
           "jez": "en",
@@ -231,50 +225,6 @@
       "dokad": "karta-krolik-miejsce"
     },
     {
-      "typ": "znajdz_i_powiedz",
-      "scena": "lesna-polanka",
-      "postac": "mumbo",
-      "ustaw": {
-        "pokaz": [
-          "karta-sowa"
-        ],
-        "ukryj": [],
-        "swieci": []
-      },
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Te wielkie oczy patrzą prosto na nas. Pokaż sowę."
-        }
-      ],
-      "cel": "karta-sowa",
-      "pochwala": [
-        {
-          "jez": "pl",
-          "tekst": "Świetnie! To sowa."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
-        },
-        {
-          "jez": "en",
-          "tekst": "owl"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powiedz:"
-        },
-        {
-          "jez": "en",
-          "tekst": "owl!"
-        }
-      ],
-      "efektOdDotyku": "przenosi",
-      "dokad": "karta-sowa-miejsce"
-    },
-    {
-      "typ": "znajdz_i_powiedz",
       "scena": "lesna-polanka",
       "postac": "mumbo",
       "ustaw": {
@@ -284,21 +234,19 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "jelen",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Widzisz poroże jak gałązki? Pokaż jelenia!"
+          "tekst": "A kto nosi na głowie rogi? Dotknij jego karty!"
         }
       ],
       "cel": "karta-jelen",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Hurra! To jeleń."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Jeleń,"
         },
         {
           "jez": "en",
@@ -306,7 +254,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Jego kopytka odbijają się jak dwa listki. Powiedz:"
         },
         {
           "jez": "en",
@@ -317,50 +265,136 @@
       "dokad": "karta-jelen-miejsce"
     },
     {
-      "typ": "powiedz",
       "scena": "lesna-polanka",
       "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "karta-sowa"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "odglos": "sowa",
+      "typ": "znajdz_i_powiedz",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Mamy wszystkie!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "„Udało się” po angielsku to"
-        },
-        {
-          "jez": "en",
-          "tekst": "We did it!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powiedz ze mną:"
-        },
-        {
-          "jez": "en",
-          "tekst": "We did it!"
-        }
-      ]
-    },
-    {
-      "typ": "kwestia",
-      "scena": "lesna-polanka",
-      "postac": "mumbo",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "Ha! Ani jednego śladu niedźwiedzia."
+          "tekst": "Te ślady nagle się urywają! Kto idzie, idzie i znika? Dotknij jej karty!"
         }
       ],
-      "poza": "celebrate",
+      "poza": "surprised",
+      "cel": "karta-sowa",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Sowa,"
+        },
+        {
+          "jez": "en",
+          "tekst": "owl"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Wcale nie znikła, tylko odleciała! Powiedz szeptem, jak detektyw:"
+        },
+        {
+          "jez": "en",
+          "tekst": "owl!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "karta-sowa-miejsce"
+    },
+    {
+      "scena": "lesna-polanka",
+      "postac": "mumbo",
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Mamy wszystkie trzy! Dotknij niebieskiej tablicy."
+        }
+      ],
+      "cel": "niebieska-tablica-tropow",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Niebieski to"
+        },
+        {
+          "jez": "en",
+          "tekst": "blue"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "blue!"
+        }
+      ],
+      "efekt": "podskok",
+      "dowolnyDotyk": true
+    },
+    {
+      "scena": "lesna-polanka",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "wielki-slad"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "typ": "znajdz_i_powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "O, jeszcze jeden ślad! Ogromny! Dotknij go!"
+        }
+      ],
+      "poza": "surprised",
+      "cel": "wielki-slad",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Ojej, tędy przyszedłem! To mój ślad! Udało się! Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "We did it!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "wielki-slad-miejsce"
+    },
+    {
+      "scena": "lesna-polanka",
+      "postac": "mumbo",
       "ustaw": {
         "pokaz": [
           "swiatelka-tropow"
         ],
         "ukryj": [],
         "swieci": []
-      }
+      },
+      "typ": "powiedz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Detektyw Mumbo złapał samego siebie. Tego jeszcze nie było!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Zawołajmy razem:"
+        },
+        {
+          "jez": "en",
+          "tekst": "We did it!"
+        }
+      ],
+      "poza": "celebrate"
     }
   ]
 }

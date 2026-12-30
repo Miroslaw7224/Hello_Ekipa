@@ -16,67 +16,79 @@
       "obraz": "/przedmioty/czerwony-woz.png",
       "podpis": "czerwony woz",
       "poczatkowo": true,
-      "x": 57,
-      "y": 73.5,
-      "szer": 23
+      "x": 43,
+      "y": 79,
+      "szer": 20
     },
     "kon-z-parady": {
       "scena": "wies-przy-wiatraku",
-      "obraz": "/przedmioty/kon-z-parady.png",
+      "obraz": "/przedmioty/kon-z-parady-w-prawo.png",
       "podpis": "koń",
+      "spokojny": true,
       "poczatkowo": false,
-      "x": 82,
-      "y": 59.6,
-      "szer": 12
+      "x": 63,
+      "y": 57,
+      "szer": 14,
+      "odglos": "kon"
     },
     "kon-z-parady-miejsce": {
       "scena": "wies-przy-wiatraku",
-      "obraz": "/przedmioty/kon-z-parady.png",
+      "obraz": "/przedmioty/kon-w-zaprzegu.png",
       "podpis": "koń",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 77.5,
-      "y": 79.8,
-      "szer": 16
+      "dotykalny": true,
+      "x": 62.9,
+      "y": 72,
+      "szer": 26.2,
+      "odglos": "kon",
+      "z": 82
     },
     "koza-z-parady": {
       "scena": "wies-przy-wiatraku",
       "obraz": "/przedmioty/koza-z-parady.png",
       "podpis": "koza",
+      "spokojny": true,
       "poczatkowo": false,
-      "x": 37,
-      "y": 59,
-      "szer": 10
+      "x": 83,
+      "y": 79,
+      "szer": 11,
+      "odglos": "koza"
     },
     "koza-z-parady-miejsce": {
       "scena": "wies-przy-wiatraku",
       "obraz": "/przedmioty/koza-z-parady.png",
       "podpis": "koza",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 38,
-      "y": 73.9,
-      "szer": 13,
-      "z": 86
+      "dotykalny": true,
+      "x": 96.2,
+      "y": 58,
+      "szer": 7,
+      "odglos": "koza"
     },
     "owca-z-parady": {
       "scena": "wies-przy-wiatraku",
       "obraz": "/przedmioty/owca-z-parady.png",
       "podpis": "owca",
+      "spokojny": true,
       "poczatkowo": false,
-      "x": 72,
-      "y": 56.7,
-      "szer": 10
+      "x": 76,
+      "y": 92,
+      "szer": 12,
+      "odglos": "owca"
     },
     "owca-z-parady-miejsce": {
       "scena": "wies-przy-wiatraku",
       "obraz": "/przedmioty/owca-z-parady.png",
       "podpis": "owca",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 91,
-      "y": 70.9,
-      "szer": 13
+      "dotykalny": true,
+      "x": 83.3,
+      "y": 57,
+      "szer": 9,
+      "odglos": "owca"
     },
     "proporczyki-parady": {
       "scena": "wies-przy-wiatraku",
@@ -88,22 +100,34 @@
       "y": 42,
       "szer": 82,
       "z": 2
+    },
+    "woz-jedzie": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/czerwony-woz.png",
+      "podpis": "czerwony woz",
+      "poczatkowo": false,
+      "x": 47,
+      "y": 82,
+      "szer": 20,
+      "z": 82,
+      "dotykalny": false
+    },
+    "kon-jedzie": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/kon-w-zaprzegu.png",
+      "podpis": "koń",
+      "spokojny": true,
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 66.9,
+      "y": 75,
+      "szer": 26.2,
+      "odglos": "kon",
+      "z": 85
     }
   },
   "frazy": {
     "dobrze": [
-      [
-        {
-          "jez": "pl",
-          "tekst": "Brawo!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Super!"
-        }
-      ],
       [
         {
           "jez": "pl",
@@ -113,7 +137,19 @@
       [
         {
           "jez": "pl",
+          "tekst": "Ale siła!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
           "tekst": "Hurra!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Znakomicie!"
         }
       ]
     ],
@@ -144,10 +180,9 @@
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Halo, tu Pip! Dziś parada pod wiatrakiem. Wóz już czeka. Gdzie się podziały zwierzaki? Zawołamy je?"
+          "tekst": "Dziś parada i ja prowadzę! Wio! No, wio! Czemu to nie jedzie?"
         }
-      ],
-      "poza": "wave"
+      ]
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -156,22 +191,22 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Najpierw pokaż czerwony wóz!"
+          "tekst": "Koła są, siedzenie jest. Dotknij wozu, sprawdzimy go razem."
         }
       ],
       "cel": "czerwony-woz",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, mój wóz jest czerwony! Pamiętasz?"
+          "tekst": "Wszystko gra, i jaki kolor! Czerwony to"
         },
         {
           "jez": "en",
-          "tekst": "Red"
+          "tekst": "red"
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz ze mną:"
+          "tekst": "Powiedz:"
         },
         {
           "jez": "en",
@@ -191,21 +226,18 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "kon",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Słyszę stukot kopyt! Pokaż konia."
+          "tekst": "Już wiem! Nikt go nie ciągnie. Kto się zgłasza do pomocy?"
         }
       ],
       "cel": "kon-z-parady",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Brawo, to koń!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Koń,"
         },
         {
           "jez": "en",
@@ -213,7 +245,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Silny jak dziesięciu Pipów. Powiedz:"
         },
         {
           "jez": "en",
@@ -222,6 +254,21 @@
       ],
       "efektOdDotyku": "przenosi",
       "dokad": "kon-z-parady-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "wies-przy-wiatraku",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Wszyscy trzymają się mocno? Ruszamy! Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Let's go!"
+        }
+      ]
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -234,21 +281,19 @@
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "koza",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Meee! O, koza woła nas zza płotu. Pokaż ją!"
+          "tekst": "I dalej nic! Kto nam obgryza trawę przed samym koniem?"
         }
       ],
+      "poza": "surprised",
       "cel": "koza-z-parady",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Jest koza!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Koza,"
         },
         {
           "jez": "en",
@@ -256,7 +301,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Zjadłaby nawet moją kamizelkę! Powiedz:"
         },
         {
           "jez": "en",
@@ -280,18 +325,14 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Kto położył tu kłębek wełny? Ojej, on ma uszy! Pokaż owcę."
+          "tekst": "Teraz na drodze stoi kłębek wełny. Dotknij go, to się odsunie."
         }
       ],
       "cel": "owca-z-parady",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Ha! To owca."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Rety, kłębek ma nogi! To owca,"
         },
         {
           "jez": "en",
@@ -299,7 +340,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Zagapiła się na środku drogi. Zawołaj ją:"
         },
         {
           "jez": "en",
@@ -310,21 +351,32 @@
       "dokad": "owca-z-parady-miejsce"
     },
     {
-      "typ": "powiedz",
+      "typ": "znajdz_i_powiedz",
       "scena": "wies-przy-wiatraku",
       "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "proporczyki-parady"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "odglos": "kon",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Wszyscy są. Ruszamy!"
-        },
+          "tekst": "Droga wolna! To kto nas pociągnie?"
+        }
+      ],
+      "cel": "kon-z-parady-miejsce",
+      "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Powiedz ze mną:"
+          "tekst": "Aż rży z radości! Jedno słowo i jedziemy:"
         },
         {
           "jez": "en",
-          "tekst": "Let's go!"
+          "tekst": "horse!"
         }
       ]
     },
@@ -332,20 +384,24 @@
       "typ": "kwestia",
       "scena": "wies-przy-wiatraku",
       "postac": "pip",
+      "ruch": {
+        "nazwa": "przenosi",
+        "cel": "czerwony-woz",
+        "dokad": "woz-jedzie",
+        "razem": [
+          {
+            "cel": "kon-z-parady-miejsce",
+            "dokad": "kon-jedzie"
+          }
+        ]
+      },
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Patrz, chorągiewki! Za chwilę ruszamy."
+          "tekst": "Jedziemy! Koza macha brodą, owca już ziewa, a chorągiewki trzepoczą. Ale parada!"
         }
       ],
-      "poza": "celebrate",
-      "ustaw": {
-        "pokaz": [
-          "proporczyki-parady"
-        ],
-        "ukryj": [],
-        "swieci": []
-      }
+      "poza": "celebrate"
     }
   ]
 }

@@ -1,5 +1,5 @@
 import type { Wpis } from "@/lib/ruchy/dobierzRuchy";
-import { skutekWidoczne, slowoKroku, widoczneNaStarcie, zastosujUstawWidoczne, type Efekt, type Krok, type Misja, type Mowa, type Postac, type Poza } from "@/contexts/bc_missions/schemas";
+import { czesciRuchu, skutekWidoczne, slowoKroku, widoczneNaStarcie, widoczneOdPoczatku, zastosujUstawWidoczne, type Efekt, type Krok, type Misja, type Mowa, type Postac, type Poza } from "@/contexts/bc_missions/schemas";
 
 export const BEZCZYNNOSC_MS = 7000;
 export const OKNO_SLUCHANIA_MS = 4000;
@@ -19,7 +19,7 @@ export interface Stan {
   naklejka: string | null;
   koniec: boolean;
   /** Efekt „czarów” po słowie dziecka; n rośnie przy każdym nowym, żeby animacja ruszyła od nowa. */
-  efekt: { nazwa: Efekt; sila: number; n: number; cel?: string; dokad?: string } | null;
+  efekt: { nazwa: Efekt; sila: number; n: number; cel?: string; dokad?: string; razem?: { cel: string; dokad: string }[] } | null;
   /** Przedmioty „zebrane” (odlatują z planszy i wpadają do licznika). */
   zebrane: { id: string; dokad?: string }[];
   /** Iskry nad przedmiotem po dobrej odpowiedzi; n rośnie, żeby animacja ruszyła od nowa. */
@@ -38,6 +38,8 @@ export interface Io {
   przerwano(): boolean;
   /** Krótki dźwięk efektu (pop, ding, magia); może być pusty. */
   dzwiek?(nazwa: "pop" | "ding" | "magia"): void;
+  /** Odgłos z pliku (np. zwierzę); obietnica kończy się razem z dźwiękiem. */
+  odglos?(nazwa: string): Promise<void>;
   /** Zdarzenie diagnostyczne (np. do zliczania wypowiedzi); może być puste. */
   zdarzenie?(nazwa: string): void;
   /** Tryb deweloperski: gdy zwraca true, cel jest zaliczany bez dotyku, a okno słuchania pomijane (nagroda od razu). */
@@ -93,7 +95,7 @@ function skutekKroku(s: Stan, k: Krok): Partial<Stan> {
 export function stanOdKroku(m: Misja, od: number): Stan {
   let s = stanPoczatkowy(m);
   for (let i = 0; i < od; i++) {
-    const po = { ...s, ...ustawNa(s, m.kroki[i]) };
+    const po = { ...s, ...ustawNa(s, m.kroki[i]), widoczne: widoczneOdPoczatku(s.widoczne, m.kroki[i]) };
     s = { ...po, ...skutekKroku(po, m.kroki[i]) };
   }
   return { ...s, scena: m.kroki[od]?.scena ?? s.scena };
@@ -180,8 +182,28 @@ async function petlaMowy(io: Io, m: Misja, k: Krok, licznik: { n: number }) {
   await nagroda(io, m, k, false, licznik);
 }
 
-/** Czeka na właściwy dotyk; przy ciszy lub złym dotyku powtarza polecenie, a cel mruga. */
-async function znajdzCel(io: Io, k: Extract<Krok, { typ: "znajdz_i_powiedz" }>) {
+/** Odgłosy kroku, jeden po drugim. */
+async function graj(io: Io, k: Krok) {
+  for (const o of [k.odglos ?? []].flat()) {
+    if (io.przerwano()) return;
+    await io.odglos?.(o);
+  }
+}
+
+/** Polecenie z odgłosem przed nim (zagadka „kto to?”) i miną z kroku. */
+async function powiedzPolecenie(io: Io, k: Exclude<Krok, { typ: "kwestia" }>) {
+  ustawPoze(io, k.postac, k.poza ?? "idle");
+  await graj(io, k);
+  await io.mow(k.postac, k.polecenie);
+  ustawPoze(io, k.postac, "idle");
+}
+
+/** Czeka na właściwy dotyk (przy ciszy lub złym dotyku powtarza polecenie, a cel mruga); każde dotknięte zwierzę odzywa się swoim głosem. Zwraca obietnicę końca odgłosu celu. */
+async function znajdzCel(io: Io, m: Misja, k: Extract<Krok, { typ: "znajdz_i_powiedz" }>): Promise<{ odglos: Promise<void> } | undefined> {
+  const glos = async (id: string) => {
+    const nazwa = m.przedmioty[id]?.odglos;
+    if (nazwa) await io.odglos?.(nazwa);
+  };
   for (;;) {
     if (io.przerwano()) return;
     if (io.pomijajDziecko?.()) {
@@ -191,35 +213,48 @@ async function znajdzCel(io: Io, k: Extract<Krok, { typ: "znajdz_i_powiedz" }>) 
     const t = await io.czekajNaDotyk(BEZCZYNNOSC_MS);
     if (t !== null && (t === k.cel || k.dowolnyDotyk)) {
       io.stan({ mruga: null });
-      return;
+      return { odglos: glos(t) };
     }
-    if (t !== null) await io.pauza(1200);
+    if (t !== null) await Promise.all([io.pauza(1200), glos(t)]);
+    if (io.przerwano()) return;
     io.stan({ mruga: k.cel });
-    await io.mow(k.postac, k.polecenie);
+    await powiedzPolecenie(io, k);
   }
+}
+
+/** Ruch, który dzieje się sam na początku kroku (razem z kwestią). */
+async function ruchSam(io: Io, k: Krok) {
+  if (!k.ruch) return;
+  const { nazwa, cel, dokad, razem } = k.ruch;
+  io.stan((s) => ({ efekt: { nazwa, sila: 0.5, n: (s.efekt?.n ?? 0) + 1, cel, dokad, razem } }));
+  await io.pauza(LOT_MS);
+  for (const r of czesciRuchu(k)) przenies(io, r.cel, r.dokad);
 }
 
 export async function wykonajKrok(m: Misja, k: Krok, io: Io, licznik: { n: number }) {
   io.stan({ scena: k.scena });
   zastosujUstaw(io, k);
+  const ruch = ruchSam(io, k);
   if (k.typ === "kwestia") {
     ustawPoze(io, k.postac, k.poza);
-    await io.mow(k.postac, k.mowa);
+    await graj(io, k);
+    await Promise.all([io.mow(k.postac, k.mowa), ruch]);
     ustawPoze(io, k.postac, "idle");
     if (k.naklejka) io.stan({ naklejka: k.naklejka });
     return;
   }
-  ustawPoze(io, k.postac, "idle");
-  await io.mow(k.postac, k.polecenie);
+  await Promise.all([powiedzPolecenie(io, k), ruch]);
   if (k.typ === "znajdz_i_powiedz") {
-    await znajdzCel(io, k);
+    const dotyk = await znajdzCel(io, m, k);
     if (io.przerwano()) return;
     if (k.efektOdDotyku && k.dokad) {
       const { cel, dokad, efektOdDotyku: nazwa } = k;
       io.stan((s) => ({ efekt: { nazwa, sila: 0.5, n: (s.efekt?.n ?? 0) + 1, cel, dokad } }));
-      await io.pauza(LOT_MS);
+      await Promise.all([io.pauza(LOT_MS), dotyk?.odglos]);
       przenies(io, cel, dokad);
     }
+    await dotyk?.odglos;
+    if (io.przerwano()) return;
     ustawPoze(io, k.postac, "happy");
     await io.mow(k.postac, k.pochwala);
   }

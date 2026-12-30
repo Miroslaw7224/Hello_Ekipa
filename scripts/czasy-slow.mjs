@@ -1,5 +1,5 @@
 // Zapisuje czasy słów z nagrań głosu (public/glosy) do docs/czasy/slowa.json, lokalnym Whisperem (whisper-cli.exe z Czytnika, przez PowerShell z WSL).
-// Użycie: node scripts/czasy-slow.mjs   (ok. 3 min: model ładuje się ~80 s na jedno uruchomienie, nagrania idą partiami po języku)
+// Użycie: node scripts/czasy-slow.mjs [--robocze]   (--robocze: public/glosy-robocze → docs/czasy/slowa-robocze.json; ok. 3 min: model ładuje się ~80 s na jedno uruchomienie, nagrania idą partiami po języku)
 import { execFileSync } from "node:child_process";
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -9,21 +9,25 @@ const WHISPER = process.env.WHISPER_DIR ?? path.join(os.homedir(), "projects/Czy
 const PS = "/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe";
 const win = (p) => execFileSync("wslpath", ["-w", p]).toString().trim();
 
+const robocze = process.argv.includes("--robocze");
+const ZRODLO = robocze ? "public/glosy-robocze" : "public/glosy";
+const WYNIK = robocze ? "docs/czasy/slowa-robocze.json" : "docs/czasy/slowa.json";
+
 const tmp = path.join(os.tmpdir(), "czasy-slow");
 rmSync(tmp, { recursive: true, force: true });
 const grupy = { pl: [], en: [] };
-for (const rola of readdirSync("public/glosy")) {
-  for (const f of readdirSync(path.join("public/glosy", rola))) {
+for (const rola of readdirSync(ZRODLO)) {
+  for (const f of readdirSync(path.join(ZRODLO, rola))) {
     if (!f.endsWith(".mp3")) continue;
     const jez = f.startsWith("pl-") ? "pl" : "en";
     const kopia = path.join(tmp, jez, rola + "__" + f);
     mkdirSync(path.dirname(kopia), { recursive: true });
-    copyFileSync(path.join("public/glosy", rola, f), kopia);
+    copyFileSync(path.join(ZRODLO, rola, f), kopia);
     grupy[jez].push(kopia);
   }
 }
 
-const wynik = existsSync("docs/czasy/slowa.json") ? JSON.parse(readFileSync("docs/czasy/slowa.json", "utf8")) : {};
+const wynik = !robocze && existsSync(WYNIK) ? JSON.parse(readFileSync(WYNIK, "utf8")) : {};
 for (const [jez, pliki] of Object.entries(grupy)) {
   if (!pliki.length) continue;
   const lista = pliki.map((p) => "'" + win(p) + "'").join(",");
@@ -38,5 +42,5 @@ for (const [jez, pliki] of Object.entries(grupy)) {
   }
 }
 mkdirSync("docs/czasy", { recursive: true });
-writeFileSync("docs/czasy/slowa.json", JSON.stringify(wynik, null, 1));
-console.log("Zapisano docs/czasy/slowa.json: " + Object.keys(wynik).length + " nagrań");
+writeFileSync(WYNIK, JSON.stringify(wynik, null, 1));
+console.log("Zapisano " + WYNIK + ": " + Object.keys(wynik).length + " nagrań");

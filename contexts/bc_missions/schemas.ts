@@ -12,7 +12,11 @@ export const segmentSchema = z.object({ jez: z.enum(["pl", "en"]), tekst: z.stri
 export const mowaSchema = z
   .union([z.string().min(1), z.array(segmentSchema).min(1)])
   .transform((m) => (typeof m === "string" ? [{ jez: "en" as const, tekst: m }] : m));
-export const efektSchema = z.enum(["snieg", "zbierz", "skok", "podskok", "piec", "parada", "leci", "spada", "wzlot", "przenosi"]);
+export const efektSchema = z.enum(["snieg", "zbierz", "skok", "podskok", "piec", "parada", "leci", "spada", "wzlot", "przenosi", "skacze", "frunie"]);
+/** Ruchy, w których przedmiot sam przemieszcza się na miejsce innego przedmiotu („dokad”). */
+export const ruchSchema = z.enum(["przenosi", "skacze", "frunie"]);
+/** Nazwa odgłosu: plik public/odglosy/<nazwa>.mp3. */
+const odglosSchema = z.string().regex(/^[a-z][a-z-]*$/);
 
 const sciezka = z.string().regex(/^\/[a-z0-9\-_/.]+$/i, "ścieżka od /public, np. /przedmioty/choinka.png");
 
@@ -58,6 +62,10 @@ export const przedmiotSchema = z
     strefa: z.boolean().default(false),
     /** Miękki cień pod przedmiotem: wygląda, jakby leżał na ziemi. */
     cien: z.boolean().default(false),
+    /** Stoi nieruchomo: bez stałego kołysania i bez pulsującej poświaty po odpowiedzi (puls po dotyku i podpowiedź zostają). */
+    spokojny: z.boolean().default(false),
+    /** Odgłos po dotknięciu (np. muczenie krowy). */
+    odglos: odglosSchema.optional(),
     poczatkowo: z.boolean().default(true),
     dotykalny: z.boolean().default(true),
     /** Własna warstwa (z-index); domyślnie wysokość y, więc ozdoby na przedmiocie wyżej na ekranie trzeba wynieść ręcznie. */
@@ -73,10 +81,16 @@ const ustawSchema = z.object({
   swieci: z.array(z.string()).default([]),
 });
 
+const odDo = { cel: z.string().min(1), dokad: z.string().min(1) };
+
 const bazaKroku = {
   scena: z.string().min(1),
   postac: postacSchema,
   ustaw: ustawSchema.optional(),
+  /** Odgłos (albo kilka po kolei) przed kwestią, przy poleceniu też przed każdą powtórką, np. zagadka „kto to?”. */
+  odglos: z.union([odglosSchema, z.array(odglosSchema).min(1)]).optional(),
+  /** Coś na scenie rusza się samo na początku kroku (np. wiatr porywa kopertę); dzieje się to w trakcie kwestii. */
+  ruch: z.object({ nazwa: ruchSchema, ...odDo, /** Rzeczy, które ruszają się razem z „cel” (np. koń i wóz). */ razem: z.array(z.object(odDo)).optional() }).optional(),
 };
 
 export const krokSchema = z.discriminatedUnion("typ", [
@@ -91,6 +105,8 @@ export const krokSchema = z.discriminatedUnion("typ", [
     ...bazaKroku,
     typ: z.literal("znajdz_i_powiedz"),
     polecenie: mowaSchema,
+    /** Mina i gest przy poleceniu (np. zdziwienie); bez tego postać po prostu mówi. */
+    poza: pozaSchema.optional(),
     cel: z.string().min(1),
     pochwala: mowaSchema,
     /** Co dzieje się na ekranie, gdy dziecko powie słowo (siła zależy od głośności). */
@@ -106,6 +122,7 @@ export const krokSchema = z.discriminatedUnion("typ", [
     ...bazaKroku,
     typ: z.literal("powiedz"),
     polecenie: mowaSchema,
+    poza: pozaSchema.optional(),
   }),
 ]);
 
@@ -185,6 +202,17 @@ export function zastosujUstawWidoczne(widoczne: string[], u: Krok["ustaw"]): str
   return [...widoczne.filter((id) => !u.ukryj.includes(id)), ...u.pokaz.filter((id) => !widoczne.includes(id))];
 }
 
+/** Wszystko, co rusza się samo na początku kroku: „cel” i rzeczy, które jadą razem z nim. */
+export function czesciRuchu(k: Krok): { cel: string; dokad: string }[] {
+  return k.ruch ? [k.ruch, ...(k.ruch.razem ?? [])] : [];
+}
+
+/** Widoczność na początku kroku: „ustaw”, a potem ruch, który dzieje się sam. */
+export function widoczneOdPoczatku(widoczne: string[], k: Krok): string[] {
+  const w = zastosujUstawWidoczne(widoczne, k.ustaw);
+  return czesciRuchu(k).reduce((ids, r) => [...ids.filter((id) => id !== r.cel && id !== r.dokad), r.dokad], w);
+}
+
 /** Trwały skutek zaliczonego kroku „znajdź i powiedz” na widoczność: zebrana rzecz znika, przeniesiona staje na miejscu docelowym. */
 export function skutekWidoczne(widoczne: string[], k: Krok): string[] {
   if (k.typ !== "znajdz_i_powiedz") return widoczne;
@@ -201,11 +229,11 @@ export function widoczneNaStarcie(m: Misja): string[] {
     .map(([id]) => id);
 }
 
-/** Dla każdego kroku: przedmioty widoczne, gdy krok się odgrywa (po jego „ustaw”, przed jego skutkiem). */
+/** Dla każdego kroku: przedmioty widoczne, gdy krok się odgrywa (po jego „ustaw” i ruchu, przed jego skutkiem). */
 export function widoczneWKrokach(m: Misja): string[][] {
   let w = widoczneNaStarcie(m);
   return m.kroki.map((k) => {
-    const wKroku = zastosujUstawWidoczne(w, k.ustaw);
+    const wKroku = widoczneOdPoczatku(w, k);
     w = skutekWidoczne(wKroku, k);
     return wKroku;
   });

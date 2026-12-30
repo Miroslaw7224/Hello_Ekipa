@@ -24,60 +24,72 @@
       "scena": "lesna-polanka-wieczorem",
       "obraz": "/przedmioty/nietoperz-po-zmroku.png",
       "podpis": "nietoperz",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 29,
       "y": 34,
       "szer": 14,
-      "z": 60
+      "z": 60,
+      "odglos": "nietoperz"
     },
     "nietoperz-po-zmroku-miejsce": {
       "scena": "lesna-polanka-wieczorem",
       "obraz": "/przedmioty/nietoperz-po-zmroku.png",
       "podpis": "nietoperz",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 47,
       "y": 20,
       "szer": 18,
-      "z": 60
+      "z": 60,
+      "odglos": "nietoperz"
     },
     "jez-po-zmroku": {
       "scena": "lesna-polanka-wieczorem",
       "obraz": "/przedmioty/jez-po-zmroku.png",
       "podpis": "jeż",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 40,
       "y": 68.2,
-      "szer": 11
+      "szer": 11,
+      "odglos": "jez"
     },
     "jez-po-zmroku-miejsce": {
       "scena": "lesna-polanka-wieczorem",
       "obraz": "/przedmioty/jez-po-zmroku.png",
       "podpis": "jeż",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 47,
       "y": 86,
-      "szer": 17
+      "szer": 17,
+      "odglos": "jez"
     },
     "lis-po-zmroku": {
       "scena": "lesna-polanka-wieczorem",
       "obraz": "/przedmioty/lis-po-zmroku.png",
       "podpis": "lis",
+      "spokojny": true,
       "poczatkowo": false,
       "x": 62,
       "y": 66.1,
-      "szer": 13
+      "szer": 13,
+      "odglos": "lis"
     },
     "lis-po-zmroku-miejsce": {
       "scena": "lesna-polanka-wieczorem",
       "obraz": "/przedmioty/lis-po-zmroku.png",
       "podpis": "lis",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 80,
       "y": 81,
-      "szer": 20
+      "szer": 20,
+      "odglos": "lis"
     },
     "final-lesna-polanka-wieczorem": {
       "scena": "lesna-polanka-wieczorem",
@@ -96,7 +108,7 @@
       [
         {
           "jez": "pl",
-          "tekst": "Brawo!"
+          "tekst": "Ale odwaga!"
         }
       ],
       [
@@ -108,13 +120,13 @@
       [
         {
           "jez": "pl",
-          "tekst": "Świetnie!"
+          "tekst": "Tak jest!"
         }
       ],
       [
         {
           "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Od razu raźniej!"
         }
       ]
     ],
@@ -142,13 +154,54 @@
       "typ": "kwestia",
       "scena": "lesna-polanka-wieczorem",
       "postac": "pip",
+      "odglos": "sowa",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Tu Pip! W dzień na tej ścieżce jest pełno śladów. Zobaczmy, kto wybiera się na spacer po zmroku."
+          "tekst": "Wcale nie boję się ciemności. No, może troszeczkę. Ale tylko w lesie."
+        }
+      ]
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "lesna-polanka-wieczorem",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "nietoperz-po-zmroku"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "odglos": "nietoperz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Aaa! Coś mi świsnęło nad uszami! Co to było?"
         }
       ],
-      "poza": "wave"
+      "poza": "surprised",
+      "cel": "nietoperz-po-zmroku",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Uff, to tylko nietoperz,"
+        },
+        {
+          "jez": "en",
+          "tekst": "bat"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Leci szukać kolacji, a lisów nie jada. Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "bat!"
+        }
+      ],
+      "efektOdDotyku": "frunie",
+      "dokad": "nietoperz-po-zmroku-miejsce"
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -157,18 +210,14 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Spójrz w górę. Pokaż księżyc."
+          "tekst": "Przydałoby się więcej światła. Dotknij tego, co świeci nad drzewami."
         }
       ],
       "cel": "ksiezyc-lesna-polanka",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, to księżyc."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku"
+          "tekst": "Księżyc,"
         },
         {
           "jez": "en",
@@ -176,7 +225,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "I już nie jest tak strasznie! Powiedz:"
         },
         {
           "jez": "en",
@@ -191,77 +240,31 @@
       "postac": "pip",
       "ustaw": {
         "pokaz": [
-          "nietoperz-po-zmroku"
-        ],
-        "ukryj": [],
-        "swieci": []
-      },
-      "polecenie": [
-        {
-          "jez": "pl",
-          "tekst": "Coś przeleciało między drzewami. Pokaż nietoperza!"
-        }
-      ],
-      "cel": "nietoperz-po-zmroku",
-      "pochwala": [
-        {
-          "jez": "pl",
-          "tekst": "To nietoperz!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
-        },
-        {
-          "jez": "en",
-          "tekst": "bat"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powiedz:"
-        },
-        {
-          "jez": "en",
-          "tekst": "bat!"
-        }
-      ],
-      "efektOdDotyku": "przenosi",
-      "dokad": "nietoperz-po-zmroku-miejsce"
-    },
-    {
-      "typ": "znajdz_i_powiedz",
-      "scena": "lesna-polanka-wieczorem",
-      "postac": "pip",
-      "ustaw": {
-        "pokaz": [
           "jez-po-zmroku"
         ],
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "jez",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "A w trawie ktoś szura. Pokaż jeża."
+          "tekst": "Coś szura i sapie. Jak nic, potwór! Dotknij go, a ja zasłonię oczy."
         }
       ],
       "cel": "jez-po-zmroku",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Jest jeż. Poznasz go po kolcach."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Jaki tam potwór, to jeż!"
         },
         {
           "jez": "en",
-          "tekst": "hedgehog"
+          "tekst": "Hedgehog"
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "To on tak szurał w trawie. Spróbuj powoli:"
         },
         {
           "jez": "en",
@@ -272,7 +275,7 @@
       "dokad": "jez-po-zmroku-miejsce"
     },
     {
-      "typ": "znajdz_i_powiedz",
+      "typ": "kwestia",
       "scena": "lesna-polanka-wieczorem",
       "postac": "pip",
       "ustaw": {
@@ -282,21 +285,29 @@
         "ukryj": [],
         "swieci": []
       },
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Zaraz, zaraz. Ktoś tam ma mój ogon! Rudy, z białym końcem, wszystko się zgadza!"
+        }
+      ],
+      "poza": "surprised"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "lesna-polanka-wieczorem",
+      "postac": "pip",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "O, ktoś ma ogon podobny do mojego! Pokaż lisa."
+          "tekst": "To lustro, duch czy ktoś prawdziwy? Dotknij i sprawdź."
         }
       ],
       "cel": "lis-po-zmroku",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "To lis. Tak jak ja!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Prawdziwy lis,"
         },
         {
           "jez": "en",
@@ -304,7 +315,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Taki sam jak ja! Powiedz do nas obu:"
         },
         {
           "jez": "en",
@@ -321,37 +332,58 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pora się przywitać."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Wieczorem po angielsku mówimy:"
+          "tekst": "Powiedzmy mu: dobry wieczór! Po angielsku:"
         },
         {
           "jez": "en",
           "tekst": "Good evening!"
         }
-      ]
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "lesna-polanka-wieczorem",
+      "postac": "pip",
+      "odglos": "jez",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Znowu ktoś szura! Ale teraz już wiem, że to nie potwór. Kto to?"
+        }
+      ],
+      "cel": "jez-po-zmroku-miejsce",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "No pewnie! Ani trochę się nie bałem. Prawie. Powiedz po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "hedgehog!"
+        }
+      ],
+      "efekt": "podskok"
     },
     {
       "typ": "kwestia",
       "scena": "lesna-polanka-wieczorem",
       "postac": "pip",
-      "mowa": [
-        {
-          "jez": "pl",
-          "tekst": "Dobry wieczór, nocni spacerowicze! Teraz już wiem, kto szura w trawie. Naklejka z jeżem jest dla ciebie."
-        }
-      ],
-      "poza": "celebrate",
-      "naklejka": "/przedmioty/naklejka-lesna-polanka-wieczorem.png",
       "ustaw": {
         "pokaz": [
           "final-lesna-polanka-wieczorem"
         ],
         "ukryj": [],
         "swieci": []
-      }
+      },
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Jak jeszcze coś zaszura, powiem po prostu: dobry wieczór, jeżu! A naklejka z nim jest dla ciebie."
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-lesna-polanka-wieczorem.png"
     }
   ]
 }

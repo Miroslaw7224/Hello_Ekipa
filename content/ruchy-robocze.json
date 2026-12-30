@@ -1,0 +1,3096 @@
+{
+ "mumbo/all-set": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/ant": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/badger": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/beaver": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/bee": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/beetle": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/bird": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/blue": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/boat": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/butterfly": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/calf": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/cat": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/caterpillar": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/deer": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/donkey": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/fish": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/frog": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/gift": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/hello-sun": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/hello-there": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/lamb": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/look-at-that": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/look-closely": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/mole": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/mouse": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/octopus": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/owl": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-a-czyj-to-cieniutki-glosik-komus-malemu-goraco-w-kopytka": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 1880,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-a-ja-poprosze-kokarde-bedzie-mi-pasowala-do-chustki": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2360,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-a-kto-chodzi-po-listku-na-tylu-malych-nozkach": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-a-kto-nosi-na-glowie-rogi-dotknij-jego-karty": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 1920,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-a-kto-sie-uparl-i-dalej-stoi-na-sloncu-dotknij-go-to-wroci": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 3440,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-a-teraz-czyja-kolej": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-aha-slonecznik-ale-zolty-sie-zgadza-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ahoj-swietnie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-ale-donosnie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-ale-forma": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-az-echo-poszlo": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-bardzo-pana-motyla-przepraszam-powiedz-leciutko": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2480,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-bis-bis": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-bobr": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-borsuk": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-brawo": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-brawo-detektywie": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-cale-i-jakie-czerwone-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-chrzaszcz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-ciele-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ciii-slyszysz-cos-szelesci-a-ja-zostawilem-tu-swoje-jablko": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 2400,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-cisza-nikogo-nie-widac-to-czemu-nasza-lodka-sama-sie-rusza": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-cos-blyszczy-na-drzewie-dotknij-tego": [
+  {
+   "od": 0,
+   "klip": "surprised"
+  },
+  {
+   "od": 1920,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-cos-mi-bzyczy-kolo-ucha-latajaca-skarpetka-w-paski-dotknij-j": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2120,
+   "klip": "think"
+  },
+  {
+   "od": 4460,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-cudownie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-czesc-mrowko-juz-cie-z-niczym-nie-pomyle": [
+  {
+   "od": 0,
+   "klip": "wave"
+  }
+ ],
+ "mumbo/pl-czy-to-zolty-parasol-dotknij-i-sprawdz": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 2040,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-czysto-zaspiewane": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-detektyw-mumbo-na-tropie-na-niebieskiej-tablicy-sa-trzy-slad": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2080,
+   "klip": "think"
+  },
+  {
+   "od": 4710,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-detektyw-mumbo-zlapal-samego-siebie-tego-jeszcze-nie-bylo": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3000,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-dla-kazdego-po-jednej-i-po-klotni-pamietasz-jak-jest-prezent": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2960,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-dobra-proba": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-dobra-robota": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-dobre-ucho": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-dobrze-jablko-zostaje-tutaj-jako-lusterko-a-ja-poszukam-grus": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-dobrze-ze-jej-nie-zjadlem-krociutkie-slowo": [
+  {
+   "od": 0,
+   "klip": "happy"
+  },
+  {
+   "od": 2280,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-dodajmy-mu-odwagi-twoja-kolej-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1660,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-dotknij-jablka-sprawdzimy-czy-ktos-go-nie-nadgryzl": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2030,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-dotknij-lodki-moze-ktos-sie-w-niej-schowal": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-dotknij-znaku-z-gwiazda-tam-zaczyna-sie-kolejka": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2070,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-dwie-lapki-dlugie-i-dwie-male-zgadza-sie-z-tablica-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2080,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-dzdzownica": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-ej-lodka-znowu-odplywa-tym-razem-zlapiemy-zartownisia": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3020,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ekstra": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-elegancko": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-elegant-ale-zagadka-kto-z-calej-trojki-ma-najwiecej-nozek": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2280,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-gasienica-slowo-dlugie-jak-ona-sama": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-grzechocze-prezent-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-gwiazda": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-hop-na-scene-twoja-zapowiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-hurra": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-i-jeszcze-raz-slimak-juz-zaczal-sie-klaniac-skonczy-jutro-a-": [
+  {
+   "od": 0,
+   "klip": "celebrate"
+  }
+ ],
+ "mumbo/pl-idzie-idzie-tylko-powolutku-zawolaj-go-jeszcze-raz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2500,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-idzie-rowno-jak-zegar-powiedz-tak-wolno-jak-on": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1580,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ja-po-takim-mostku-o-nie-ja-ide-woda-uwaga-bedzie-plusk": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 2780,
+   "klip": "talk"
+  },
+  {
+   "od": 4960,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-jagnie-czyli": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-jeden-plusk-ale-jaki-rowny-kto-to-byl-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2720,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-jego-kopytka-odbijaja-sie-jak-dwa-listki-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-jej-cwiczenie-rece-i-nogi-szeroko-jak-gwiazda-i-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1730,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-jelen": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-juz-sa-troje-chetnych-i-kazdy-chce-byc-pierwszy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-kap-kap-kap-deszcz-leje-mi-sie-prosto-do-oczu-i-nic-nie-widz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 4710,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-kladzie-sie-grzecznie-z-boku-powtorz-za-mna": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-kot": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-kret": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-krolik": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-kto-pod-nia-stanie-ten-idzie-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-ktos-piszczy-do-nas-z-drugiego-brzegu-kto-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2560,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ktos-puszcza-babelki-i-czeka-na-swoja-kolej-kto-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3700,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ladnie-powiedziane": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-mamy-dach-niebieski-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-mamy-wszystkie-trzy-dotknij-niebieskiej-tablicy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2040,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-mowi-ze-teraz-ja-mam-przejsc-jak-ona-sie-nazywa-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2720,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-moze-dla-mnie-dotknij-pudelka-posluchamy-co-jest-w-srodku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1560,
+   "klip": "think"
+  },
+  {
+   "od": 3530,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-moze-to-ona-tak-szelesci-dotknij-tej-rozowej-co-wystaje-z-zi": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 2040,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-mrowka": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-mysz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-na-gorze-wisi-zwiniety-daszek-dotknij-go-to-sie-rozwinie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2920,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-nareszcie-cos-widze-to-gdzie-jest-ten-moj-rodzynek": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1680,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-nie-ona-kopie-cichutko-jak-nikt-szepnij": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-nie-tak-predko-pip-kto-tam-dopiero-szuka-swojego-kamienia": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1580,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-niebieski-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-no-i-pieknie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-no-pieknie-leci-trzeci-chetny-kto-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3240,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-o-jaki-piekny-kwiatek-tylko-czemu-on-macha-platkami-dotknij-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2560,
+   "klip": "think"
+  },
+  {
+   "od": 5420,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-o-jeszcze-jeden-slad-ogromny-dotknij-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2230,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-o-tak-lezenie-idzie-mi-swietnie-rece-szeroko-i-jeszcze-raz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2290,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-od-razu-lepiej-niebieski-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-oj-musze-sie-o-cos-oprzec-gdzie-jest-ta-niebieska-skalka": [
+  {
+   "od": 0,
+   "klip": "surprised"
+  },
+  {
+   "od": 2980,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ojej-tedy-przyszedlem-to-moj-slad-udalo-sie-powiedz": [
+  {
+   "od": 0,
+   "klip": "surprised"
+  },
+  {
+   "od": 1960,
+   "klip": "talk"
+  },
+  {
+   "od": 4200,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-on-tez-slyszal-ze-grzechocze-powtorz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-on-wyciaga-szyje-wysoko-wysoko-zrob-tak-samo-i-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2090,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-ona-macha-wszystkimi-ramionami-naraz-pomachaj-czym-masz-i-po": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3140,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-osiem-ramion-i-zadne-sie-nie-placze-popatrz-tylko-po-angiels": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2420,
+   "klip": "point"
+  }
+ ],
+ "mumbo/pl-osiol": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-osiolku-przesun-sie-troszeczke-ej-mialo-byc-troszeczke-wysze": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2640,
+   "klip": "think"
+  },
+  {
+   "od": 5260,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-osmiornica": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-patrz-na-dnie-lezy-gwiazdka-dotknij-jej": [
+  {
+   "od": 0,
+   "klip": "point"
+  },
+  {
+   "od": 3060,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-pieknie-brzmi": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-pierwszy-trener-juz-plynie-ma-domek-na-plecach-dotknij-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1580,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-plask-ktos-mnie-ochlapal-kto-ma-ogon-jak-wioslo": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2270,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-po-takiej-gimnastyce-nalezy-mi-sie-siodmy-nalesnik-a-tobie-n": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3020,
+   "klip": "celebrate"
+  }
+ ],
+ "mumbo/pl-posluchaj-kto-mowi-ze-to-jego-paczka-dotknij-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-posluchaj-kto-pierwszy-chce-do-cienia-dotknij-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-potrzebny-nam-dyrygent-najlepiej-ten-kto-idzie-najwolniej-i-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1520,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-powiedz-glosno": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-przebiegla-tak-lekko-ze-nic-nie-skrzypnelo-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-przeglada-sie-w-jablku-jak-w-lusterku-przyjrzyj-sie-po-angie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3180,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-przeprasza-i-juz-nie-bedzie-chlapal-no-prawie-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2920,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-przestalo-kapac-i-robi-sie-jasno-witaj-slonce-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2460,
+   "klip": "wave"
+  },
+  {
+   "od": 3750,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-przeszedl-na-paluszkach-pochwal-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-pszczola": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-ptak": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-pusta-lodka-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-raz-dwa-trzy-pilki-dotknij-pudelka-rozdajemy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3200,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-rodzynek-mniam-hola-ten-rodzynek-ma-nogi-dotknij-go-zanim-uc": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2500,
+   "klip": "think"
+  },
+  {
+   "od": 5060,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-rozlozyl-sie-na-samym-srodku-jak-na-kanapie-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-sapie-ale-sie-nie-poddaje-dotknij-go-to-ruszy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2320,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-slicznie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-slimak": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-slyszysz-jak-ktos-tupie-dotknij-jego-karty": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 1800,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-sowa": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-sprobuj-powolutku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-sprobujmy-jeszcze-raz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-stop-stop-kazdy-gra-co-innego-a-pip-pogania-to-nie-koncert-t": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2460,
+   "klip": "think"
+  },
+  {
+   "od": 4660,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-super": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-swietnie": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-szedl-na-sam-wech-ale-trafil-powtorz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1680,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-tak-jest": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-tak-trzymaj": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-te-slady-nagle-sie-urywaja-kto-idzie-idzie-i-znika-dotknij-j": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2140,
+   "klip": "think"
+  },
+  {
+   "od": 5320,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-ten-mostek-jest-stary-i-skrzypi-moze-po-nim-isc-tylko-jeden-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3040,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-teraz-ten-czarny-co-ma-wielkie-lapy-do-kopania": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-tez-sprobuje-lewa-lapa-prawa-lapa-noga-druga-noga-bec-nog-ma": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1900,
+   "klip": "think"
+  },
+  {
+   "od": 3920,
+   "klip": "talk"
+  },
+  {
+   "od": 6060,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-to-motyl": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-to-on-tak-szelesci-skrzydlami-a-teraz-usiadl-na-moim-jablku-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1940,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-to-przywitajmy-sie-jeszcze-raz-juz-ze-wszystkimi-czesc-wam-p": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1920,
+   "klip": "think"
+  },
+  {
+   "od": 3440,
+   "klip": "wave"
+  }
+ ],
+ "mumbo/pl-to-rozgwiazda": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-trzy-nosy-i-szesc-uszu-w-cieniu-wszystko-gotowe-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2660,
+   "klip": "think"
+  },
+  {
+   "od": 3890,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-uff-ale-grzeje-nawet-nos-mam-goracy-potrzebny-nam-cien-i-to-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1680,
+   "klip": "think"
+  },
+  {
+   "od": 3880,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-usiadl-przy-pudelku-i-czeka-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-uslyszeli-cie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-wcale-nie-znikla-tylko-odleciala-powiedz-szeptem-jak-detekty": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1530,
+   "klip": "think"
+  },
+  {
+   "od": 3360,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-wcisnelo-sie-oslu-pod-sama-brode-teraz-ty": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-wez-gleboki-wdech-i-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-wlasnie-tak": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-wole-cwiczenie-na-lezaco-kto-nam-takie-pokazal": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2000,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-wszyscy-wyschli-tylko-ja-nie-odsuncie-sie-bo-zaraz-sie-otrze": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1620,
+   "klip": "think"
+  },
+  {
+   "od": 3690,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-zaba": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-zaczniemy-od-najmniejszego-kto-tu-jest-najmniejszy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2620,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-zadna-skarpetka-siedzi-juz-sucho-pod-listkiem-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1640,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-zawolajmy-razem": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-zgadza-sie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-zgadza-sie-jej-nikt-nie-przegoni-przypomnij-mi-to-dlugie-slo": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2900,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-zjadlem-dzis-szesc-nalesnikow-i-ledwo-sie-ruszam-dobrze-ze-w": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3860,
+   "klip": "happy"
+  }
+ ],
+ "mumbo/pl-zmiescili-sie-wszyscy-oprocz-mnie-nic-nie-szkodzi-opale-sobi": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3520,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-znakomicie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-znowu-tylko-ze-teraz-szelesci-gdzies-wyzej": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-zolw": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/pl-zostal-najwiekszy-postawil-lape-mostek-zatrzeszczal-i-teraz-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1570,
+   "klip": "think"
+  }
+ ],
+ "mumbo/pl-zrobilo-sie-miejsce-kto-tak-sie-po-nie-spieszy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1960,
+   "klip": "think"
+  }
+ ],
+ "mumbo/rabbit": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/red": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/snail": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/star": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/starfish": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/turtle": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/we-did-it": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/worm": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/yellow": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "mumbo/your-turn": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/bat": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/bell": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/blue": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/chick": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/come-in": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/cow": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/crab": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/dog": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/duck": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/fish": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/fly": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/for-you": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/fox": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/frog": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/goat": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/good-evening": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/good-night": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/goose": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/grasshopper": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/green": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/hedgehog": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/hello-there": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/hen": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/horse": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/let-s-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/let-s-play": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/moon": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/open-it": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/otter": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pig": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-a-kto-dalej-skacze-po-trawie-zapros-go-z-powrotem": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1850,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-a-kto-przyplynal-sprawdzic-skad-ten-halas-ma-bardzo-dluga-sz": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-a-kto-sie-z-nia-kloci": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-a-kto-tak-chrumka-i-ma-zakrecony-ogonek": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-a-kto-tak-ladnie-uderza-w-wode-mamy-beben": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 2220,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-a-kto-wola-ze-wcale-nie-bo-jego": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-a-z-tylu-napisano-pip-wracaj-na-kolacje-twoj-mumbo-przeciez-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1740,
+   "klip": "think"
+  },
+  {
+   "od": 3320,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-aaa-cos-mi-swisnelo-nad-uszami-co-to-bylo": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3920,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-ahoj-swietnie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1140,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-ale-odwaga": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-ale-sila": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-az-echo-poszlo": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-az-rzy-z-radosci-jedno-slowo-i-jedziemy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-bis-bis": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-bomba": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-brawo": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-chwila-ona-nie-kradnie-ona-jest-listonoszem-przepros-ja-ladn": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1720,
+   "klip": "think"
+  },
+  {
+   "od": 3630,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-chwila-ramka-sie-zakurzyla-dotknij-jej-to-ja-przetrzemy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3620,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-ciii-teraz-naprawde-spia-to-ja-tez-ide-pod-koldre": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2470,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-cisza-prosze-przez-was-nic-nie-slychac-a-ktos-tu-jeszcze-jes": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3290,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-cos-mi-laskocze-nos-zaraz-kichne-kto-tak-lata": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1740,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-cos-szura-i-sapie-jak-nic-potwor-dotknij-go-a-ja-zaslonie-oc": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1770,
+   "klip": "think"
+  },
+  {
+   "od": 3480,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-czeka-od-rana-i-ani-razu-nie-krzyknelo-powiedz-cichutko": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3520,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-czysto-zaspiewane": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-dobra-proba": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-doplynelismy-zawolajmy-czesc-wam-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2480,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-dotknij-dzwonka-uslysza-go-az-za-stawem": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1540,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-dotknij-furtki-otwieramy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-dotknij-koperty-zanim-ja-zwieje": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-droga-wolna-to-kto-nas-pociagnie": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-dyrygent-daje-znak-posluchaj-kto-teraz-gra": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2360,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-dzis-parada-i-ja-prowadze-wio-no-wio-czemu-to-nie-jedzie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2080,
+   "klip": "think"
+  },
+  {
+   "od": 4460,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-dzwonek-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-foka": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-furtka-jest-zielona-a-zielony-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-ges": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-gra-najglosniej-na-calym-stawie-zapowiedz-ja": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-hop-hop-i-juz-pozuje-dlugie-slowo-ale-dasz-rade": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3310,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-hurra": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-i-dalej-nic-kto-nam-obgryza-trawe-przed-samym-koniem": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1240,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-i-juz-nie-jest-tak-strasznie-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-jak-jeszcze-cos-zaszura-powiem-po-prostu-dobry-wieczor-jezu-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1730,
+   "klip": "think"
+  },
+  {
+   "od": 3120,
+   "klip": "celebrate"
+  }
+ ],
+ "pip/pl-jak-zawodowiec": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-jaki-tam-potwor-to-jez": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-jedno-machniecie-ogonem-i-caly-rytm-gotowy-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-jedziemy-koza-macha-broda-owca-juz-ziewa-a-choragiewki-trzep": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2340,
+   "klip": "think"
+  },
+  {
+   "od": 5400,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-juz-wiem-nikt-go-nie-ciagnie-kto-sie-zglasza-do-pomocy": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2800,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-kaczka": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-kola-sa-siedzenie-jest-dotknij-wozu-sprawdzimy-go-razem": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2800,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-kon": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-konik-polny": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-koza": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-krab": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-krowa-czyli": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-ksiezyc": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-kto-go-dogoni-musi-swietnie-plywac": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1540,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-kto-siedzi-z-samego-przodu-i-ma-szeroki-dziob": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-kto-wejdzie-pierwszy-ten-kto-najladniej-czekal-pokaz-go": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 1100,
+   "klip": "talk"
+  },
+  {
+   "od": 3220,
+   "klip": "point"
+  }
+ ],
+ "pip/pl-ktos-gra-w-trawie-jak-na-skrzypkach-dotknij-go-to-wskoczy-do": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3040,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-ktos-nie-spi-posluchaj-kto-to-i-dotknij": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2020,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-ktos-przybiegl-prosto-ze-stawu-kto-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3220,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-kura": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-labedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-ladnie-powiedziane": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-lampka-swieci-i-nareszcie-jest-cicho-chociaz-zaraz-zaraz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3060,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-lap-zlodzieja-kto-porwal-nam-list-do-gory": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-leci-dalej-kto-zlapie-go-w-szczypce": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1260,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-leci-szukac-kolacji-a-lisow-nie-jada-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1550,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-list-ktos-napisal-do-nas-list-lezy-na-piasku-i-tylko-czeka": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2840,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-list-przelecial-jej-tuz-nad-nosem-kibicuj-jej": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3040,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-mamy-go-z-powrotem-otworzmy-zanim-znow-cos-go-porwie-po-angi": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1780,
+   "klip": "think"
+  },
+  {
+   "od": 5060,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-mewa": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-mowi-ze-byla-tu-pierwsza-powiedz-jeszcze-glosniej-niz-ona": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2620,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-mowi-ze-nieprawda-bo-ona-krotko-i-glosno": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3120,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-mucha": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-mumbo-patrz-paczka-ciekawe-dla-kogo": [
+  {
+   "od": 0,
+   "klip": "point"
+  },
+  {
+   "od": 2280,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-myslala-ze-dzwonie-na-sniadanie-teraz-ty": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-nadstaw-ucha-kto-mowi-najciszej-ze-wszystkich": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1330,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-naleza-jej-sie-wielkie-brawa-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-nawet-nie-zdazyla-sie-wytrzec-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-no-i-uciekla-wiatr-niesie-nasz-list-prosto-do-morza": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1840,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-no-nie-teraz-obudzil-sie-ktos-inny-kto": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3580,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-no-pewnie-ani-troche-sie-nie-balem-prawie-powiedz-po-angiels": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2970,
+   "klip": "think"
+  },
+  {
+   "od": 4000,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-obiecal-ze-teraz-ani-drgnie-zobaczymy-zawolaj-go": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2270,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-od-razu-ciszej": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-od-razu-razniej": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-od-razu-slychac": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-od-razu-znalezli-sie-chetni-i-to-dwaj-naraz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3420,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-ona-chce-jeszcze-jedna-bajke-poglaskaj-ja-wtedy-usnie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2440,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-pajak": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-patrz-jak-dumnie-idzie-a-te-dwie-krzykaczki-nareszcie-umilkl": [
+  {
+   "od": 0,
+   "klip": "point"
+  },
+  {
+   "od": 2540,
+   "klip": "talk"
+  },
+  {
+   "od": 5420,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-pieknie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-pieknie-brzmi": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-pies": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-piskle": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-pocztowka-z-nasza-latarnia-a-kto-pierwszy-gonil-ja-nad-woda": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2560,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-posluchaj-uwaznie-kto-to-zrobil": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1550,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-potrzebny-nam-ktos-spokojny-kto-ma-osiem-nog-i-wcale-nie-ska": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2360,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-powiedz-szybko": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-powiedzmy-im-to-dla-was-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-powiedzmy-mu-dobry-wieczor-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-prawdziwy-lis": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-przydaloby-sie-wiecej-swiatla-dotknij-tego-co-swieci-nad-drz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2680,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-pstryk-cala-trojka-w-ramce-i-nikt-nie-uciekl-wieszamy-zdjeci": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 4180,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-raz-dwa-trzy-gramy-koncert-szybko-szybko-poki-swieci-slonce": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2880,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-rety-az-podskoczylem-kto-ma-taki-donosny-glos": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3120,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-rety-klebek-ma-nogi-to-owca": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-rewelacja": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-ryba": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-silny-jak-dziesieciu-pipow-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-slicznie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-slonce-juz-zaszlo-a-zagroda-pusta-ktos-tu-zapomnial-o-spaniu": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3260,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-slyszysz-ten-chichot-kto-sie-z-nas-smieje": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-sprobujmy-jeszcze-raz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-stoi-jak-krol-i-nawet-nie-mrugnie-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-super": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-swietnie": [
+  {
+   "od": 0,
+   "klip": "happy"
+  }
+ ],
+ "pip/pl-swinka-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-szybko-i-celnie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-tak-jest": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-tak-merda-ogonem-ze-az-wieje-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1560,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-taki-sam-jak-ja-powiedz-do-nas-obu": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 1970,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-teraz-cala-orkiestra-gramy-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-teraz-lsni-ramka-jest-niebieska-czyli": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-teraz-na-drodze-stoi-klebek-welny-dotknij-go-to-sie-odsunie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3080,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-teraz-odpowiedzieli-wszyscy-zostajemy-tu-na-caly-dzien": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-teraz-zadzwon-swoim-glosem": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-to-lustro-duch-czy-ktos-prawdziwy-dotknij-i-sprawdz": [
+  {
+   "od": 0,
+   "klip": "think"
+  },
+  {
+   "od": 2940,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-to-nasze-haslo-podaj-haslo": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-to-on-tak-szural-w-trawie-sprobuj-powoli": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2100,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-to-ona-bujala-nasza-lodka-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-trafione-i-ani-odrobine-za-szybko-wywolaj-ja-na-bis": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-trzech-gosci-i-jedna-paczka-oj-bedzie-klotnia-chyba-ze-otwor": [
+  {
+   "od": 0,
+   "klip": "surprised"
+  }
+ ],
+ "pip/pl-trzyma-mocno-ani-mysli-puscic-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-udaje-powaznego-ale-chyba-sie-usmiecha-powiedz-elegancko": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3460,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-uff-to-tylko-nietoperz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-uslyszeli-cie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-uwaga-robie-do-zdjecia-wolamy-usmiech-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2630,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-wcale-nie-boje-sie-ciemnosci-no-moze-troszeczke-ale-tylko-w-": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2600,
+   "klip": "think"
+  },
+  {
+   "od": 4430,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-wlasnie-ono-kura-az-dziob-otworzyla-powiedz-to-dumnie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3680,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-wszyscy-trzymaja-sie-mocno-ruszamy-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2760,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-wszyscy-w-srodku-powiedzmy-im-szeptem-dobranoc-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2840,
+   "klip": "think"
+  },
+  {
+   "od": 4020,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-wszystko-gra-i-jaki-kolor-czerwony-to": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-wydra": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-wyszlo-swietnie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-za-pozno-nasz-skrzypek-wyskoczyl-w-ostatniej-chwili": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-zabawa-jeszcze-sie-nie-zaczela-a-przy-furtce-juz-awantura-kt": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2000,
+   "klip": "think"
+  },
+  {
+   "od": 4520,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-zagapila-sie-na-srodku-drogi-zawolaj-ja": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2680,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-zaprosmy-je-do-srodka-prosze-wejdz-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 2040,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-zaraz-zaraz-ktos-tam-ma-moj-ogon-rudy-z-bialym-koncem-wszyst": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3240,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-zdazyla-do-ramki-zanim-powiedzialem-apsik-powtorz-szybciutko": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3300,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-ziewa-jeszcze-szerzej-niz-ja-powtorz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-ziewnela-tak-ze-az-mnie-zdmuchnelo-ostatni-raz-szeptem": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3340,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-zjadlaby-nawet-moja-kamizelke-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-znakomicie": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-znowu-ktos-szura-ale-teraz-juz-wiem-ze-to-nie-potwor-kto-to": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3080,
+   "klip": "think"
+  },
+  {
+   "od": 4360,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-znowu-ona-mowi-ze-gosci-trzeba-rozbujac-powiedz": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/pl-zolta-po-angielsku": [
+  {
+   "od": 0,
+   "klip": "think"
+  }
+ ],
+ "pip/pl-zrobimy-zdjecie-do-naszej-latarni-tylko-kogo-by-tu-sfotograf": [
+  {
+   "od": 0,
+   "klip": "talk"
+  },
+  {
+   "od": 3100,
+   "klip": "think"
+  }
+ ],
+ "pip/red": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/say-cheese": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/seagull": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/seal": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/sheep": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/spider": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/swan": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ],
+ "pip/yellow": [
+  {
+   "od": 0,
+   "klip": "talk"
+  }
+ ]
+}

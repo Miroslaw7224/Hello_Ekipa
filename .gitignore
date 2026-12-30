@@ -13,3 +13,5 @@ next-env.d.ts
 /uwagi/
 # stare wersje nagrań, klipów i warstw (tylko lokalnie)
 /archiwum/
+# surowe odgłosy, po 4 wersje (tylko lokalnie); wybrane są w public/odglosy
+/assets-zrodlowe/odglosy/

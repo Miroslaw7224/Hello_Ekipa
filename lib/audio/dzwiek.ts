@@ -1,5 +1,5 @@
 import { zWersja } from "../wersja";
-import { sciezkaGlosuRoboczego, sciezkaGlosuZRoli, type Jezyk } from "./sciezka";
+import { sciezkaGlosuRoboczego, sciezkaGlosuZRoli, sciezkaOdglosu, type Jezyk } from "./sciezka";
 import { granicaMowy } from "./ciszaBrzegowa";
 import { stworzDetektor, type DetektorGlosu } from "./detektorGlosu";
 import { oknoSluchania, type WynikOkna } from "./oknoSluchania";
@@ -175,6 +175,38 @@ export class Dzwiek {
     if (nazwa === "magia") ton(300, 1500, 0, 0.7, "triangle", 0.15);
   }
 
+  private odglosy = new Map<string, Promise<AudioBuffer | null>>();
+  private zrodloOdglosu: AudioBufferSourceNode | null = null;
+
+  /** Pobiera odgłosy bajki z góry, żeby zwierzę odezwało się od razu po dotyku. */
+  przygotujOdglosy(nazwy: string[]): void {
+    for (const n of nazwy) void this.buforOdglosu(n);
+  }
+
+  private buforOdglosu(nazwa: string): Promise<AudioBuffer | null> {
+    let p = this.odglosy.get(nazwa);
+    if (!p) this.odglosy.set(nazwa, (p = this.pobierzMp3(sciezkaOdglosu(nazwa))));
+    return p;
+  }
+
+  /** Gra odgłos i czeka na jego koniec, żeby mikrofon nie wziął krowy za głos dziecka. Bez pliku albo w ciszy kończy od razu. */
+  async odglos(nazwa: string): Promise<void> {
+    if (!this.ctx || this.opcje.szybko || this.cisza) return;
+    const g = this.generacja;
+    const buf = await this.buforOdglosu(nazwa);
+    if (!buf || g !== this.generacja) return;
+    const ctx = this.ctx;
+    this.zrodloOdglosu?.stop();
+    await new Promise<void>((resolve) => {
+      const z = ctx.createBufferSource();
+      z.buffer = buf;
+      z.connect(ctx.destination);
+      z.onended = () => resolve();
+      this.zrodloOdglosu = z;
+      z.start();
+    });
+  }
+
   private wstrzymany = false;
   /** Zegar bezpieczeństwa bieżącego segmentu mowy: w pauzie stoi, żeby kwestia nie „skończyła się” sama w trakcie pauzy. */
   private bezpiecznik: { ustaw: (ms: number) => void; koniec: number; pozostalo?: number } | null = null;
@@ -205,10 +237,12 @@ export class Dzwiek {
     this.generacja++;
     this.mowa = null;
     this.segment = null;
-    try {
-      this.zrodlo?.stop();
-    } catch {
-      /* już zatrzymane */
+    for (const z of [this.zrodlo, this.zrodloOdglosu]) {
+      try {
+        z?.stop();
+      } catch {
+        /* już zatrzymane */
+      }
     }
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   }

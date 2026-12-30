@@ -20,63 +20,42 @@
       "y": 49.8,
       "szer": 11
     },
-    "mysz-kolejka": {
-      "scena": "strumyk-przy-polanie",
-      "obraz": "/przedmioty/mysz-kolejka.png",
-      "podpis": "mysz",
-      "poczatkowo": false,
-      "x": 38,
-      "y": 49.9,
-      "szer": 10
-    },
     "mysz-kolejka-miejsce": {
       "scena": "strumyk-przy-polanie",
       "obraz": "/przedmioty/mysz-kolejka.png",
       "podpis": "mysz",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
+      "dotykalny": true,
       "x": 57,
       "y": 76.1,
-      "szer": 12
-    },
-    "kret-kolejka": {
-      "scena": "strumyk-przy-polanie",
-      "obraz": "/przedmioty/kret-kolejka.png",
-      "podpis": "kret",
-      "poczatkowo": false,
-      "x": 38,
-      "y": 55.9,
-      "szer": 9
+      "szer": 12,
+      "odglos": "mysz"
     },
     "kret-kolejka-miejsce": {
       "scena": "strumyk-przy-polanie",
       "obraz": "/przedmioty/kret-kolejka.png",
       "podpis": "kret",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 44,
-      "y": 79.5,
-      "szer": 11
-    },
-    "borsuk-kolejka": {
-      "scena": "strumyk-przy-polanie",
-      "obraz": "/przedmioty/borsuk-kolejka.png",
-      "podpis": "borsuk",
-      "poczatkowo": false,
-      "x": 40,
-      "y": 52.3,
-      "szer": 14
+      "dotykalny": true,
+      "x": 47.5,
+      "y": 78,
+      "szer": 11,
+      "odglos": "kret"
     },
     "borsuk-kolejka-miejsce": {
       "scena": "strumyk-przy-polanie",
       "obraz": "/przedmioty/borsuk-kolejka.png",
       "podpis": "borsuk",
+      "spokojny": true,
       "poczatkowo": false,
-      "dotykalny": false,
-      "x": 37,
+      "dotykalny": true,
+      "x": 35,
       "y": 91.6,
       "szer": 19,
-      "z": 90
+      "z": 90,
+      "odglos": "borsuk"
     },
     "final-strumyk-przy-polanie": {
       "scena": "strumyk-przy-polanie",
@@ -88,22 +67,49 @@
       "y": 66.5,
       "szer": 24,
       "z": 66
+    },
+    "mysz-za-mostkiem": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/mysz-kolejka.png",
+      "podpis": "mysz",
+      "spokojny": true,
+      "poczatkowo": false,
+      "dotykalny": true,
+      "x": 95,
+      "y": 76,
+      "szer": 8,
+      "odglos": "mysz",
+      "z": 89
+    },
+    "kret-za-mostkiem": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/kret-kolejka.png",
+      "podpis": "kret",
+      "spokojny": true,
+      "poczatkowo": false,
+      "dotykalny": true,
+      "x": 88,
+      "y": 75,
+      "szer": 8,
+      "odglos": "kret",
+      "z": 88
+    },
+    "borsuk-za-mostkiem": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/borsuk-kolejka.png",
+      "podpis": "borsuk",
+      "spokojny": true,
+      "poczatkowo": false,
+      "dotykalny": true,
+      "x": 91,
+      "y": 67,
+      "szer": 13,
+      "z": 87,
+      "odglos": "borsuk"
     }
   },
   "frazy": {
     "dobrze": [
-      [
-        {
-          "jez": "pl",
-          "tekst": "Brawo!"
-        }
-      ],
-      [
-        {
-          "jez": "pl",
-          "tekst": "Super!"
-        }
-      ],
       [
         {
           "jez": "pl",
@@ -113,7 +119,19 @@
       [
         {
           "jez": "pl",
-          "tekst": "Hurra!"
+          "tekst": "Elegancko!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Tak trzymaj!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
         }
       ]
     ],
@@ -141,13 +159,13 @@
       "typ": "kwestia",
       "scena": "strumyk-przy-polanie",
       "postac": "mumbo",
+      "odglos": "skrzypniecie",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "O, mostek jest bardzo wąski. Żeby nikt się nie tłoczył, ustawmy zwierzaki przy znaku. Przejdą po kolei!"
+          "tekst": "Ten mostek jest stary i skrzypi. Może po nim iść tylko jeden zwierzak naraz."
         }
-      ],
-      "poza": "wave"
+      ]
     },
     {
       "typ": "znajdz_i_powiedz",
@@ -156,18 +174,14 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Pokaż gwiazdę na znaku."
+          "tekst": "Dotknij znaku z gwiazdą. Tam zaczyna się kolejka."
         }
       ],
       "cel": "znak-gwiazda-mostek",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, gwiazda."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku"
+          "tekst": "Gwiazda,"
         },
         {
           "jez": "en",
@@ -175,7 +189,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Kto pod nią stanie, ten idzie. Powiedz:"
         },
         {
           "jez": "en",
@@ -185,31 +199,42 @@
       "efekt": "podskok"
     },
     {
-      "typ": "znajdz_i_powiedz",
+      "typ": "kwestia",
       "scena": "strumyk-przy-polanie",
       "postac": "mumbo",
       "ustaw": {
         "pokaz": [
-          "mysz-kolejka"
+          "final-strumyk-przy-polanie",
+          "mysz-kolejka-miejsce",
+          "kret-kolejka-miejsce",
+          "borsuk-kolejka-miejsce"
         ],
         "ukryj": [],
         "swieci": []
       },
+      "odglos": "mysz",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Już są! Troje chętnych i każdy chce być pierwszy."
+        }
+      ]
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Kto ma takie okrągłe uszy? Pokaż mysz."
+          "tekst": "Zaczniemy od najmniejszego. Kto tu jest najmniejszy?"
         }
       ],
-      "cel": "mysz-kolejka",
+      "cel": "mysz-kolejka-miejsce",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "Tak, mysz!"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Mysz,"
         },
         {
           "jez": "en",
@@ -217,42 +242,31 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Przebiegła tak lekko, że nic nie skrzypnęło! Powiedz:"
         },
         {
           "jez": "en",
           "tekst": "mouse!"
         }
       ],
-      "efektOdDotyku": "przenosi",
-      "dokad": "mysz-kolejka-miejsce"
+      "efektOdDotyku": "skacze",
+      "dokad": "mysz-za-mostkiem"
     },
     {
       "typ": "znajdz_i_powiedz",
       "scena": "strumyk-przy-polanie",
       "postac": "mumbo",
-      "ustaw": {
-        "pokaz": [
-          "kret-kolejka"
-        ],
-        "ukryj": [],
-        "swieci": []
-      },
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Z ziemi wystaje mały nosek. Pokaż kreta."
+          "tekst": "Teraz ten czarny, co ma wielkie łapy do kopania."
         }
       ],
-      "cel": "kret-kolejka",
+      "cel": "kret-kolejka-miejsce",
       "pochwala": [
         {
           "jez": "pl",
-          "tekst": "O, kret. Przed mostkiem jest sucho."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
+          "tekst": "Kret,"
         },
         {
           "jez": "en",
@@ -260,7 +274,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Powiedz:"
+          "tekst": "Szedł na sam węch, ale trafił! Powtórz:"
         },
         {
           "jez": "en",
@@ -268,50 +282,20 @@
         }
       ],
       "efektOdDotyku": "przenosi",
-      "dokad": "kret-kolejka-miejsce"
+      "dokad": "kret-za-mostkiem"
     },
     {
-      "typ": "znajdz_i_powiedz",
+      "typ": "kwestia",
       "scena": "strumyk-przy-polanie",
       "postac": "mumbo",
-      "ustaw": {
-        "pokaz": [
-          "borsuk-kolejka"
-        ],
-        "ukryj": [],
-        "swieci": []
-      },
-      "polecenie": [
+      "odglos": "skrzypniecie",
+      "mowa": [
         {
           "jez": "pl",
-          "tekst": "Kto ma pasy na pyszczku? Pokaż borsuka."
+          "tekst": "Został największy. Postawił łapę, mostek zatrzeszczał i teraz się boi."
         }
       ],
-      "cel": "borsuk-kolejka",
-      "pochwala": [
-        {
-          "jez": "pl",
-          "tekst": "To borsuk. Zaczeka na końcu."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku to"
-        },
-        {
-          "jez": "en",
-          "tekst": "badger"
-        },
-        {
-          "jez": "pl",
-          "tekst": "Powiedz:"
-        },
-        {
-          "jez": "en",
-          "tekst": "badger!"
-        }
-      ],
-      "efektOdDotyku": "przenosi",
-      "dokad": "borsuk-kolejka-miejsce"
+      "poza": "surprised"
     },
     {
       "typ": "powiedz",
@@ -320,11 +304,7 @@
       "polecenie": [
         {
           "jez": "pl",
-          "tekst": "Mysz jest pierwsza. Powiedzmy jej «Twoja kolej»."
-        },
-        {
-          "jez": "pl",
-          "tekst": "Po angielsku:"
+          "tekst": "Dodajmy mu odwagi. Twoja kolej! Po angielsku:"
         },
         {
           "jez": "en",
@@ -333,23 +313,73 @@
       ]
     },
     {
+      "typ": "znajdz_i_powiedz",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "odglos": "borsuk",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Sapie, ale się nie poddaje. Dotknij go, to ruszy!"
+        }
+      ],
+      "cel": "borsuk-kolejka-miejsce",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Borsuk,"
+        },
+        {
+          "jez": "en",
+          "tekst": "badger"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Przeszedł na paluszkach! Pochwal go:"
+        },
+        {
+          "jez": "en",
+          "tekst": "badger!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "borsuk-za-mostkiem"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "odglos": "mysz",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Ktoś piszczy do nas z drugiego brzegu. Kto to?"
+        }
+      ],
+      "cel": "mysz-za-mostkiem",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Mówi, że teraz ja mam przejść! Jak ona się nazywa po angielsku?"
+        },
+        {
+          "jez": "en",
+          "tekst": "Mouse!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
       "typ": "kwestia",
       "scena": "strumyk-przy-polanie",
       "postac": "mumbo",
       "mowa": [
         {
           "jez": "pl",
-          "tekst": "Kolejka gotowa! Najpierw mysz, za nią kret i borsuk."
+          "tekst": "Ja? Po takim mostku? O nie, ja idę wodą. Uwaga, będzie plusk!"
         }
       ],
-      "poza": "celebrate",
-      "ustaw": {
-        "pokaz": [
-          "final-strumyk-przy-polanie"
-        ],
-        "ukryj": [],
-        "swieci": []
-      }
+      "poza": "celebrate"
     }
   ]
 }

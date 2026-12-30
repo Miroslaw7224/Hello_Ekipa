@@ -31,6 +31,28 @@ img {
   align-items: center;
   justify-content: center;
 }
+.tytul-ekranu-glownego {
+  position: absolute;
+  top: 8%;
+  inset-inline: 0;
+  margin: 0;
+  color: #155761;
+  font-family: ui-rounded, "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+  font-size: min(12vmin, 15vw);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  text-align: center;
+  white-space: nowrap;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.065em #fff7db;
+  filter: drop-shadow(0 0.045em 0 #c6a755);
+  pointer-events: none;
+}
+
+.tytul-ekranu-glownego span {
+  color: #b83d25;
+}
 .scena {
   position: relative;
   overflow: hidden;
@@ -238,6 +260,26 @@ img {
 @keyframes przenosi {
   to { transform: translate(calc(var(--dx) * var(--sw) / 100), calc(var(--dy) * var(--sw) * 0.75 / 100)) scale(var(--skala)); }
 }
+/* trzy skoki na miejsce (żaba, królik, konik polny) */
+@keyframes skacze {
+  0% { transform: translate(calc(var(--dx) * 0 * var(--sw) / 100), calc((var(--dy) * 0 - 0) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0)); }
+  17% { transform: translate(calc(var(--dx) * 0.17 * var(--sw) / 100), calc((var(--dy) * 0.17 - 9) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0.17)); }
+  34% { transform: translate(calc(var(--dx) * 0.34 * var(--sw) / 100), calc((var(--dy) * 0.34 - 0) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0.34)); }
+  50% { transform: translate(calc(var(--dx) * 0.5 * var(--sw) / 100), calc((var(--dy) * 0.5 - 9) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0.5)); }
+  67% { transform: translate(calc(var(--dx) * 0.67 * var(--sw) / 100), calc((var(--dy) * 0.67 - 0) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0.67)); }
+  84% { transform: translate(calc(var(--dx) * 0.84 * var(--sw) / 100), calc((var(--dy) * 0.84 - 7) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0.84)); }
+  100% { transform: translate(calc(var(--dx) * 1 * var(--sw) / 100), calc((var(--dy) * 1 - 0) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 1)); }
+}
+/* lot falą na miejsce (ptak, motyl, koperta na wietrze) */
+@keyframes frunie {
+  0% { transform: translate(calc(var(--dx) * 0 * var(--sw) / 100), calc((var(--dy) * 0 - 0) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0)) rotate(0); }
+  25% { transform: translate(calc(var(--dx) * 0.22 * var(--sw) / 100), calc((var(--dy) * 0.22 - 9) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0.22)) rotate(-9deg); }
+  50% { transform: translate(calc(var(--dx) * 0.5 * var(--sw) / 100), calc((var(--dy) * 0.5 - 4) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0.5)) rotate(7deg); }
+  75% { transform: translate(calc(var(--dx) * 0.8 * var(--sw) / 100), calc((var(--dy) * 0.8 - 8) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 0.8)) rotate(-6deg); }
+  100% { transform: translate(calc(var(--dx) * 1 * var(--sw) / 100), calc((var(--dy) * 1 - 0) * var(--sw) * 0.75 / 100)) scale(calc(1 + (var(--skala) - 1) * 1)) rotate(0); }
+}
+.anim-skacze { animation: skacze 1.5s ease-in-out forwards; }
+.anim-frunie { animation: frunie 1.6s ease-in-out forwards; }
 .anim-przenosi { animation: przenosi 0.9s ease-in-out forwards; }
 .anim-wzlot { animation: wzlot 1.6s ease-in-out forwards; }
 .anim-lot-luk { animation: leci-luk 1.4s ease-in-out forwards; }

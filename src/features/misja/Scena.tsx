@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { postacieSceny, type Misja } from "@/contexts/bc_missions/schemas";
+import { czesciRuchu, postacieSceny, type Misja } from "@/contexts/bc_missions/schemas";
 import type { Stan } from "./runner";
 import { Obraz } from "./Obraz";
 import { Postac } from "./Postac";
@@ -140,9 +140,13 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
     window.addEventListener("pointermove", ruch);
     window.addEventListener("pointerup", koniec, { once: true });
   };
-  const przeciagaj = (e: React.PointerEvent<HTMLDivElement>, id: string) => {
+  /** Gdy pola przedmiotów leżą na sobie, przesuwa się najmniejsze z nich: inaczej duża ozdoba (poświata, ścianka) nie pozwala złapać tego, co pod nią. */
+  const przeciagaj = (e: React.PointerEvent<HTMLDivElement>) => {
     e.stopPropagation();
     if (!edycja) return;
+    const pole = (el: Element) => el.getBoundingClientRect().width * el.getBoundingClientRect().height;
+    const najmniejszy = document.elementsFromPoint(e.clientX, e.clientY).flatMap((el) => el.closest(".przedmiot") ?? []).reduce((a, b) => (pole(b) < pole(a) ? b : a), e.currentTarget as Element);
+    const id = najmniejszy.getAttribute("data-testid")!.replace("przedmiot-", "");
     const r = e.currentTarget.parentElement!.getBoundingClientRect();
     const ruch = (ev: PointerEvent) => {
       const w = (v: number) => Math.round(Math.min(100, Math.max(0, v)) * 10) / 10;
@@ -153,7 +157,7 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
     window.addEventListener("pointerup", koniec, { once: true });
   };
   // przedmiot, który przyleciał na miejsce, nie „pojawia się” drugi raz
-  const celeRuchu = new Set(misja.kroki.flatMap((k) => (k.typ === "znajdz_i_powiedz" && k.efektOdDotyku && k.dokad ? [k.dokad] : [])));
+  const celeRuchu = new Set(misja.kroki.flatMap((k) => [...(k.typ === "znajdz_i_powiedz" && k.efektOdDotyku && k.dokad ? [k.dokad] : []), ...czesciRuchu(k).map((r) => r.dokad)]));
   return (
     <div className="ramka">
       <div
@@ -214,7 +218,7 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
           // pierniczek po „piec” reaguje po swojemu (klasa anim-r-<id>), a w „paradzie” jadą wszystkie pierniczki-pojazdy
           const reaguje = stan.efekt?.nazwa === "piec" && stan.efekt.cel === id;
           // przenosi / leci / spada / wzlot: przedmiot przesuwa się na miejsce przedmiotu docelowego (efekt.dokad)
-          const ruch = stan.efekt && ["przenosi", "leci", "spada", "wzlot"].includes(stan.efekt.nazwa) && stan.efekt.cel === id ? stan.efekt : null;
+          const ruch = stan.efekt && ["przenosi", "leci", "spada", "wzlot", "skacze", "frunie"].includes(stan.efekt.nazwa) && (stan.efekt.cel === id || stan.efekt.razem?.some((r) => r.cel === id)) ? { ...stan.efekt, ...stan.efekt.razem?.find((r) => r.cel === id) } : null;
           const miejsce = ruch?.dokad ? misja.przedmioty[ruch.dokad] : undefined;
           const wParadzie = stan.efekt?.nazwa === "parada" && id.startsWith("pierniczek-");
           const klasaLotu = ruch && miejsce ? (ruch.nazwa === "leci" ? "anim-lot-luk" : "anim-" + ruch.nazwa) : "";
@@ -222,7 +226,7 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
           const klasa = klasaLotu || [
             stan.mruga === id ? "anim-mruga" : "",
             podskok?.id === id ? "anim-podskok" : "",
-            stan.swieci.includes(id) && !zebrana ? "anim-blysk" : "",
+            stan.swieci.includes(id) && !zebrana && !p.spokojny ? "anim-blysk" : "",
             zebrana ? (cel ? "anim-leci-do" : "anim-leci") : "",
             skacze ? "anim-skok" : "",
             podskakuje ? "anim-podskok" : "",
@@ -231,7 +235,7 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
           ]
             .join(" ")
             .trim();
-          const oddycha = klasa === "" && p.dotykalny && p.szer <= 20;
+          const oddycha = klasa === "" && p.dotykalny && !p.spokojny && p.szer <= 20;
           const dokadLotu = miejsce ?? cel;
           const lot = dokadLotu ? ({ ["--dx" as string]: dokadLotu.x - p.x, ["--dy" as string]: dokadLotu.y - p.y, ["--bonus" as string]: ruch ? ruch.sila : 0, ["--skala" as string]: miejsce ? miejsce.szer / p.szer : 1 } as React.CSSProperties) : {};
           return (
@@ -240,10 +244,10 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
               className={celeRuchu.has(id) ? "przedmiot" : "przedmiot anim-pojawienie"}
               data-testid={"przedmiot-" + id}
               data-dotykalny={p.dotykalny}
-              style={{ left: p.x + "%", top: p.y + "%", width: szer + "%", zIndex: p.z ?? Math.round(p.y), ...(edycja ? { outline: "2px dashed #3ddc84", touchAction: "none", cursor: "grab", opacity: stan.widoczne.includes(id) ? 1 : 0.55 } : {}) }}
+              style={{ left: p.x + "%", top: p.y + "%", width: szer + "%", zIndex: p.z ?? Math.round(p.y), /* ozdoby (światła, chorągiewki) przepuszczają dotyk do zwierząt pod nimi */ pointerEvents: p.dotykalny || edycja ? undefined : "none", ...(edycja ? { outline: "2px dashed #3ddc84", touchAction: "none", cursor: "grab", opacity: stan.widoczne.includes(id) ? 1 : 0.55 } : {}) }}
               onPointerDown={
                 edycja
-                  ? (e) => przeciagaj(e, id)
+                  ? przeciagaj
                   : p.dotykalny
                     ? (e) => {
                         e.stopPropagation();

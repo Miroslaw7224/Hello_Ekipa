@@ -160,6 +160,7 @@ export function PipKukielka({ postac, poza, mowi, ruchy }: { postac: Postac; poz
         }
         if (nazwa !== biezacy) {
           biezacy = nazwa;
+          c.dataset.ruch = nazwa; // widoczne w testach e2e: płótna nie da się odpytać o gest
           mikser.ustaw(RUCHY[nazwa], t);
         }
         const pozaRuchu = dodaj(mikser.poza(t), oddech(t));

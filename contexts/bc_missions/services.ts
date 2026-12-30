@@ -1,6 +1,6 @@
 import { bezBrakujacychPlikow, BladMisji, brakujaceNagrania, sprawdzNagrania, utworzPlikMisji, wczytajPlikMisji, wczytajWersje, zapiszKrokiPliku, zapiszPozycjePliku } from "./repositories";
 import type { MisjaZPliku } from "./models";
-import { postacieSceny, widoczneWKrokach, type Edycja, type Misja, type Pozycje, type WidokEdycji } from "./schemas";
+import { czesciRuchu, postacieSceny, skutekWidoczne, widoczneNaStarcie, widoczneWKrokach, zastosujUstawWidoczne, type Edycja, type Misja, type Pozycje, type WidokEdycji } from "./schemas";
 
 /** Sprawdza spójność odwołań (sceny, przedmioty, cele), której nie widzi sam schemat. */
 export function sprawdzMisje(m: Misja): string[] {
@@ -16,6 +16,10 @@ export function sprawdzMisje(m: Misja): string[] {
     if (!m.sceny[k.scena]) bledy.push(`${nr}: nie ma sceny "${k.scena}"`);
     else if (!postacieSceny(m.sceny[k.scena]).some((p) => p.postac === k.postac)) bledy.push(`${nr}: w scenie "${k.scena}" nie ma postaci "${k.postac}"`);
     for (const id of [...(k.ustaw?.pokaz ?? []), ...(k.ustaw?.ukryj ?? []), ...(k.ustaw?.swieci ?? [])]) sprawdzId(id, nr);
+    for (const id of czesciRuchu(k).flatMap((r) => [r.cel, r.dokad])) {
+      sprawdzId(id, nr);
+      if (m.przedmioty[id] && m.przedmioty[id].scena !== k.scena) bledy.push(`${nr}: ruch "${id}" jest w innej scenie`);
+    }
     if (k.typ === "znajdz_i_powiedz") {
       sprawdzId(k.cel, nr);
       const cel = m.przedmioty[k.cel];
@@ -30,6 +34,9 @@ export function sprawdzMisje(m: Misja): string[] {
   // cel kroku musi być widoczny w tym kroku (inaczej bajka wisi w nieskończoność); strefy są zawsze „widoczne”
   const widoczne = widoczneWKrokach(m);
   m.kroki.forEach((k, i) => {
+    // rzecz, która rusza się sama, musi już być na scenie
+    const przed = zastosujUstawWidoczne(i ? skutekWidoczne(widoczne[i - 1], m.kroki[i - 1]) : widoczneNaStarcie(m), k.ustaw);
+    for (const { cel } of czesciRuchu(k)) if (!przed.includes(cel)) bledy.push(`krok ${i + 1}: rusza się "${cel}", którego nie widać`);
     if (k.typ !== "znajdz_i_powiedz") return;
     const cel = m.przedmioty[k.cel];
     if (cel && !cel.strefa && !widoczne[i].includes(k.cel)) bledy.push(`krok ${i + 1}: cel "${k.cel}" nie jest widoczny w tym kroku`);
