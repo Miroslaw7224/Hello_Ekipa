@@ -22,12 +22,23 @@ export const scenaSchema = z.object({
   postacX: z.number().min(0).max(100).default(20),
   postacWys: z.number().min(20).max(100).default(62),
   /** Wiele postaci w scenie (np. Pip i Mumbo razem); bez tego pola jest jedna postać z pól wyżej. */
-  postacie: z.array(z.object({ postac: postacSchema, x: z.number().min(0).max(100), wys: z.number().min(20).max(100) })).min(1).optional(),
+  postacie: z
+    .array(
+      z.object({
+        postac: postacSchema,
+        x: z.number().min(0).max(100),
+        wys: z.number().min(20).max(100),
+        /** Odległość stóp od dołu sceny w % (np. postać na pomoście); bez tego postać stoi przy dolnej krawędzi. */
+        dol: z.number().min(0).max(80).optional(),
+      }),
+    )
+    .min(1)
+    .optional(),
   snieg: z.boolean().default(false),
 });
 
 /** Postacie sceny: lista `postacie` albo jedna postać ze starego zapisu. */
-export function postacieSceny(s: z.infer<typeof scenaSchema>): { postac: Postac; x: number; wys: number }[] {
+export function postacieSceny(s: z.infer<typeof scenaSchema>): { postac: Postac; x: number; wys: number; dol?: number }[] {
   return s.postacie ?? [{ postac: s.postac, x: s.postacX, wys: s.postacWys }];
 }
 

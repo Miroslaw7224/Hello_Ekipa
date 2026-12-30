@@ -1,0 +1,350 @@
+{
+  "id": "bajka-wielki-dzien-malego-wozu",
+  "tytul": "Wielki dzień małego wozu",
+  "sceny": {
+    "wies-przy-wiatraku": {
+      "tlo": "/tla/wies-przy-wiatraku.jpg",
+      "postac": "pip",
+      "postacX": 13,
+      "postacWys": 60
+    }
+  },
+  "przedmioty": {
+    "czerwony-woz": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/czerwony-woz.png",
+      "podpis": "czerwony woz",
+      "poczatkowo": true,
+      "x": 57,
+      "y": 73.5,
+      "szer": 23
+    },
+    "kon-z-parady": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/kon-z-parady.png",
+      "podpis": "koń",
+      "poczatkowo": false,
+      "x": 82,
+      "y": 59.6,
+      "szer": 12
+    },
+    "kon-z-parady-miejsce": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/kon-z-parady.png",
+      "podpis": "koń",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 77.5,
+      "y": 79.8,
+      "szer": 16
+    },
+    "koza-z-parady": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/koza-z-parady.png",
+      "podpis": "koza",
+      "poczatkowo": false,
+      "x": 37,
+      "y": 59,
+      "szer": 10
+    },
+    "koza-z-parady-miejsce": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/koza-z-parady.png",
+      "podpis": "koza",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 38,
+      "y": 73.9,
+      "szer": 13,
+      "z": 86
+    },
+    "owca-z-parady": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/owca-z-parady.png",
+      "podpis": "owca",
+      "poczatkowo": false,
+      "x": 72,
+      "y": 56.7,
+      "szer": 10
+    },
+    "owca-z-parady-miejsce": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/owca-z-parady.png",
+      "podpis": "owca",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 91,
+      "y": 70.9,
+      "szer": 13
+    },
+    "proporczyki-parady": {
+      "scena": "wies-przy-wiatraku",
+      "obraz": "/przedmioty/proporczyki-parady.png",
+      "podpis": "chorągiewki",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 50,
+      "y": 42,
+      "szer": 82,
+      "z": 2
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "wies-przy-wiatraku",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Halo, tu Pip! Dziś parada pod wiatrakiem. Wóz już czeka. Gdzie się podziały zwierzaki? Zawołamy je?"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wies-przy-wiatraku",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Najpierw pokaż czerwony wóz!"
+        }
+      ],
+      "cel": "czerwony-woz",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, mój wóz jest czerwony! Pamiętasz?"
+        },
+        {
+          "jez": "en",
+          "tekst": "Red"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz ze mną:"
+        },
+        {
+          "jez": "en",
+          "tekst": "red!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wies-przy-wiatraku",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "kon-z-parady"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Słyszę stukot kopyt! Pokaż konia."
+        }
+      ],
+      "cel": "kon-z-parady",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo, to koń!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "horse"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "horse!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "kon-z-parady-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wies-przy-wiatraku",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "koza-z-parady"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Meee! O, koza woła nas zza płotu. Pokaż ją!"
+        }
+      ],
+      "cel": "koza-z-parady",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Jest koza!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "goat"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "goat!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "koza-z-parady-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wies-przy-wiatraku",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "owca-z-parady"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kto położył tu kłębek wełny? Ojej, on ma uszy! Pokaż owcę."
+        }
+      ],
+      "cel": "owca-z-parady",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Ha! To owca."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "sheep"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "sheep!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "owca-z-parady-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "wies-przy-wiatraku",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Wszyscy są. Ruszamy!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz ze mną:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Let's go!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "wies-przy-wiatraku",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Patrz, chorągiewki! Za chwilę ruszamy."
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "proporczyki-parady"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    }
+  ]
+}

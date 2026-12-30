@@ -1,0 +1,358 @@
+{
+  "id": "bajka-co-slychac-pod-jablonia",
+  "tytul": "Co słychać pod jabłonią?",
+  "sceny": {
+    "sad-przy-trawie": {
+      "tlo": "/tla/sad-przy-trawie.jpg",
+      "postac": "mumbo",
+      "postacX": 13,
+      "postacWys": 56
+    }
+  },
+  "przedmioty": {
+    "czerwone-jablko-sad": {
+      "scena": "sad-przy-trawie",
+      "obraz": "/przedmioty/czerwone-jablko-sad.png",
+      "podpis": "czerwone jablko sad",
+      "poczatkowo": true,
+      "x": 54,
+      "y": 70.5,
+      "szer": 15
+    },
+    "dzdzownica-sad": {
+      "scena": "sad-przy-trawie",
+      "obraz": "/przedmioty/dzdzownica-sad.png",
+      "podpis": "dżdżownica",
+      "poczatkowo": false,
+      "x": 38,
+      "y": 76,
+      "szer": 15
+    },
+    "dzdzownica-sad-miejsce": {
+      "scena": "sad-przy-trawie",
+      "obraz": "/przedmioty/dzdzownica-sad.png",
+      "podpis": "dżdżownica",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 38,
+      "y": 91,
+      "szer": 21,
+      "z": 91
+    },
+    "gasienica-sad": {
+      "scena": "sad-przy-trawie",
+      "obraz": "/przedmioty/gasienica-sad.png",
+      "podpis": "gąsienica",
+      "poczatkowo": false,
+      "x": 62,
+      "y": 95,
+      "szer": 18,
+      "z": 95
+    },
+    "gasienica-sad-miejsce": {
+      "scena": "sad-przy-trawie",
+      "obraz": "/przedmioty/gasienica-sad.png",
+      "podpis": "gąsienica",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 79,
+      "y": 79,
+      "szer": 21,
+      "z": 90
+    },
+    "chrzaszcz-sad": {
+      "scena": "sad-przy-trawie",
+      "obraz": "/przedmioty/chrzaszcz-sad.png",
+      "podpis": "chrząszcz",
+      "poczatkowo": false,
+      "x": 92,
+      "y": 45,
+      "szer": 12,
+      "z": 60
+    },
+    "chrzaszcz-sad-miejsce": {
+      "scena": "sad-przy-trawie",
+      "obraz": "/przedmioty/chrzaszcz-sad.png",
+      "podpis": "chrząszcz",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 54,
+      "y": 11,
+      "szer": 12,
+      "z": 60
+    },
+    "final-sad-przy-trawie": {
+      "scena": "sad-przy-trawie",
+      "obraz": "/przedmioty/final-sad-przy-trawie.png",
+      "podpis": "światło w sadzie",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 50,
+      "y": 50,
+      "szer": 100,
+      "z": 2
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "sad-przy-trawie",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Słuchaj, coś szeleści pod jabłonią. Myślałem, że to mój brzuch. Ale to chyba ktoś malutki!"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "sad-przy-trawie",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż czerwone jabłko."
+        }
+      ],
+      "cel": "czerwone-jablko-sad",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Czerwone!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku"
+        },
+        {
+          "jez": "en",
+          "tekst": "red"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Razem:"
+        },
+        {
+          "jez": "en",
+          "tekst": "red!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "sad-przy-trawie",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "dzdzownica-sad"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Coś wystaje z miękkiej ziemi. Pokaż dżdżownicę."
+        }
+      ],
+      "cel": "dzdzownica-sad",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To dżdżownica!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "worm"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "worm!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "dzdzownica-sad-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "sad-przy-trawie",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "gasienica-sad"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Na listku ktoś idzie na wielu małych nóżkach. Pokaż gąsienicę!"
+        }
+      ],
+      "cel": "gasienica-sad",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "O, gąsienica. Ale się spieszy po tym listku!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "caterpillar"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "caterpillar!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "gasienica-sad-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "sad-przy-trawie",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "chrzaszcz-sad"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Widzę lśniący grzbiet. Pokaż chrząszcza."
+        }
+      ],
+      "cel": "chrzaszcz-sad",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To chrząszcz. Ładnie się błyszczy!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "beetle"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "beetle!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "chrzaszcz-sad-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "sad-przy-trawie",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Widzisz całą trójkę? Przyjrzyj się."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Razem:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Look closely!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "sad-przy-trawie",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Tyle sąsiadów pod jednym drzewem. Jabłko zostawimy tutaj."
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "final-sad-przy-trawie"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    }
+  ]
+}

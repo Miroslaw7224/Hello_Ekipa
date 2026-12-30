@@ -199,3 +199,21 @@ test("bajka bez naklejki: na końcu przycisk z książkami wraca do wyboru bajek
   await expect(page.getByTestId("wybor-przygody")).toBeVisible();
   await expect(page.getByTestId("start-sanie-ukonczona")).toBeVisible();
 });
+
+test("temat Zwierzęta: 15 bajek na jednym ekranie, a skończona bajka wraca do tego samego tematu", async ({ page }) => {
+  await page.goto("/?szybko=1");
+  await wlaczDev(page);
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-zwierzeta").click();
+  const karty = page.locator('button[data-testid^="start-"]');
+  await expect(karty).toHaveCount(15);
+  for (const karta of await karty.all()) await expect(karta).toBeInViewport({ ratio: 1 });
+  await expect(page.getByTestId("etykieta-tematyki")).toContainText("Zwierzęta");
+  await page.getByTestId("start-dzwonek-na-dobranoc").click();
+  await expect(page.getByTestId("scena-zagroda-na-wyspie")).toBeVisible();
+  await page.getByTestId("dev-koniec").dispatchEvent("pointerdown");
+  await expect(page.getByTestId("do-bajek")).toBeVisible({ timeout: 20_000 });
+  await page.getByTestId("przycisk-dev").dispatchEvent("pointerdown");
+  await page.getByTestId("do-bajek").click({ force: true });
+  await expect(karty).toHaveCount(15);
+});

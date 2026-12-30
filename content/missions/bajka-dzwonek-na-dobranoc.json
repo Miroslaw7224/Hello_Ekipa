@@ -1,0 +1,349 @@
+{
+  "id": "bajka-dzwonek-na-dobranoc",
+  "tytul": "Dzwonek na dobranoc",
+  "sceny": {
+    "zagroda-na-wyspie": {
+      "tlo": "/tla/zagroda-na-wyspie.jpg",
+      "postac": "pip",
+      "postacX": 14,
+      "postacWys": 60
+    }
+  },
+  "przedmioty": {
+    "dzwonek-zagrody": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/dzwonek-zagrody.png",
+      "podpis": "dzwonek zagrody",
+      "poczatkowo": true,
+      "x": 48,
+      "y": 80.8,
+      "szer": 13
+    },
+    "kaczka-zagroda": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/kaczka-zagroda.png",
+      "podpis": "kaczka",
+      "poczatkowo": false,
+      "x": 78,
+      "y": 77.9,
+      "szer": 17
+    },
+    "kaczka-zagroda-miejsce": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/kaczka-zagroda.png",
+      "podpis": "kaczka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 41.5,
+      "y": 53.6,
+      "szer": 9
+    },
+    "krowa-zagroda": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/krowa-zagroda.png",
+      "podpis": "krowa",
+      "poczatkowo": false,
+      "x": 78,
+      "y": 77.7,
+      "szer": 24
+    },
+    "krowa-zagroda-miejsce": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/krowa-zagroda.png",
+      "podpis": "krowa",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 52.5,
+      "y": 52.3,
+      "szer": 13
+    },
+    "swinka-zagroda": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/swinka-zagroda.png",
+      "podpis": "świnka",
+      "poczatkowo": false,
+      "x": 78,
+      "y": 80.7,
+      "szer": 22
+    },
+    "swinka-zagroda-miejsce": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/swinka-zagroda.png",
+      "podpis": "świnka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 63.5,
+      "y": 55.1,
+      "szer": 10.5
+    },
+    "swiatlo-zagrody": {
+      "scena": "zagroda-na-wyspie",
+      "obraz": "/przedmioty/swiatlo-zagrody.png",
+      "podpis": "światło lampy",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 68.5,
+      "y": 40,
+      "szer": 40,
+      "z": 84
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cześć, tu Pip! Robi się ciemno, a w zagrodzie pusto. Zadzwońmy. Może zwierzaki nas usłyszą!"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż dzwonek przy bramie!"
+        }
+      ],
+      "cel": "dzwonek-zagrody",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Brawo, dzwonek! Pamiętasz, jak mówiliśmy?"
+        },
+        {
+          "jez": "en",
+          "tekst": "Bell!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz ze mną:"
+        },
+        {
+          "jez": "en",
+          "tekst": "bell!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "kaczka-zagroda"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kwa, kwa! Kto idzie od stawu? Pokaż kaczkę!"
+        }
+      ],
+      "cel": "kaczka-zagroda",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Super! To kaczka."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "duck"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "duck!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "kaczka-zagroda-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "krowa-zagroda"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Muuu! O, idzie krowa w łaty. Pokaż ją!"
+        }
+      ],
+      "cel": "krowa-zagroda",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie! To krowa."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "cow"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "cow!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "krowa-zagroda-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "swinka-zagroda"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "O, zakręcony ogonek! Pokaż świnkę!"
+        }
+      ],
+      "cel": "swinka-zagroda",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Hurra! To świnka."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "pig"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "pig!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "swinka-zagroda-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Są wszyscy! Powiedzmy im dobranoc po angielsku."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Razem:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Good night!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "zagroda-na-wyspie",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Patrz, lampka się zapaliła. Już można spać!"
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "swiatlo-zagrody"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    }
+  ]
+}

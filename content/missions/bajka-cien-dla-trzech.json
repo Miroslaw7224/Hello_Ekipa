@@ -1,0 +1,352 @@
+{
+  "id": "bajka-cien-dla-trzech",
+  "tytul": "Cień dla trzech",
+  "sceny": {
+    "wiata-przy-pastwisku": {
+      "tlo": "/tla/wiata-przy-pastwisku.jpg",
+      "postac": "mumbo",
+      "postacX": 12,
+      "postacWys": 58
+    }
+  },
+  "przedmioty": {
+    "niebieska-plandeka-pastwisko": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/niebieska-plandeka-pastwisko.png",
+      "podpis": "niebieska plandeka pastwisko",
+      "poczatkowo": true,
+      "x": 56.7,
+      "y": 20,
+      "szer": 63,
+      "z": 10
+    },
+    "osiol-wiata": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/osiol-wiata.png",
+      "podpis": "osioł",
+      "poczatkowo": false,
+      "x": 68,
+      "y": 62.4,
+      "szer": 9
+    },
+    "osiol-wiata-miejsce": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/osiol-wiata.png",
+      "podpis": "osioł",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 39,
+      "y": 74.2,
+      "szer": 13
+    },
+    "jagnie-wiata": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/jagnie-wiata.png",
+      "podpis": "jagnię",
+      "poczatkowo": false,
+      "x": 68,
+      "y": 64.4,
+      "szer": 11
+    },
+    "jagnie-wiata-miejsce": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/jagnie-wiata.png",
+      "podpis": "jagnię",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 55.5,
+      "y": 77.7,
+      "szer": 15
+    },
+    "ciele-wiata": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/ciele-wiata.png",
+      "podpis": "cielę",
+      "poczatkowo": false,
+      "x": 68,
+      "y": 64,
+      "szer": 13
+    },
+    "ciele-wiata-miejsce": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/ciele-wiata.png",
+      "podpis": "cielę",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 75,
+      "y": 76.9,
+      "szer": 18
+    },
+    "final-wiata-przy-pastwisku": {
+      "scena": "wiata-przy-pastwisku",
+      "obraz": "/przedmioty/final-wiata-przy-pastwisku.png",
+      "podpis": "daszek i cień",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 56.7,
+      "y": 50,
+      "szer": 76,
+      "z": 3
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Uff, gorąco! Rozwiniemy niebieski daszek? Zawołajmy zwierzaki. Pod spodem zmieszczą się aż trzy."
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż zwinięty niebieski daszek."
+        }
+      ],
+      "cel": "niebieska-plandeka-pastwisko",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Niebieska jak niebo."
+        },
+        {
+          "jez": "en",
+          "tekst": "Blue"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiesz ze mną?"
+        },
+        {
+          "jez": "en",
+          "tekst": "Blue!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "osiol-wiata"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "I-aa! O, osioł. Pokaż te długie uszy."
+        }
+      ],
+      "cel": "osiol-wiata",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, osioł!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "donkey"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "donkey!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "osiol-wiata-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "jagnie-wiata"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Mała owieczka też szuka cienia. Pokaż jagnię."
+        }
+      ],
+      "cel": "jagnie-wiata",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Jest jagnię. Tuż obok będzie mu wygodnie."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "lamb"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "lamb!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "jagnie-wiata-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "ciele-wiata"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Muu! To cielę. Posłuchaj, jak muczy! Pokaż je."
+        }
+      ],
+      "cel": "ciele-wiata",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, cielę!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "calf"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "calf!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "ciele-wiata-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Każdy ma miejsce. Gotowe?"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Zawołajmy po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "All set!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "wiata-przy-pastwisku",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "O, tu jest chłodniej! Został kawałek cienia na mój nos."
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "final-wiata-przy-pastwisku"
+        ],
+        "ukryj": [
+          "niebieska-plandeka-pastwisko"
+        ],
+        "swieci": []
+      }
+    }
+  ]
+}

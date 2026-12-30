@@ -1,0 +1,354 @@
+{
+  "id": "bajka-poczta-z-plazy",
+  "tytul": "Poczta z plaży",
+  "sceny": {
+    "plaza-przy-wydmie": {
+      "tlo": "/tla/plaza-przy-wydmie.jpg",
+      "postac": "pip",
+      "postacX": 14,
+      "postacWys": 60
+    }
+  },
+  "przedmioty": {
+    "zolta-koperta-na-plazy": {
+      "scena": "plaza-przy-wydmie",
+      "obraz": "/przedmioty/zolta-koperta-na-plazy.png",
+      "podpis": "zolta koperta na plazy",
+      "poczatkowo": true,
+      "x": 59,
+      "y": 78,
+      "szer": 17
+    },
+    "foka-plaza": {
+      "scena": "plaza-przy-wydmie",
+      "obraz": "/przedmioty/foka-plaza.png",
+      "podpis": "foka",
+      "poczatkowo": false,
+      "x": 36,
+      "y": 54.9,
+      "szer": 13
+    },
+    "foka-plaza-miejsce": {
+      "scena": "plaza-przy-wydmie",
+      "obraz": "/przedmioty/foka-plaza.png",
+      "podpis": "foka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 42,
+      "y": 66.7,
+      "szer": 20
+    },
+    "krab-plaza": {
+      "scena": "plaza-przy-wydmie",
+      "obraz": "/przedmioty/krab-plaza.png",
+      "podpis": "krab",
+      "poczatkowo": false,
+      "x": 84,
+      "y": 59.9,
+      "szer": 10
+    },
+    "krab-plaza-miejsce": {
+      "scena": "plaza-przy-wydmie",
+      "obraz": "/przedmioty/krab-plaza.png",
+      "podpis": "krab",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 79,
+      "y": 80.8,
+      "szer": 15
+    },
+    "mewa-plaza": {
+      "scena": "plaza-przy-wydmie",
+      "obraz": "/przedmioty/mewa-plaza.png",
+      "podpis": "mewa",
+      "poczatkowo": false,
+      "x": 72,
+      "y": 20,
+      "szer": 13
+    },
+    "mewa-plaza-miejsce": {
+      "scena": "plaza-przy-wydmie",
+      "obraz": "/przedmioty/mewa-plaza.png",
+      "podpis": "mewa",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 51,
+      "y": 40.3,
+      "szer": 11
+    },
+    "final-plaza-przy-wydmie": {
+      "scena": "plaza-przy-wydmie",
+      "obraz": "/przedmioty/final-plaza-przy-wydmie.png",
+      "podpis": "otwarta koperta",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 59,
+      "y": 78,
+      "szer": 17
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "plaza-przy-wydmie",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "O, koperta ze znaczkiem latarni! Kto nam ją tu zostawił? Sprawdźmy, kogo spotkamy na plaży."
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "plaza-przy-wydmie",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż żółtą kopertę."
+        }
+      ],
+      "cel": "zolta-koperta-na-plazy",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Żółta koperta!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku żółty to"
+        },
+        {
+          "jez": "en",
+          "tekst": "yellow"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "yellow!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "plaza-przy-wydmie",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "foka-plaza"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Koło wody widzę wielkie wąsy. Pokaż fokę!"
+        }
+      ],
+      "cel": "foka-plaza",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To foka! Widziała, jak wiatr przyniósł kopertę nad wodę."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "seal"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "seal!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "foka-plaza-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "plaza-przy-wydmie",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "krab-plaza"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "A to kto idzie bokiem? Pokaż kraba."
+        }
+      ],
+      "cel": "krab-plaza",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, krab. To on podsunął kopertę na suchy piasek!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "crab"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "crab!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "krab-plaza-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "plaza-przy-wydmie",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "mewa-plaza"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kto zagląda z góry? Pokaż mewę."
+        }
+      ],
+      "cel": "mewa-plaza",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To mewa! Wypatrzyła latarnię na znaczku."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "seagull"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "seagull!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "mewa-plaza-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "plaza-przy-wydmie",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Dzięki, plażowa poczto! Zajrzyjmy do koperty."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz razem ze mną:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Open it!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "plaza-przy-wydmie",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Pocztówka z latarni! Ktoś pamiętał o nas wszystkich."
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "final-plaza-przy-wydmie"
+        ],
+        "ukryj": [
+          "zolta-koperta-na-plazy"
+        ],
+        "swieci": []
+      }
+    }
+  ]
+}

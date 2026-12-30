@@ -1,0 +1,369 @@
+{
+  "id": "bajka-przywitanie-na-przystani",
+  "tytul": "Przywitanie na przystani",
+  "sceny": {
+    "przystan-na-rzece": {
+      "tlo": "/tla/przystan-na-rzece.jpg",
+      "postac": "pip",
+      "postacX": 13,
+      "postacWys": 36,
+      "postacie": [
+        {
+          "postac": "pip",
+          "x": 13,
+          "wys": 36,
+          "dol": 42
+        },
+        {
+          "postac": "mumbo",
+          "x": 26,
+          "wys": 36,
+          "dol": 42
+        }
+      ]
+    }
+  },
+  "przedmioty": {
+    "lodka-przystan-rzeka": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/lodka-przystan-rzeka.png",
+      "podpis": "lodka przystan rzeka",
+      "poczatkowo": true,
+      "x": 57,
+      "y": 74,
+      "szer": 26,
+      "z": 70
+    },
+    "wydra-przystan": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/wydra-przystan.png",
+      "podpis": "wydra",
+      "poczatkowo": false,
+      "x": 20,
+      "y": 85.9,
+      "szer": 15
+    },
+    "wydra-przystan-miejsce": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/wydra-przystan.png",
+      "podpis": "wydra",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 37.3,
+      "y": 70.9,
+      "szer": 15,
+      "z": 77
+    },
+    "bobr-przystan": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/bobr-przystan.png",
+      "podpis": "bóbr",
+      "poczatkowo": false,
+      "x": 46,
+      "y": 39.6,
+      "szer": 10
+    },
+    "bobr-przystan-miejsce": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/bobr-przystan.png",
+      "podpis": "bóbr",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 53,
+      "y": 55.5,
+      "szer": 13
+    },
+    "labedz-przystan": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/labedz-przystan.png",
+      "podpis": "łabędź",
+      "poczatkowo": false,
+      "x": 66,
+      "y": 47,
+      "szer": 11
+    },
+    "labedz-przystan-miejsce": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/labedz-przystan.png",
+      "podpis": "łabędź",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 84,
+      "y": 64.8,
+      "szer": 20
+    },
+    "final-przystan-na-rzece": {
+      "scena": "przystan-na-rzece",
+      "obraz": "/przedmioty/final-przystan-na-rzece.png",
+      "podpis": "światło lampki",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 37.2,
+      "y": 55.2,
+      "szer": 20,
+      "z": 60
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "przystan-na-rzece",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Dopłynęliśmy! Ale tu cicho. Kto przywita nas na przystani? Rozejrzyjmy się."
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "przystan-na-rzece",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż łódkę, którą przypłynęliśmy."
+        }
+      ],
+      "cel": "lodka-przystan-rzeka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, łódka!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku"
+        },
+        {
+          "jez": "en",
+          "tekst": "boat"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "boat!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "przystan-na-rzece",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "wydra-przystan"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Coś wychyliło łebek obok łódki. Pokaż wydrę."
+        }
+      ],
+      "cel": "wydra-przystan",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To wydra! Dzień dobry, wydro!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "otter"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "otter!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "wydra-przystan-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "przystan-na-rzece",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "bobr-przystan"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż bobra z szerokim ogonem."
+        }
+      ],
+      "cel": "bobr-przystan",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, bóbr. Ogon wygląda jak wiosło!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "beaver"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "beaver!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "bobr-przystan-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "przystan-na-rzece",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "labedz-przystan"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "A kto płynie z tak długą szyją? Pokaż łabędzia."
+        }
+      ],
+      "cel": "labedz-przystan",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Jest łabędź!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "swan"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "swan!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "labedz-przystan-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "przystan-na-rzece",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Przywitajmy się po angielsku."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Razem:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Hello there!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "przystan-na-rzece",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "No proszę, cała ekipa z przystani! Możemy tu wrócić jutro?"
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "final-przystan-na-rzece"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    }
+  ]
+}

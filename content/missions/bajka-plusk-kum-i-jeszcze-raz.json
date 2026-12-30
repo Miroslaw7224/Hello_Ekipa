@@ -1,0 +1,366 @@
+{
+  "id": "bajka-plusk-kum-i-jeszcze-raz",
+  "tytul": "Plusk, kum i jeszcze raz",
+  "sceny": {
+    "staw-za-farma": {
+      "tlo": "/tla/staw-za-farma.jpg",
+      "postac": "pip",
+      "postacX": 52,
+      "postacWys": 44,
+      "postacie": [
+        {
+          "postac": "pip",
+          "x": 52,
+          "wys": 44
+        },
+        {
+          "postac": "mumbo",
+          "x": 90,
+          "wys": 50
+        }
+      ]
+    }
+  },
+  "przedmioty": {
+    "kaczka-zagroda": {
+      "scena": "staw-za-farma",
+      "obraz": "/przedmioty/kaczka-zagroda.png",
+      "podpis": "kaczka zagroda",
+      "poczatkowo": true,
+      "x": 35,
+      "y": 87,
+      "szer": 14
+    },
+    "zaba-orkiestra": {
+      "scena": "staw-za-farma",
+      "obraz": "/przedmioty/zaba-orkiestra.png",
+      "podpis": "żaba",
+      "poczatkowo": false,
+      "x": 66,
+      "y": 49.2,
+      "szer": 11
+    },
+    "zaba-orkiestra-miejsce": {
+      "scena": "staw-za-farma",
+      "obraz": "/przedmioty/zaba-orkiestra.png",
+      "podpis": "żaba",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 21,
+      "y": 54,
+      "szer": 12
+    },
+    "ryba-orkiestra": {
+      "scena": "staw-za-farma",
+      "obraz": "/przedmioty/ryba-orkiestra.png",
+      "podpis": "ryba",
+      "poczatkowo": false,
+      "x": 68,
+      "y": 63,
+      "szer": 13
+    },
+    "ryba-orkiestra-miejsce": {
+      "scena": "staw-za-farma",
+      "obraz": "/przedmioty/ryba-orkiestra.png",
+      "podpis": "ryba",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 16,
+      "y": 83,
+      "szer": 16
+    },
+    "slimak-orkiestra": {
+      "scena": "staw-za-farma",
+      "obraz": "/przedmioty/slimak-orkiestra.png",
+      "podpis": "ślimak",
+      "poczatkowo": false,
+      "x": 76,
+      "y": 69.6,
+      "szer": 12
+    },
+    "slimak-orkiestra-miejsce": {
+      "scena": "staw-za-farma",
+      "obraz": "/przedmioty/slimak-orkiestra.png",
+      "podpis": "ślimak",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 71,
+      "y": 88,
+      "szer": 13
+    },
+    "babelki-orkiestry": {
+      "scena": "staw-za-farma",
+      "obraz": "/przedmioty/babelki-orkiestry.png",
+      "podpis": "bąbelki",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 18,
+      "y": 71,
+      "szer": 14,
+      "z": 84
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "staw-za-farma",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cześć, tu Pip! Nad stawem ktoś już zaczął koncert. Słuchaj: kwa, kwa! Zbierzemy resztę orkiestry?"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "staw-za-farma",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż kaczkę przy brzegu!"
+        }
+      ],
+      "cel": "kaczka-zagroda",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To kaczka!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku mówimy"
+        },
+        {
+          "jez": "en",
+          "tekst": "duck"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiesz ze mną?"
+        },
+        {
+          "jez": "en",
+          "tekst": "Duck!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "staw-za-farma",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "zaba-orkiestra"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kum, kum! Pokaż żabę. Ma wolne miejsce na kamieniu!"
+        }
+      ],
+      "cel": "zaba-orkiestra",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, to żaba!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "frog"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "frog!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "zaba-orkiestra-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "staw-za-farma",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "ryba-orkiestra"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Coś mignęło pod wodą. Pokaż rybę!"
+        }
+      ],
+      "cel": "ryba-orkiestra",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To ryba. Chyba szykuje bąbelki!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "fish"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "fish!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "ryba-orkiestra-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "staw-za-farma",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "slimak-orkiestra"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Chwileczkę. Coś idzie bardzo powoli. Pokaż ślimaka!"
+        }
+      ],
+      "cel": "slimak-orkiestra",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To ślimak. Ma najlepsze miejsce do słuchania!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "snail"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "snail!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "slimak-orkiestra-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "staw-za-farma",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kaczka gotowa, żaba gotowa… Ślimak, słuchasz? No to gramy!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Razem:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Let's play!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "staw-za-farma",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Kwa, kum, plusk! Słyszysz? Nawet ryba dołączyła! To twój koncert i twoja naklejka."
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-koncert-nad-stawem.png",
+      "ustaw": {
+        "pokaz": [
+          "babelki-orkiestry"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    }
+  ]
+}

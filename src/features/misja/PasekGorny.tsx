@@ -6,7 +6,7 @@ export const PRZYTRZYMANIE_MENU_MS = 1000;
 const KOLKO = { width: "6vmin", height: "6vmin", borderRadius: "50%", border: "0.5vmin solid #ffd54a", background: "#fff", color: "#e07a1f", fontSize: "3.6vmin", lineHeight: 1, padding: 0, overflow: "hidden", pointerEvents: "auto", boxShadow: "0 0.4vmin 1vmin rgba(0,0,0,0.3)" } as const;
 
 /** Pasek u góry: ← wstecz (opcjonalnie), napis tematyki (opcjonalnie) i 🏠 „na ekran główny”. W grze 🏠 trzeba przytrzymać (dziecko nie wyjdzie przez pomyłkę), w wyborze bajek wystarczy stuknięcie. */
-export function PasekGorny({ naDom, przytrzymaj, wstecz, etykieta }: { naDom: () => void; przytrzymaj: boolean; wstecz?: () => void; etykieta?: string }) {
+export function PasekGorny({ naDom, przytrzymaj, wstecz, etykieta, kolorEtykiety = "#c62828" }: { naDom: () => void; przytrzymaj: boolean; wstecz?: () => void; etykieta?: string; kolorEtykiety?: string }) {
   const zegar = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [trzyma, setTrzyma] = useState(false);
   const stop = () => {
@@ -22,7 +22,7 @@ export function PasekGorny({ naDom, przytrzymaj, wstecz, etykieta }: { naDom: ()
         </button>
       )}
       {etykieta && (
-        <div data-testid="etykieta-tematyki" style={{ position: "absolute", left: "10vmin", top: "1.5vmin", height: "6vmin", display: "flex", alignItems: "center", padding: "0 2.4vmin", borderRadius: 999, background: "#c62828", border: "0.5vmin solid #ffd54a", color: "white", fontWeight: 800, fontSize: "3vmin" }}>
+        <div data-testid="etykieta-tematyki" style={{ position: "absolute", left: "10vmin", top: "1.5vmin", height: "6vmin", display: "flex", alignItems: "center", padding: "0 2.4vmin", borderRadius: 999, background: kolorEtykiety, border: "0.5vmin solid #ffd54a", color: "white", fontWeight: 800, fontSize: "3vmin" }}>
           {etykieta}
         </div>
       )}

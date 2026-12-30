@@ -1,0 +1,355 @@
+{
+  "id": "bajka-kolorowa-zatoczka",
+  "tytul": "Kolorowa zatoczka",
+  "sceny": {
+    "widok-pod-woda-zatoka": {
+      "tlo": "/tla/widok-pod-woda-zatoka.jpg",
+      "postac": "mumbo",
+      "postacX": 14,
+      "postacWys": 60
+    }
+  },
+  "przedmioty": {
+    "niebieska-skalka-zatoka": {
+      "scena": "widok-pod-woda-zatoka",
+      "obraz": "/przedmioty/niebieska-skalka-zatoka.png",
+      "podpis": "niebieska skalka zatoka",
+      "poczatkowo": true,
+      "x": 57,
+      "y": 74.7,
+      "szer": 22,
+      "z": 60
+    },
+    "zolw-zatoka": {
+      "scena": "widok-pod-woda-zatoka",
+      "obraz": "/przedmioty/zolw-zatoka.png",
+      "podpis": "żółw",
+      "poczatkowo": false,
+      "x": 36,
+      "y": 20,
+      "szer": 16
+    },
+    "zolw-zatoka-miejsce": {
+      "scena": "widok-pod-woda-zatoka",
+      "obraz": "/przedmioty/zolw-zatoka.png",
+      "podpis": "żółw",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 57,
+      "y": 43,
+      "szer": 21
+    },
+    "rozgwiazda-zatoka": {
+      "scena": "widok-pod-woda-zatoka",
+      "obraz": "/przedmioty/rozgwiazda-zatoka.png",
+      "podpis": "rozgwiazda",
+      "poczatkowo": false,
+      "x": 70,
+      "y": 90.6,
+      "szer": 11
+    },
+    "rozgwiazda-zatoka-miejsce": {
+      "scena": "widok-pod-woda-zatoka",
+      "obraz": "/przedmioty/rozgwiazda-zatoka.png",
+      "podpis": "rozgwiazda",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 43,
+      "y": 88.5,
+      "szer": 13
+    },
+    "osmiornica-zatoka": {
+      "scena": "widok-pod-woda-zatoka",
+      "obraz": "/przedmioty/osmiornica-zatoka.png",
+      "podpis": "ośmiornica",
+      "poczatkowo": false,
+      "x": 84,
+      "y": 50,
+      "szer": 13
+    },
+    "osmiornica-zatoka-miejsce": {
+      "scena": "widok-pod-woda-zatoka",
+      "obraz": "/przedmioty/osmiornica-zatoka.png",
+      "podpis": "ośmiornica",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 82,
+      "y": 79.5,
+      "szer": 20
+    },
+    "final-widok-pod-woda-zatoka": {
+      "scena": "widok-pod-woda-zatoka",
+      "obraz": "/przedmioty/final-widok-pod-woda-zatoka.png",
+      "podpis": "refleksy światła",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 50,
+      "y": 50,
+      "szer": 100,
+      "z": 2
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "widok-pod-woda-zatoka",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Patrz, co widać przez szybę! Zwykle oglądam morze z góry. Tutaj mogę zajrzeć pod wodę. Kto podpłynie do niebieskiej skałki?"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "widok-pod-woda-zatoka",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż niebieską skałkę."
+        }
+      ],
+      "cel": "niebieska-skalka-zatoka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, niebieska!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku"
+        },
+        {
+          "jez": "en",
+          "tekst": "blue"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powtórz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "blue!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "widok-pod-woda-zatoka",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "zolw-zatoka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Widzę pancerz i cztery płetwy. Pokaż żółwia."
+        }
+      ],
+      "cel": "zolw-zatoka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To żółw! Popatrz na jego pancerz."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "turtle"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "turtle!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "zolw-zatoka-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "widok-pod-woda-zatoka",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "rozgwiazda-zatoka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Co wygląda jak gwiazdka? Pokaż rozgwiazdę."
+        }
+      ],
+      "cel": "rozgwiazda-zatoka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, rozgwiazda. Widzisz jej ramiona?"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "starfish"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "starfish!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "rozgwiazda-zatoka-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "widok-pod-woda-zatoka",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "osmiornica-zatoka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kto pokazuje tyle ramion naraz? Pokaż ośmiornicę!"
+        }
+      ],
+      "cel": "osmiornica-zatoka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, ośmiornica. Jakby machała do nas wszystkimi rękami!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "octopus"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "octopus!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "osmiornica-zatoka-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "widok-pod-woda-zatoka",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Widać całą trójkę. Ale widok!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Look at that!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "widok-pod-woda-zatoka",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Zobacz, aż mi się zachciało pomachać do ośmiornicy. Mam tylko dwie łapy, ale wystarczy! A to twoja naklejka."
+        }
+      ],
+      "poza": "celebrate",
+      "naklejka": "/przedmioty/naklejka-widok-pod-woda-zatoka.png",
+      "ustaw": {
+        "pokaz": [
+          "final-widok-pod-woda-zatoka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    }
+  ]
+}

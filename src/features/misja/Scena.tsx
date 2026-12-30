@@ -279,7 +279,7 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
           );
         })}
         {postacieSceny(scena).map((p) => (
-          <Postac key={stan.scena + p.postac} postac={p.postac} poza={stan.poza[p.postac] ?? "idle"} mowi={stan.mowi === p.postac} ruchy={stan.mowi === p.postac ? stan.ruchy : null} x={p.x} wys={p.wys} />
+          <Postac key={stan.scena + p.postac} postac={p.postac} poza={stan.poza[p.postac] ?? "idle"} mowi={stan.mowi === p.postac} ruchy={stan.mowi === p.postac ? stan.ruchy : null} x={p.x} wys={p.wys} dol={p.dol} />
         ))}
         {stan.iskry && misja.przedmioty[stan.iskry.id]?.scena === stan.scena && (
           <Iskry key={"iskry" + stan.iskry.n} x={misja.przedmioty[stan.iskry.id].x} y={misja.przedmioty[stan.iskry.id].y} />

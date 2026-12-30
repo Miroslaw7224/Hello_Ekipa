@@ -1,0 +1,360 @@
+{
+  "id": "bajka-pod-lisciem-jest-miejsce",
+  "tytul": "Pod liściem jest miejsce",
+  "sceny": {
+    "miedza-przy-polu": {
+      "tlo": "/tla/miedza-przy-polu.jpg",
+      "postac": "mumbo",
+      "postacX": 13,
+      "postacWys": 60
+    }
+  },
+  "przedmioty": {
+    "zolty-slonecznik": {
+      "scena": "miedza-przy-polu",
+      "obraz": "/przedmioty/zolty-slonecznik.png",
+      "podpis": "zolty slonecznik",
+      "poczatkowo": true,
+      "x": 56,
+      "y": 62.5,
+      "szer": 30,
+      "z": 10
+    },
+    "pszczola-spod-pola": {
+      "scena": "miedza-przy-polu",
+      "obraz": "/przedmioty/pszczola-spod-pola.png",
+      "podpis": "pszczoła",
+      "poczatkowo": false,
+      "x": 34,
+      "y": 28,
+      "szer": 14,
+      "z": 60
+    },
+    "pszczola-spod-pola-miejsce": {
+      "scena": "miedza-przy-polu",
+      "obraz": "/przedmioty/pszczola-spod-pola.png",
+      "podpis": "pszczoła",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 42,
+      "y": 57,
+      "szer": 11,
+      "z": 60
+    },
+    "motyl-spod-pola": {
+      "scena": "miedza-przy-polu",
+      "obraz": "/przedmioty/motyl-spod-pola.png",
+      "podpis": "motyl",
+      "poczatkowo": false,
+      "x": 86,
+      "y": 40,
+      "szer": 17,
+      "z": 60
+    },
+    "motyl-spod-pola-miejsce": {
+      "scena": "miedza-przy-polu",
+      "obraz": "/przedmioty/motyl-spod-pola.png",
+      "podpis": "motyl",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 70,
+      "y": 75,
+      "szer": 14,
+      "z": 60
+    },
+    "mrowka-spod-pola": {
+      "scena": "miedza-przy-polu",
+      "obraz": "/przedmioty/mrowka-spod-pola.png",
+      "podpis": "mrówka",
+      "poczatkowo": false,
+      "x": 76,
+      "y": 88,
+      "szer": 11,
+      "z": 90
+    },
+    "mrowka-spod-pola-miejsce": {
+      "scena": "miedza-przy-polu",
+      "obraz": "/przedmioty/mrowka-spod-pola.png",
+      "podpis": "mrówka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 43.5,
+      "y": 85,
+      "szer": 9.5,
+      "z": 86
+    },
+    "promienie-nad-polem": {
+      "scena": "miedza-przy-polu",
+      "obraz": "/przedmioty/promienie-nad-polem.png",
+      "podpis": "promienie słońca",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 50,
+      "y": 50,
+      "szer": 100,
+      "z": 1
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "miedza-przy-polu",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Hej, tu Mumbo! Kap! Prosto w nos. Patrz, pod liśćmi jest sucho. Schowamy tam owady?"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "miedza-przy-polu",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż żółty kwiat. Ten z wielkimi płatkami!"
+        }
+      ],
+      "cel": "zolty-slonecznik",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Żółty jak słońce!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Pamiętasz słowo"
+        },
+        {
+          "jez": "en",
+          "tekst": "yellow"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "yellow!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "miedza-przy-polu",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "pszczola-spod-pola"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Bzz! Pokaż pszczołę w paski."
+        }
+      ],
+      "cel": "pszczola-spod-pola",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Jest pszczoła!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "bee"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "bee!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "pszczola-spod-pola-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "miedza-przy-polu",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "motyl-spod-pola"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Patrz, jakie ma kolorowe skrzydła. Pokaż motyla!"
+        }
+      ],
+      "cel": "motyl-spod-pola",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To motyl. Znalazł suchy listek!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "butterfly"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "butterfly!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "motyl-spod-pola-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "miedza-przy-polu",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "mrowka-spod-pola"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "A kto idzie piechotą? Pokaż mrówkę przy łodydze."
+        }
+      ],
+      "cel": "mrowka-spod-pola",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To mrówka. Jest miejsce i dla niej!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "ant"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "ant!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "mrowka-spod-pola-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "miedza-przy-polu",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Chmury robią się coraz jaśniejsze. Pomachajmy do słońca!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz ze mną:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Hello, sun!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "miedza-przy-polu",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Pod liśćmi było sucho! Tylko mi jeszcze kapie z nosa."
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "promienie-nad-polem"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "bajka-prezent-dla-trzech-przyjaciol",
+  "tytul": "Prezent dla trzech przyjaciół",
+  "sceny": {
+    "taras-przy-latarni": {
+      "tlo": "/tla/taras-przy-latarni.jpg",
+      "postac": "pip",
+      "postacX": 12,
+      "postacWys": 50,
+      "postacie": [
+        {
+          "postac": "pip",
+          "x": 12,
+          "wys": 50
+        },
+        {
+          "postac": "mumbo",
+          "x": 88,
+          "wys": 50
+        }
+      ]
+    }
+  },
+  "przedmioty": {
+    "pudelko-przyjaciol": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pudelko-przyjaciol.png",
+      "podpis": "pudelko przyjaciol",
+      "poczatkowo": true,
+      "x": 50,
+      "y": 82,
+      "szer": 18
+    },
+    "kot-na-tarasie": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/kot-na-tarasie.png",
+      "podpis": "kot",
+      "poczatkowo": false,
+      "x": 68,
+      "y": 67.5,
+      "szer": 12
+    },
+    "kot-na-tarasie-miejsce": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/kot-na-tarasie.png",
+      "podpis": "kot",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 32,
+      "y": 80.6,
+      "szer": 15
+    },
+    "pies-na-tarasie": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pies-na-tarasie.png",
+      "podpis": "pies",
+      "poczatkowo": false,
+      "x": 68,
+      "y": 66.1,
+      "szer": 9
+    },
+    "pies-na-tarasie-miejsce": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pies-na-tarasie.png",
+      "podpis": "pies",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 67,
+      "y": 80.1,
+      "szer": 11
+    },
+    "ptak-na-tarasie": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/ptak-na-tarasie.png",
+      "podpis": "ptak",
+      "poczatkowo": false,
+      "x": 71,
+      "y": 45.3,
+      "szer": 11,
+      "z": 20
+    },
+    "ptak-na-tarasie-miejsce": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/ptak-na-tarasie.png",
+      "podpis": "ptak",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 50,
+      "y": 44.8,
+      "szer": 12,
+      "z": 20
+    },
+    "pudelko-przyjaciol-otwarte": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pudelko-przyjaciol-otwarte.png",
+      "podpis": "otwarte pudełko",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 50,
+      "y": 82,
+      "szer": 18
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "taras-przy-latarni",
+      "postac": "pip",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Cześć, tu Pip! Mam tu niespodziankę. Zawołajmy przyjaciół! Otworzymy ją, kiedy wszyscy będą na tarasie."
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "taras-przy-latarni",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż prezent z kokardą!"
+        }
+      ],
+      "cel": "pudelko-przyjaciol",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, prezent!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Pamiętasz słowo"
+        },
+        {
+          "jez": "en",
+          "tekst": "gift"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedzmy razem:"
+        },
+        {
+          "jez": "en",
+          "tekst": "gift!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "taras-przy-latarni",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "kot-na-tarasie"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Miau! Słyszysz? Pokaż kota."
+        }
+      ],
+      "cel": "kot-na-tarasie",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Super! To kot."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "cat"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "cat!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "kot-na-tarasie-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "taras-przy-latarni",
+      "postac": "pip",
+      "ustaw": {
+        "pokaz": [
+          "pies-na-tarasie"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Hau! Ktoś już merda ogonem. Pokaż psa!"
+        }
+      ],
+      "cel": "pies-na-tarasie",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie! To pies."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "dog"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "dog!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "pies-na-tarasie-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "taras-przy-latarni",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "ptak-na-tarasie"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Ćwir, ćwir! Kto przysiadł na poręczy? Pokaż ptaka!"
+        }
+      ],
+      "cel": "ptak-na-tarasie",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Hurra! To ptak."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "bird"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "bird!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "ptak-na-tarasie-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "taras-przy-latarni",
+      "postac": "pip",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Są wszyscy! Powiedzmy im „To dla was!”."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "For you!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powtórz ze mną:"
+        },
+        {
+          "jez": "en",
+          "tekst": "For you!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "taras-przy-latarni",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "O, trzy piłeczki! Mogą się bawić razem."
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "pudelko-przyjaciol-otwarte"
+        ],
+        "ukryj": [
+          "pudelko-przyjaciol"
+        ],
+        "swieci": []
+      }
+    }
+  ]
+}

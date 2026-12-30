@@ -8,7 +8,7 @@ import { zWersja } from "@/lib/wersja";
 import { PanelMikrofonu } from "./PanelMikrofonu";
 import { Scena } from "./Scena";
 import { Obraz } from "./Obraz";
-import { EkranGlowny, RzadPostepu, WyborTematyki } from "./Ekrany";
+import { EkranGlowny, RzadPostepu, TEMATY, WyborTematyki, type TematId } from "./Ekrany";
 import { NakladkaUwag, PanelDev } from "./narzedziaDev";
 import { DEV_DOSTEPNY } from "./trybDev";
 import { pauzujStrone } from "./pauzaStrony";
@@ -19,16 +19,21 @@ import { usePostep } from "./usePostep";
 
 const BEZ_ZMIAN: Pozycje = {};
 
+/** Tyle dużych kart mieści się w jednym rzędzie; przy większej liczbie bajek karty są małe i stoją w siatce. */
+const DUZYCH_KART = 4;
+
 /** Karta wyboru przygody na ekranie startu: tło sceny, postać i znak ▶; bez tekstu potrzebnego do grania. */
 function KartaPrzygody({
   misja,
   testid,
   ukonczona,
+  mala,
   onStart,
 }: {
   misja: Misja;
   testid: string;
   ukonczona: boolean;
+  mala: boolean;
   onStart: () => void;
 }) {
   const scena = misja.kroki[0].scena;
@@ -42,10 +47,10 @@ function KartaPrzygody({
       style={{
         position: "relative",
         overflow: "hidden",
-        width: "min(42vmin, 22vw)",
-        height: "min(52vmin, 27vw)",
-        borderRadius: "4vmin",
-        border: "1.2vmin solid #ffd54a",
+        width: mala ? "min(24vmin, 17vw)" : "min(42vmin, 22vw)",
+        height: mala ? "23vmin" : "min(52vmin, 27vw)",
+        borderRadius: mala ? "3vmin" : "4vmin",
+        border: `${mala ? 0.8 : 1.2}vmin solid #ffd54a`,
         boxShadow: "0 0 30px rgba(255,213,74,0.55)",
         padding: 0,
         background: "#0b1530",
@@ -72,7 +77,7 @@ function KartaPrzygody({
       {ukonczona && (
         <div
           data-testid={testid + "-ukonczona"}
-          style={{ position: "absolute", top: "4%", left: "6%", fontSize: "6vmin", zIndex: 2 }}
+          style={{ position: "absolute", top: "4%", left: "6%", fontSize: mala ? "4.5vmin" : "6vmin", zIndex: 2 }}
         >
           ⭐
         </div>
@@ -82,12 +87,12 @@ function KartaPrzygody({
           position: "absolute",
           top: "4%",
           right: "6%",
-          width: "11vmin",
-          height: "11vmin",
+          width: mala ? "6.5vmin" : "11vmin",
+          height: mala ? "6.5vmin" : "11vmin",
           borderRadius: "50%",
           background: "#e53935",
           color: "white",
-          fontSize: "6vmin",
+          fontSize: mala ? "3.4vmin" : "6vmin",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -102,10 +107,10 @@ function KartaPrzygody({
           left: 0,
           right: 0,
           bottom: 0,
-          padding: "1vmin",
+          padding: mala ? "0.6vmin" : "1vmin",
           background: "rgba(0,0,0,0.5)",
           color: "white",
-          fontSize: "2.4vmin",
+          fontSize: mala ? "1.9vmin" : "2.4vmin",
           fontWeight: 700,
         }}
       >
@@ -124,9 +129,12 @@ function testidKarty(misja: Misja): string {
 
 export function MisjaApp({
   misje,
+  tematy,
   szybko = false,
 }: {
   misje: Misja[];
+  /** Id bajek każdego tematu; temat bez bajek jest na ekranie wyboru „wkrótce”. */
+  tematy: Partial<Record<TematId, string[]>>;
   szybko?: boolean;
 }) {
   // Tryb deweloperski: przycisk DEV u góry, tylko lokalnie (DEV_DOSTEPNY); na produkcji go nie ma. Po odświeżeniu strony wyłącza się.
@@ -137,6 +145,9 @@ export function MisjaApp({
     setDevStan(v);
   };
   const [misja, setMisja] = useState<Misja>(misje[0]);
+  const [temat, setTemat] = useState<TematId>("swieta");
+  const misjeTematu = misje.filter((m) => tematy[temat]?.includes(m.id));
+  const opisTematu = TEMATY.find((t) => t.id === temat);
   // Tryb deweloperski „przesuwaj”: pozycje zmienione ręką (jeszcze niezapisane) nakładają się na misję tylko w widoku sceny.
   const [edycja, setEdycja] = useState(false);
   // Osobno dla każdej bajki: zapis wysyła tylko przedmioty otwartej bajki (serwer odrzuca całość, gdy trafi się obcy).
@@ -350,7 +361,8 @@ export function MisjaApp({
           naDom={doMenu}
           przytrzymaj={faza === "gra"}
           wstecz={faza === "przygody" ? () => setFaza("tematy") : undefined}
-          etykieta={faza === "przygody" ? "🎄 Święta" : undefined}
+          etykieta={faza === "przygody" && opisTematu ? `${opisTematu.ikona} ${opisTematu.nazwa}` : undefined}
+          kolorEtykiety={opisTematu?.kolor}
         />
       )}
       {dev && faza === "gra" && (
@@ -390,26 +402,35 @@ export function MisjaApp({
       {faza === "glowna" ? (
         <EkranGlowny naGraj={() => setFaza("tematy")} bajki={misje.map((m) => ({ id: m.id, tytul: m.tytul }))} ukonczone={ukonczone} cisza={cisza} przelaczCisze={przelaczCisze} otworzRodzica={() => setPanel(true)} />
       ) : faza === "tematy" ? (
-        <WyborTematyki naSwieta={() => setFaza("przygody")} wstecz={() => setFaza("glowna")} liczbaBajek={misje.length} cisza={cisza} przelaczCisze={przelaczCisze} />
+        <WyborTematyki
+          naTemat={(id) => {
+            setTemat(id);
+            setFaza("przygody");
+          }}
+          wstecz={() => setFaza("glowna")}
+          liczbyBajek={Object.fromEntries(Object.entries(tematy).map(([id, bajki]) => [id, bajki.length]))}
+          cisza={cisza} przelaczCisze={przelaczCisze} />
       ) : faza === "przygody" ? (
         <div
           className="ramka"
           style={{
-            background: `url(${zWersja("/tla/wybor.jpg")}) center / cover`,
-            gap: "2.4vw",
+            background: `url(${zWersja(temat === "swieta" ? "/tla/wybor.jpg" : "/tla/tematy.jpg")}) center / cover`,
           }}
           data-testid="wybor-przygody"
         >
-          {misje.map((m) => (
-            <KartaPrzygody
-              key={m.id}
-              misja={m}
-              testid={testidKarty(m)}
-              ukonczona={ukonczone.includes(m.id)}
-              onStart={() => start(m)}
-            />
-          ))}
-          <RzadPostepu idBajek={misje.map((m) => m.id)} ukonczone={ukonczone} />
+          <div style={misjeTematu.length > DUZYCH_KART ? { display: "grid", gridTemplateColumns: "repeat(5, auto)", gap: "1.4vmin", marginBottom: "5vmin" } : { display: "flex", gap: "2.4vw" }}>
+            {misjeTematu.map((m) => (
+              <KartaPrzygody
+                key={m.id}
+                misja={m}
+                testid={testidKarty(m)}
+                ukonczona={ukonczone.includes(m.id)}
+                mala={misjeTematu.length > DUZYCH_KART}
+                onStart={() => start(m)}
+              />
+            ))}
+          </div>
+          <RzadPostepu idBajek={misjeTematu.map((m) => m.id)} ukonczone={ukonczone} />
         </div>
       ) : (
         <>

@@ -101,17 +101,18 @@ export function EkranGlowny({ naGraj, bajki, ukonczone, cisza, przelaczCisze, ot
   );
 }
 
-const TEMATY = [
+export const TEMATY = [
   { id: "swieta", nazwa: "Święta", ikona: "🎄", kolor: "#c62828" },
   { id: "zwierzeta", nazwa: "Zwierzęta", ikona: "🐾", kolor: "#558b2f" },
   { id: "morze", nazwa: "Morze", ikona: "🐟", kolor: "#1e78a8" },
   { id: "kuchnia", nazwa: "Kuchnia", ikona: "🍳", kolor: "#b8662b" },
   { id: "kolory", nazwa: "Kolory", ikona: "🎨", kolor: "#7e57c2" },
   { id: "kosmos", nazwa: "Kosmos", ikona: "🚀", kolor: "#34457f" },
-];
+] as const;
+export type TematId = (typeof TEMATY)[number]["id"];
 
-/** Wybór tematyki: 6 kafelków; aktywne są tylko Święta (z liczbą bajek), reszta „wkrótce”. */
-export function WyborTematyki({ naSwieta, wstecz, liczbaBajek, cisza, przelaczCisze }: { naSwieta: () => void; wstecz: () => void; liczbaBajek: number; cisza: boolean; przelaczCisze: () => void }) {
+/** Wybór tematyki: 6 kafelków; aktywne są te, które mają bajki (z ich liczbą), reszta „wkrótce”. */
+export function WyborTematyki({ naTemat, wstecz, liczbyBajek, cisza, przelaczCisze }: { naTemat: (id: TematId) => void; wstecz: () => void; liczbyBajek: Partial<Record<TematId, number>>; cisza: boolean; przelaczCisze: () => void }) {
   return (
     <div className="ramka" data-testid="wybor-tematyki" style={{ background: `url(${zWersja("/tla/tematy.jpg")}) center / cover` }}>
       <button data-testid="wstecz" aria-label="wstecz" onPointerDown={wstecz} style={{ ...KOLKO, position: "absolute", left: "2vmin", top: "2vmin" }}>
@@ -120,20 +121,21 @@ export function WyborTematyki({ naSwieta, wstecz, liczbaBajek, cisza, przelaczCi
       <PrzyciskDzwieku cisza={cisza} przelacz={przelaczCisze} style={{ right: "2vmin", top: "2vmin" }} />
       <div style={{ display: "grid", gridTemplateColumns: "repeat(3, min(30vmin, 20vw))", gap: "3vmin" }}>
         {TEMATY.map((t) => {
-          const aktywny = t.id === "swieta";
+          const liczba = liczbyBajek[t.id] ?? 0;
+          const aktywny = liczba > 0;
           return (
             <button
               key={t.id}
-              data-testid={aktywny ? "temat-swieta" : "temat-zablokowany-" + t.id}
+              data-testid={(aktywny ? "temat-" : "temat-zablokowany-") + t.id}
               aria-label={t.nazwa}
               disabled={!aktywny}
-              onPointerDown={aktywny ? naSwieta : undefined}
+              onPointerDown={aktywny ? () => naTemat(t.id) : undefined}
               style={{ position: "relative", aspectRatio: "1.15", borderRadius: "3vmin", background: t.kolor, border: aktywny ? "0.9vmin solid #ffd54a" : "0.5vmin solid rgba(255,255,255,0.5)", opacity: aktywny ? 1 : 0.62, color: "white", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "1vmin", boxShadow: aktywny ? "0 0 3vmin rgba(255,213,74,0.7)" : "none" }}
             >
               <span style={{ fontSize: "9vmin", lineHeight: 1 }}>{t.ikona}</span>
               <span style={{ fontSize: "3vmin", fontWeight: 800 }}>{t.nazwa}</span>
               {aktywny ? (
-                <span style={{ position: "absolute", top: "-1.6vmin", right: "-1.6vmin", width: "5.4vmin", height: "5.4vmin", borderRadius: "50%", background: "#ffd54a", color: "#7a3b00", fontWeight: 900, fontSize: "3vmin", display: "flex", alignItems: "center", justifyContent: "center" }}>{liczbaBajek}</span>
+                <span style={{ position: "absolute", top: "-1.6vmin", right: "-1.6vmin", width: "5.4vmin", height: "5.4vmin", borderRadius: "50%", background: "#ffd54a", color: "#7a3b00", fontWeight: 900, fontSize: "3vmin", display: "flex", alignItems: "center", justifyContent: "center" }}>{liczba}</span>
               ) : (
                 <span style={{ position: "absolute", top: "1vmin", right: "1vmin", fontSize: "1.8vmin", background: "rgba(0,0,0,0.45)", borderRadius: 999, padding: "0.2vmin 1vmin" }}>🔒 wkrótce</span>
               )}

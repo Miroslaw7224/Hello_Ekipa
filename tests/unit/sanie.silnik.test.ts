@@ -31,6 +31,11 @@ describe("scena z dwiema postaciami", () => {
     expect(postacieSceny(s)).toEqual([{ postac: "mumbo", x: 25, wys: 62 }]);
   });
 
+  it("postać może stać wyżej niż dolna krawędź sceny (np. na pomoście)", () => {
+    const s = scenaSchema.parse({ tlo: "/tla/przystan-na-rzece.jpg", postac: "pip", postacie: [{ postac: "pip", x: 13, wys: 36, dol: 42 }] });
+    expect(postacieSceny(s)[0].dol).toBe(42);
+  });
+
   it("krok może mówić każdą postacią ze sceny, a obcą zgłasza jako błąd", () => {
     const m = misjaZLotem("wzlot");
     expect(sprawdzMisje(m)).toEqual([]);

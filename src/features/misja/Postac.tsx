@@ -28,6 +28,8 @@ interface Props {
   ruchy: Stan["ruchy"];
   x: number;
   wys: number;
+  /** Stopy nad dolną krawędzią sceny (%); domyślnie tyle, ile w klasie .postac. */
+  dol?: number;
 }
 
 /** Pip i Mumbo to kukiełki; ?kukielka=0 w adresie wraca do starych klipów wideo (do porównania). */
@@ -37,7 +39,7 @@ function useKukielka(): boolean {
   return wAdresie;
 }
 
-export function Postac({ postac, poza, mowi, ruchy, x, wys }: Props) {
+export function Postac({ postac, poza, mowi, ruchy, x, wys, dol }: Props) {
   const kukielka = useKukielka();
   const [alt, setAlt] = useState(false);
   const [bladWidea, setBladWidea] = useState(false);
@@ -81,7 +83,7 @@ export function Postac({ postac, poza, mowi, ruchy, x, wys }: Props) {
   const widoczna: Poza = gadaPoIdle ? (alt ? "idle" : "talk") : poza;
   const klasa = widoczna === "idle" || widoczna === "talk" ? "anim-oddech" : poza === "happy" ? "anim-happy" : poza === "oops" ? "anim-oops" : "";
   return (
-    <div className="postac anim-wejscie" style={{ left: x + "%", height: wys + "%", zIndex: 85 }} data-testid={"postac-" + postac}>
+    <div className="postac anim-wejscie" style={{ left: x + "%", height: wys + "%", zIndex: 85, ...(dol === undefined ? {} : { bottom: dol + "%" }) }} data-testid={"postac-" + postac}>
       {kukielka ? (
         <div style={{ position: "absolute", bottom: "-2%", left: "50%", transform: "translateX(-50%)", height: SKALA_WIDEA * 100 + "%" }}>
           <PipKukielka postac={postac} poza={poza} mowi={mowi} ruchy={ruchy} />

@@ -2,8 +2,27 @@ import { doDto } from "@/contexts/bc_missions/schemas";
 import { wczytajMisje } from "@/contexts/bc_missions/services";
 import { MisjaApp } from "@/src/features/misja/MisjaApp";
 
-/** Bajki w kolejności kart na ekranie wyboru. */
-const BAJKI = ["bajka-pokoj", "bajka-podworko", "bajka-kuchnia", "bajka-sanie"];
+/** Bajki tematów w kolejności kart na ekranie wyboru. */
+const BAJKI = {
+  swieta: ["bajka-pokoj", "bajka-podworko", "bajka-kuchnia", "bajka-sanie"],
+  zwierzeta: [
+    "bajka-dzwonek-na-dobranoc",
+    "bajka-kto-zostawil-slady-w-lesie",
+    "bajka-prezent-dla-trzech-przyjaciol",
+    "bajka-wielki-dzien-malego-wozu",
+    "bajka-pod-lisciem-jest-miejsce",
+    "bajka-plusk-kum-i-jeszcze-raz",
+    "bajka-kto-gega-przy-furtce",
+    "bajka-cien-dla-trzech",
+    "bajka-co-slychac-pod-jablonia",
+    "bajka-kto-nie-spi-w-lesie",
+    "bajka-kolejka-do-mostku",
+    "bajka-laka-w-jednym-obrazku",
+    "bajka-przywitanie-na-przystani",
+    "bajka-poczta-z-plazy",
+    "bajka-kolorowa-zatoczka",
+  ],
+};
 
 export default async function Strona({
   searchParams,
@@ -12,9 +31,9 @@ export default async function Strona({
 }) {
   const { szybko, bajka } = await searchParams;
   // ?bajka=<id> tylko lokalnie: próba nowej bajki z Redakcji, zanim trafi na listę dla dziecka
-  const lista = process.env.NODE_ENV !== "production" && bajka ? [bajka] : BAJKI;
+  const tematy = process.env.NODE_ENV !== "production" && bajka ? { swieta: [bajka] } : BAJKI;
   const misje = await Promise.all(
-    lista.map(async (id) => doDto(await wczytajMisje(id))),
+    Object.values(tematy).flat().map(async (id) => doDto(await wczytajMisje(id))),
   );
-  return <MisjaApp misje={misje} szybko={process.env.NODE_ENV !== "production" && szybko === "1"} />;
+  return <MisjaApp misje={misje} tematy={tematy} szybko={process.env.NODE_ENV !== "production" && szybko === "1"} />;
 }

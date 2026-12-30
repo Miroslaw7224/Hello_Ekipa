@@ -1,11 +1,11 @@
-import { existsSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { wczytajMisje, sprawdzMisje } from "@/contexts/bc_missions/services";
 import { misjaSchema, nazwaGlosu } from "@/contexts/bc_missions/schemas";
 import { nazwaPliku } from "@/lib/audio/sciezka";
 
-const MISJE = ["bajka-pokoj", "bajka-podworko", "bajka-kuchnia", "bajka-sanie"];
+const MISJE = readdirSync("content/missions").map((f) => f.replace(/\.json$/, ""));
 
 describe.each(MISJE)("misja %s", (id) => {
   it("wczytuje się i jest spójna", async () => {

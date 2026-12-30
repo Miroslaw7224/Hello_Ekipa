@@ -1,0 +1,354 @@
+{
+  "id": "bajka-kolejka-do-mostku",
+  "tytul": "Kolejka do mostku",
+  "sceny": {
+    "strumyk-przy-polanie": {
+      "tlo": "/tla/strumyk-przy-polanie.jpg",
+      "postac": "mumbo",
+      "postacX": 13,
+      "postacWys": 60
+    }
+  },
+  "przedmioty": {
+    "znak-gwiazda-mostek": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/znak-gwiazda-mostek.png",
+      "podpis": "znak gwiazda mostek",
+      "poczatkowo": true,
+      "x": 53,
+      "y": 49.8,
+      "szer": 11
+    },
+    "mysz-kolejka": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/mysz-kolejka.png",
+      "podpis": "mysz",
+      "poczatkowo": false,
+      "x": 38,
+      "y": 49.9,
+      "szer": 10
+    },
+    "mysz-kolejka-miejsce": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/mysz-kolejka.png",
+      "podpis": "mysz",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 57,
+      "y": 76.1,
+      "szer": 12
+    },
+    "kret-kolejka": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/kret-kolejka.png",
+      "podpis": "kret",
+      "poczatkowo": false,
+      "x": 38,
+      "y": 55.9,
+      "szer": 9
+    },
+    "kret-kolejka-miejsce": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/kret-kolejka.png",
+      "podpis": "kret",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 44,
+      "y": 79.5,
+      "szer": 11
+    },
+    "borsuk-kolejka": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/borsuk-kolejka.png",
+      "podpis": "borsuk",
+      "poczatkowo": false,
+      "x": 40,
+      "y": 52.3,
+      "szer": 14
+    },
+    "borsuk-kolejka-miejsce": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/borsuk-kolejka.png",
+      "podpis": "borsuk",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 37,
+      "y": 91.6,
+      "szer": 19,
+      "z": 90
+    },
+    "final-strumyk-przy-polanie": {
+      "scena": "strumyk-przy-polanie",
+      "obraz": "/przedmioty/final-strumyk-przy-polanie.png",
+      "podpis": "znaczniki drogi",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 62,
+      "y": 66.5,
+      "szer": 24,
+      "z": 66
+    }
+  },
+  "frazy": {
+    "dobrze": [
+      [
+        {
+          "jez": "pl",
+          "tekst": "Brawo!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Super!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Świetnie!"
+        }
+      ],
+      [
+        {
+          "jez": "pl",
+          "tekst": "Hurra!"
+        }
+      ]
+    ],
+    "jeszczeRaz": [
+      {
+        "jez": "pl",
+        "tekst": "Spróbujmy jeszcze raz!"
+      }
+    ],
+    "powiedz": [
+      {
+        "jez": "pl",
+        "tekst": "Powiedz:"
+      }
+    ],
+    "probowal": [
+      {
+        "jez": "pl",
+        "tekst": "Dobra próba!"
+      }
+    ]
+  },
+  "kroki": [
+    {
+      "typ": "kwestia",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "O, mostek jest bardzo wąski. Żeby nikt się nie tłoczył, ustawmy zwierzaki przy znaku. Przejdą po kolei!"
+        }
+      ],
+      "poza": "wave"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Pokaż gwiazdę na znaku."
+        }
+      ],
+      "cel": "znak-gwiazda-mostek",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, gwiazda."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku"
+        },
+        {
+          "jez": "en",
+          "tekst": "star"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "star!"
+        }
+      ],
+      "efekt": "podskok"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "mysz-kolejka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kto ma takie okrągłe uszy? Pokaż mysz."
+        }
+      ],
+      "cel": "mysz-kolejka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "Tak, mysz!"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "mouse"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "mouse!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "mysz-kolejka-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "kret-kolejka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Z ziemi wystaje mały nosek. Pokaż kreta."
+        }
+      ],
+      "cel": "kret-kolejka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "O, kret. Przed mostkiem jest sucho."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "mole"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "mole!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "kret-kolejka-miejsce"
+    },
+    {
+      "typ": "znajdz_i_powiedz",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "ustaw": {
+        "pokaz": [
+          "borsuk-kolejka"
+        ],
+        "ukryj": [],
+        "swieci": []
+      },
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Kto ma pasy na pyszczku? Pokaż borsuka."
+        }
+      ],
+      "cel": "borsuk-kolejka",
+      "pochwala": [
+        {
+          "jez": "pl",
+          "tekst": "To borsuk. Zaczeka na końcu."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku to"
+        },
+        {
+          "jez": "en",
+          "tekst": "badger"
+        },
+        {
+          "jez": "pl",
+          "tekst": "Powiedz:"
+        },
+        {
+          "jez": "en",
+          "tekst": "badger!"
+        }
+      ],
+      "efektOdDotyku": "przenosi",
+      "dokad": "borsuk-kolejka-miejsce"
+    },
+    {
+      "typ": "powiedz",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "polecenie": [
+        {
+          "jez": "pl",
+          "tekst": "Mysz jest pierwsza. Powiedzmy jej «Twoja kolej»."
+        },
+        {
+          "jez": "pl",
+          "tekst": "Po angielsku:"
+        },
+        {
+          "jez": "en",
+          "tekst": "Your turn!"
+        }
+      ]
+    },
+    {
+      "typ": "kwestia",
+      "scena": "strumyk-przy-polanie",
+      "postac": "mumbo",
+      "mowa": [
+        {
+          "jez": "pl",
+          "tekst": "Kolejka gotowa! Najpierw mysz, za nią kret i borsuk."
+        }
+      ],
+      "poza": "celebrate",
+      "ustaw": {
+        "pokaz": [
+          "final-strumyk-przy-polanie"
+        ],
+        "ukryj": [],
+        "swieci": []
+      }
+    }
+  ]
+}
