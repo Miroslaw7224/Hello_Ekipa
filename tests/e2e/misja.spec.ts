@@ -153,3 +153,49 @@ test("postęp: ukończona bajka zapala gwiazdkę na ekranie wyboru i licznik na 
   await page.getByTestId("do-menu").dispatchEvent("pointerdown");
   await expect(page.getByTestId("gwiazdka-postepu")).toContainText("1");
 });
+
+/** Podaje stronę z Saniami bez naklejki: wszystkie bajki w grze mają naklejkę, a nowe w większości jej nie będą miały. */
+async function sanieBezNaklejki(page: Page) {
+  // Bez zgody na sieć lokalną Chrome odcina podmienioną stronę od serwera dev i przyciski nie działają.
+  await page.context().grantPermissions(["microphone", "local-network-access"]);
+  await page.route((url) => url.pathname === "/", async (route) => {
+    const odp = await route.fetch();
+    const html = await odp.text();
+    const bez = html.replaceAll("/przedmioty/naklejka-sanie.png", "");
+    expect(bez, "podmiana naklejki w treści strony").not.toBe(html);
+    await route.fulfill({ response: odp, body: bez });
+  });
+}
+
+test("↻ na końcu bajki zaczyna tę samą bajkę od początku, a nie wraca na ekran główny", async ({ page }) => {
+  await sanieBezNaklejki(page);
+  await page.goto("/?szybko=1");
+  await wlaczDev(page);
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
+  await page.getByTestId("start-sanie").click();
+  await page.getByTestId("dev-koniec").dispatchEvent("pointerdown");
+  await expect(page.getByTestId("jeszcze-raz")).toBeVisible({ timeout: 20_000 });
+  await page.getByTestId("przycisk-dev").dispatchEvent("pointerdown"); // bez trybu DEV bajka czeka na dziecko, więc nie dobiegnie sama do końca
+  await page.getByTestId("jeszcze-raz").click();
+  await expect(page.getByTestId("jeszcze-raz")).toHaveCount(0);
+  await expect(page.getByTestId("scena-niebo")).toBeVisible();
+  await expect(page.getByTestId("ekran-glowny")).toHaveCount(0);
+});
+
+test("bajka bez naklejki: na końcu przycisk z książkami wraca do wyboru bajek", async ({ page }) => {
+  await sanieBezNaklejki(page);
+  await page.goto("/?szybko=1");
+  await wlaczDev(page);
+  await page.getByTestId("graj").click();
+  await page.getByTestId("temat-swieta").click();
+  await page.getByTestId("start-sanie").click();
+  await page.getByTestId("dev-koniec").dispatchEvent("pointerdown");
+  await expect(page.getByTestId("jeszcze-raz")).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByTestId("naklejka")).toHaveCount(0);
+  await page.getByTestId("przycisk-dev").dispatchEvent("pointerdown"); // panel DEV zasłania prawą stronę ekranu, a dziecko go nie ma
+  await expect(page.getByTestId("panel-dev")).toHaveCount(0);
+  await page.getByTestId("do-bajek").click({ force: true, timeout: 5000 }); // przycisk pulsuje jak naklejka
+  await expect(page.getByTestId("wybor-przygody")).toBeVisible();
+  await expect(page.getByTestId("start-sanie-ukonczona")).toBeVisible();
+});

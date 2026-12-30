@@ -305,6 +305,13 @@ export function MisjaApp({
     setFaza("glowna");
   };
 
+  /** Koniec bajki (dotyk naklejki albo przycisku 📚): powrót do wyboru bajek. */
+  const doBajek = () => {
+    przerwijBieg();
+    setStan(stanOdKroku(misje[0], 0));
+    setFaza("przygody");
+  };
+
   /** Tryb deweloperski: bajka startuje od wskazanego kroku, ze stanem sceny „jakby poprzednie już się odbyły”. */
   const skocz = (i: number) => {
     przerwijBieg();
@@ -414,11 +421,7 @@ export function MisjaApp({
             podskok={podskok}
             onPrzedmiot={naPrzedmiot}
             onTlo={naTlo}
-            onNaklejka={() => {
-              przerwijBieg();
-              setStan(stanOdKroku(misje[0], 0));
-              setFaza("przygody");
-            }}
+            onNaklejka={doBajek}
           />
           </ZegarMowy.Provider>
           {!mikOk && (
@@ -441,7 +444,7 @@ export function MisjaApp({
             <button
               aria-label="jeszcze raz"
               data-testid="jeszcze-raz"
-              onPointerDown={() => location.reload()}
+              onPointerDown={() => start(misja)}
               style={{
                 position: "fixed",
                 left: 14,
@@ -455,6 +458,29 @@ export function MisjaApp({
               }}
             >
               ↻
+            </button>
+          )}
+          {stan.koniec && !stan.naklejka && (
+            <button
+              aria-label="wybór bajek"
+              data-testid="do-bajek"
+              onPointerDown={doBajek}
+              style={{
+                position: "fixed",
+                right: 14,
+                bottom: 14,
+                zIndex: 110,
+                fontSize: "11vmin",
+                lineHeight: 1,
+                background: "rgba(255,255,255,0.95)",
+                border: "0.8vmin solid #ffd54a",
+                borderRadius: "50%",
+                width: "20vmin",
+                height: "20vmin",
+                animation: "mega-puls 1.8s ease-in-out infinite",
+              }}
+            >
+              📚
             </button>
           )}
         </>
