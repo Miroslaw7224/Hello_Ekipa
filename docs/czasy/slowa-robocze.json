@@ -11270,21 +11270,16 @@
  ],
  "mumbo/badger": [
   {
-   "s": "Badger.",
-   "od": 120,
-   "do": 2000
+   "s": "Badger?",
+   "od": 110,
+   "do": 1000
   }
  ],
  "mumbo/beaver": [
   {
    "s": "Beaver.",
-   "od": 110,
+   "od": 120,
    "do": 1000
-  },
-  {
-   "s": "A-C-H-E-R.",
-   "od": 1000,
-   "do": 2000
   }
  ],
  "mumbo/bee": [
@@ -11497,8 +11492,8 @@
  "mumbo/star": [
   {
    "s": "Star.",
-   "od": 130,
-   "do": 640
+   "od": 120,
+   "do": 1000
   }
  ],
  "mumbo/starfish": [
@@ -11636,8 +11631,8 @@
  "pip/fly": [
   {
    "s": "Fly.",
-   "od": 120,
-   "do": 440
+   "od": 110,
+   "do": 360
   }
  ],
  "pip/for-you": [
