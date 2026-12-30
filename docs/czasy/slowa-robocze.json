@@ -11345,9 +11345,9 @@
  ],
  "mumbo/caterpillar": [
   {
-   "s": "Caterpillar.t",
-   "od": 70,
-   "do": 1760
+   "s": "Caterpillar",
+   "od": 120,
+   "do": 2000
   }
  ],
  "mumbo/deer": [

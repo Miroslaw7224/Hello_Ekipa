@@ -101,6 +101,28 @@ function zgodnosc(a: string, b: string): number {
 /** Długość nagrania w sekundach (wav 24 kHz, 16 bitów, mono). */
 const sekundy = (p: string) => (readFileSync(p).length - 44) / 48000;
 
+/** Czy po słowie i przerwie słychać jeszcze jakiś dźwięk: model lubi dopowiedzieć sylabę, którą Whisper pomija („Caterpillar… t”). */
+function maOgon(p: string): boolean {
+  const b = readFileSync(p);
+  const RAMKA = 240; // 10 ms przy 24 kHz
+  const glosnosc: number[] = [];
+  for (let i = 44; i + RAMKA * 2 <= b.length; i += RAMKA * 2) {
+    let s = 0;
+    for (let j = 0; j < RAMKA; j++) s += b.readInt16LE(i + j * 2) ** 2;
+    glosnosc.push(Math.sqrt(s / RAMKA));
+  }
+  const prog = Math.max(...glosnosc) * 0.03;
+  let [mowa, cisza] = [0, 0];
+  for (const g of glosnosc) {
+    if (g > prog) {
+      if (mowa >= 15 && cisza >= 15) return true;
+      mowa++;
+      cisza = 0;
+    } else cisza++;
+  }
+  return false;
+}
+
 const najlepsze = new Map<string, Proba>();
 function runda(lista: Kwestia[], proby: number[]) {
   if (!lista.length) return;
@@ -111,7 +133,8 @@ function runda(lista: Kwestia[], proby: number[]) {
     pary.forEach(({ k, wav }, i) => {
       // za długie nagranie to zwykle dopowiedziane sylaby, których Whisper nie zapisał
       const nadmiar = Math.max(0, sekundy(wav) / (0.9 + k.tekst.length / 11) - 1);
-      const ocena = zgodnosc(k.tekst, teksty[i]) - nadmiar * 0.5;
+      const ogon = k.jez === "en" && !/\s/.test(k.tekst.trim()) && maOgon(wav) ? 0.4 : 0;
+      const ocena = zgodnosc(k.tekst, teksty[i]) - nadmiar * 0.5 - ogon;
       if (ocena > (najlepsze.get(k.klucz)?.ocena ?? -9)) najlepsze.set(k.klucz, { wav, ocena, slychac: teksty[i] });
     });
   }
