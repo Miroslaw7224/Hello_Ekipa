@@ -17,9 +17,9 @@
       "podpis": "słupek na dzwonek",
       "poczatkowo": true,
       "dotykalny": false,
-      "x": 58.6,
-      "y": 74.5,
-      "szer": 15.6,
+      "x": 58,
+      "y": 73.6,
+      "szer": 15.5,
       "z": 85
     },
     "dzwonek-zagrody": {
@@ -28,8 +28,8 @@
       "podpis": "dzwonek zagrody",
       "spokojny": true,
       "poczatkowo": true,
-      "x": 56,
-      "y": 73.5,
+      "x": 55.9,
+      "y": 72,
       "szer": 9.5,
       "odglos": "dzwonek",
       "z": 86
@@ -64,8 +64,8 @@
       "podpis": "krowa",
       "spokojny": true,
       "poczatkowo": false,
-      "x": 77,
-      "y": 78,
+      "x": 62.6,
+      "y": 73.2,
       "szer": 24,
       "odglos": "krowa",
       "z": 70

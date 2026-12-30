@@ -28,8 +28,8 @@
       "obraz": "/przedmioty/pudelko-przyjaciol.png",
       "podpis": "pudelko przyjaciol",
       "poczatkowo": true,
-      "x": 50,
-      "y": 82,
+      "x": 51.4,
+      "y": 72.8,
       "szer": 18,
       "odglos": "grzechotka"
     },
@@ -52,8 +52,8 @@
       "spokojny": true,
       "poczatkowo": false,
       "dotykalny": true,
-      "x": 33.5,
-      "y": 78.1,
+      "x": 34.5,
+      "y": 79.9,
       "szer": 11,
       "odglos": "pies"
     },
@@ -63,9 +63,9 @@
       "podpis": "ptak",
       "spokojny": true,
       "poczatkowo": false,
-      "x": 88,
-      "y": 22,
-      "szer": 9,
+      "x": 84.3,
+      "y": 31.2,
+      "szer": 3.7,
       "z": 20,
       "odglos": "ptak"
     },
@@ -99,8 +99,8 @@
       "podpis": "puste pudełko",
       "poczatkowo": false,
       "dotykalny": false,
-      "x": 50,
-      "y": 82,
+      "x": 51,
+      "y": 72.3,
       "szer": 18,
       "odglos": "grzechotka"
     },
@@ -111,8 +111,8 @@
       "poczatkowo": false,
       "dotykalny": false,
       "spokojny": true,
-      "x": 45.4,
-      "y": 75.8,
+      "x": 47.1,
+      "y": 70.4,
       "szer": 5,
       "z": 92
     },
@@ -123,8 +123,8 @@
       "poczatkowo": false,
       "dotykalny": false,
       "spokojny": true,
-      "x": 37.5,
-      "y": 88,
+      "x": 32.7,
+      "y": 90.2,
       "z": 89,
       "szer": 5
     },
@@ -135,8 +135,8 @@
       "poczatkowo": false,
       "dotykalny": false,
       "spokojny": true,
-      "x": 48.3,
-      "y": 77.9,
+      "x": 52.9,
+      "y": 69.8,
       "szer": 5,
       "z": 92
     },
@@ -147,8 +147,8 @@
       "poczatkowo": false,
       "dotykalny": false,
       "spokojny": true,
-      "x": 62.5,
-      "y": 88,
+      "x": 63.1,
+      "y": 86.8,
       "z": 89,
       "szer": 5
     },
@@ -159,8 +159,8 @@
       "poczatkowo": false,
       "dotykalny": false,
       "spokojny": true,
-      "x": 51.4,
-      "y": 75.9,
+      "x": 49.4,
+      "y": 66.5,
       "szer": 5,
       "z": 92
     },
@@ -171,10 +171,10 @@
       "poczatkowo": false,
       "dotykalny": false,
       "spokojny": true,
-      "x": 64,
-      "y": 48.9,
+      "x": 67.1,
+      "y": 50,
       "z": 21,
-      "szer": 5
+      "szer": 3.6
     }
   },
   "frazy": {
@@ -345,7 +345,7 @@
         },
         {
           "jez": "pl",
-          "tekst": "Tak merda, ogonem że aż wieje! Powiedz:"
+          "tekst": "Tak merda ogonem, że aż wieje! Powiedz:"
         },
         {
           "jez": "en",

@@ -62,8 +62,8 @@
       "spokojny": true,
       "poczatkowo": false,
       "dotykalny": true,
-      "x": 96.2,
-      "y": 58,
+      "x": 83.6,
+      "y": 57.8,
       "szer": 7,
       "odglos": "koza"
     },
@@ -73,8 +73,8 @@
       "podpis": "owca",
       "spokojny": true,
       "poczatkowo": false,
-      "x": 76,
-      "y": 92,
+      "x": 50.4,
+      "y": 61.6,
       "szer": 12,
       "odglos": "owca"
     },
@@ -85,8 +85,8 @@
       "spokojny": true,
       "poczatkowo": false,
       "dotykalny": true,
-      "x": 83.3,
-      "y": 57,
+      "x": 73.9,
+      "y": 57.8,
       "szer": 9,
       "odglos": "owca"
     },
