@@ -117,6 +117,8 @@ export const krokSchema = z.discriminatedUnion("typ", [
     dokad: z.string().optional(),
     /** Zalicza każdy dotyk (wprowadzenie słowa, gdy „cel” jest wszędzie, np. śnieg). */
     dowolnyDotyk: z.boolean().default(false),
+    /** Po dotyku cel od razu zamienia się w „zostaje” (np. puste pudełko), a rzeczy ze środka lecą na swoje miejsca ruchem „efektOdDotyku”. */
+    rozdaje: z.object({ zostaje: z.string().min(1), rzeczy: z.array(z.object(odDo)) }).optional(),
   }),
   z.object({
     ...bazaKroku,
@@ -213,10 +215,17 @@ export function widoczneOdPoczatku(widoczne: string[], k: Krok): string[] {
   return czesciRuchu(k).reduce((ids, r) => [...ids.filter((id) => id !== r.cel && id !== r.dokad), r.dokad], w);
 }
 
+/** Rozdawanie: zamiast celu stoi „zostaje”, a rzeczy ze środka są jeszcze przy nim („cel”) albo już na miejscach („dokad”). */
+export function poRozdaniu(widoczne: string[], cel: string, r: { zostaje: string; rzeczy: { cel: string; dokad: string }[] }, gdzie: "cel" | "dokad"): string[] {
+  const zmienione = new Set([cel, r.zostaje, ...r.rzeczy.flatMap((x) => [x.cel, x.dokad])]);
+  return [...widoczne.filter((id) => !zmienione.has(id)), r.zostaje, ...r.rzeczy.map((x) => x[gdzie])];
+}
+
 /** Trwały skutek zaliczonego kroku „znajdź i powiedz” na widoczność: zebrana rzecz znika, przeniesiona staje na miejscu docelowym. */
 export function skutekWidoczne(widoczne: string[], k: Krok): string[] {
   if (k.typ !== "znajdz_i_powiedz") return widoczne;
   const { cel, dokad } = k;
+  if (k.rozdaje) return poRozdaniu(widoczne, k.cel, k.rozdaje, "dokad");
   if (k.efekt === "zbierz") return widoczne.filter((id) => id !== cel);
   const przenosi = dokad && (k.efekt === "leci" || k.efekt === "spada" || k.efekt === "wzlot" || k.efektOdDotyku);
   return przenosi ? [...widoczne.filter((id) => id !== cel && id !== dokad), dokad] : widoczne;

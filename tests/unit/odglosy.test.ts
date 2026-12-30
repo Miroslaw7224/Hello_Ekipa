@@ -89,6 +89,23 @@ describe("ruchy na scenie", () => {
     expect(sprawdzMisje(zle).join()).toContain("nie-ma");
   });
 
+  it("po dotyku pudełka rzeczy ze środka trafiają na swoje miejsca, a zostaje puste pudełko", async () => {
+    const [puste, pilka, uPsa] = Object.keys(m.przedmioty).filter((id) => id !== kaczka);
+    const k = znajdz({ efektOdDotyku: "leci", rozdaje: { zostaje: puste, rzeczy: [{ cel: pilka, dokad: uPsa }] } });
+    const start = { ...m, przedmioty: Object.fromEntries(Object.entries(m.przedmioty).map(([id, p]) => [id, { ...p, poczatkowo: false }])) };
+    const s = swiat();
+    s.io.stan({ widoczne: [] });
+    await wykonajKrok(m, k, s.io, { n: 0 });
+    expect(s.efekty[0]).toContain("leci");
+    for (const widoczne of [s.stan().widoczne, stanOdKroku({ ...start, kroki: [k, k] }, 1).widoczne]) {
+      expect(widoczne).toEqual(expect.arrayContaining([puste, uPsa]));
+      expect(widoczne).not.toContain(kaczka);
+      expect(widoczne).not.toContain(pilka);
+    }
+    const zle = { ...m, kroki: [{ ...k, rozdaje: { zostaje: "nie-ma", rzeczy: [] } } as Krok, ...m.kroki.slice(1)] };
+    expect(sprawdzMisje(zle).join()).toContain("nie-ma");
+  });
+
   it("po dotyku zwierzę może skakać albo lecieć na miejsce", async () => {
     for (const nazwa of ["skacze", "frunie"] as const) {
       const s = await zagraj(znajdz({ efektOdDotyku: nazwa, dokad: naMiejscu }));

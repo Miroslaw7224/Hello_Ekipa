@@ -4,6 +4,7 @@ import { czesciRuchu, postacieSceny, type Misja } from "@/contexts/bc_missions/s
 import type { Stan } from "./runner";
 import { Obraz } from "./Obraz";
 import { Postac } from "./Postac";
+import { zWersja } from "@/lib/wersja";
 
 const PLATKI = Array.from({ length: 28 }, (_, i) => ({
   left: (i * 37) % 100,
@@ -122,6 +123,17 @@ interface Props {
 
 export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, edycja }: Props) {
   const scena = misja.sceny[stan.scena];
+  // grafiki bajki wczytane z góry: przy podmianie (pełne pudełko → puste, koń → koń w uprzęży) nic nie znika na czas ładowania
+  const obrazki = [...new Set(Object.values(misja.przedmioty).flatMap((p) => p.obraz ?? []))].join("\n");
+  useEffect(() => {
+    const trzymane = obrazki.split("\n").filter(Boolean).map((src) => {
+      const img = new Image();
+      img.src = zWersja(src);
+      img.decode?.().catch(() => undefined); // brak pliku obsługuje <Obraz>
+      return img;
+    });
+    return () => void trzymane.splice(0);
+  }, [obrazki]);
   const idy = (edycja ? Object.keys(misja.przedmioty).filter((id) => !misja.przedmioty[id].strefa) : stan.widoczne).filter((id) => misja.przedmioty[id].scena === stan.scena);
   /** Skalowanie po przekątnej: szerokość rośnie tak, jak odległość uchwytu od środka przedmiotu, więc proporcje obrazu się nie zmieniają. */
   const skaluj = (e: React.PointerEvent<HTMLElement>, id: string) => {
@@ -157,7 +169,7 @@ export function Scena({ misja, stan, podskok, onPrzedmiot, onTlo, onNaklejka, ed
     window.addEventListener("pointerup", koniec, { once: true });
   };
   // przedmiot, który przyleciał na miejsce, nie „pojawia się” drugi raz
-  const celeRuchu = new Set(misja.kroki.flatMap((k) => [...(k.typ === "znajdz_i_powiedz" && k.efektOdDotyku && k.dokad ? [k.dokad] : []), ...czesciRuchu(k).map((r) => r.dokad)]));
+  const celeRuchu = new Set(misja.kroki.flatMap((k) => [...(k.typ === "znajdz_i_powiedz" && k.efektOdDotyku && k.dokad ? [k.dokad] : []), ...(k.typ === "znajdz_i_powiedz" && k.rozdaje ? [k.rozdaje.zostaje, ...k.rozdaje.rzeczy.flatMap((r) => [r.cel, r.dokad])] : []), ...czesciRuchu(k).map((r) => r.dokad)]));
   return (
     <div className="ramka">
       <div

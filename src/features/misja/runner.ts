@@ -1,5 +1,5 @@
 import type { Wpis } from "@/lib/ruchy/dobierzRuchy";
-import { czesciRuchu, skutekWidoczne, slowoKroku, widoczneNaStarcie, widoczneOdPoczatku, zastosujUstawWidoczne, type Efekt, type Krok, type Misja, type Mowa, type Postac, type Poza } from "@/contexts/bc_missions/schemas";
+import { czesciRuchu, poRozdaniu, skutekWidoczne, slowoKroku, widoczneNaStarcie, widoczneOdPoczatku, zastosujUstawWidoczne, type Efekt, type Krok, type Misja, type Mowa, type Postac, type Poza } from "@/contexts/bc_missions/schemas";
 
 export const BEZCZYNNOSC_MS = 7000;
 export const OKNO_SLUCHANIA_MS = 4000;
@@ -247,7 +247,12 @@ export async function wykonajKrok(m: Misja, k: Krok, io: Io, licznik: { n: numbe
   if (k.typ === "znajdz_i_powiedz") {
     const dotyk = await znajdzCel(io, m, k);
     if (io.przerwano()) return;
-    if (k.efektOdDotyku && k.dokad) {
+    if (k.rozdaje) {
+      const { cel, rozdaje, efektOdDotyku: nazwa = "leci" } = k;
+      io.stan((s) => ({ widoczne: poRozdaniu(s.widoczne, cel, rozdaje, "cel"), efekt: { nazwa, sila: 0.5, n: (s.efekt?.n ?? 0) + 1, razem: rozdaje.rzeczy } }));
+      await Promise.all([io.pauza(LOT_MS), dotyk?.odglos]);
+      io.stan((s) => ({ widoczne: poRozdaniu(s.widoczne, cel, rozdaje, "dokad") }));
+    } else if (k.efektOdDotyku && k.dokad) {
       const { cel, dokad, efektOdDotyku: nazwa } = k;
       io.stan((s) => ({ efekt: { nazwa, sila: 0.5, n: (s.efekt?.n ?? 0) + 1, cel, dokad } }));
       await Promise.all([io.pauza(LOT_MS), dotyk?.odglos]);

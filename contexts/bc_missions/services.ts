@@ -25,6 +25,10 @@ export function sprawdzMisje(m: Misja): string[] {
       const cel = m.przedmioty[k.cel];
       if (cel && cel.scena !== k.scena) bledy.push(`${nr}: cel "${k.cel}" jest w innej scenie`);
       if (cel && !cel.dotykalny) bledy.push(`${nr}: cel "${k.cel}" nie jest dotykalny`);
+      for (const id of k.rozdaje ? [k.rozdaje.zostaje, ...k.rozdaje.rzeczy.flatMap((r) => [r.cel, r.dokad])] : []) {
+        sprawdzId(id, nr);
+        if (m.przedmioty[id] && m.przedmioty[id].scena !== k.scena) bledy.push(`${nr}: "${id}" jest w innej scenie`);
+      }
       if (k.dokad) {
         sprawdzId(k.dokad, nr);
         if (m.przedmioty[k.dokad] && m.przedmioty[k.dokad].scena !== k.scena) bledy.push(`${nr}: "dokad" jest w innej scenie`);

@@ -92,6 +92,89 @@
       "y": 82,
       "szer": 18,
       "odglos": "grzechotka"
+    },
+    "pudelko-przyjaciol-puste": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pudelko-przyjaciol-puste.png",
+      "podpis": "puste pudełko",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "x": 50,
+      "y": 82,
+      "szer": 18,
+      "odglos": "grzechotka"
+    },
+    "pilka-czerwona": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pilka-czerwona.png",
+      "podpis": "czerwona piłka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "spokojny": true,
+      "x": 45.4,
+      "y": 75.8,
+      "szer": 5,
+      "z": 92
+    },
+    "pilka-czerwona-miejsce": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pilka-czerwona.png",
+      "podpis": "czerwona piłka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "spokojny": true,
+      "x": 37.5,
+      "y": 88,
+      "z": 89,
+      "szer": 5
+    },
+    "pilka-zolta": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pilka-zolta.png",
+      "podpis": "żółta piłka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "spokojny": true,
+      "x": 48.3,
+      "y": 77.9,
+      "szer": 5,
+      "z": 92
+    },
+    "pilka-zolta-miejsce": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pilka-zolta.png",
+      "podpis": "żółta piłka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "spokojny": true,
+      "x": 62.5,
+      "y": 88,
+      "z": 89,
+      "szer": 5
+    },
+    "pilka-niebieska": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pilka-niebieska.png",
+      "podpis": "niebieska piłka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "spokojny": true,
+      "x": 51.4,
+      "y": 75.9,
+      "szer": 5,
+      "z": 92
+    },
+    "pilka-niebieska-miejsce": {
+      "scena": "taras-przy-latarni",
+      "obraz": "/przedmioty/pilka-niebieska.png",
+      "podpis": "niebieska piłka",
+      "poczatkowo": false,
+      "dotykalny": false,
+      "spokojny": true,
+      "x": 41.5,
+      "y": 47.4,
+      "z": 21,
+      "szer": 5
     }
   },
   "frazy": {
@@ -353,7 +436,24 @@
           "tekst": "Gift!"
         }
       ],
-      "efekt": "podskok"
+      "efektOdDotyku": "leci",
+      "rozdaje": {
+        "zostaje": "pudelko-przyjaciol-puste",
+        "rzeczy": [
+          {
+            "cel": "pilka-czerwona",
+            "dokad": "pilka-czerwona-miejsce"
+          },
+          {
+            "cel": "pilka-zolta",
+            "dokad": "pilka-zolta-miejsce"
+          },
+          {
+            "cel": "pilka-niebieska",
+            "dokad": "pilka-niebieska-miejsce"
+          }
+        ]
+      }
     },
     {
       "scena": "taras-przy-latarni",
