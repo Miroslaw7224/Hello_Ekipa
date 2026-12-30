@@ -123,9 +123,9 @@
       "podpis": "ścianka kaczki",
       "poczatkowo": true,
       "dotykalny": false,
-      "x": 28.6,
-      "y": 57.9,
-      "szer": 12.5,
+      "x": 28.28,
+      "y": 58.287,
+      "szer": 8.494,
       "z": 80
     },
     "scianka-krowy": {
@@ -134,8 +134,8 @@
       "podpis": "ścianka krowy",
       "poczatkowo": true,
       "dotykalny": false,
-      "x": 48.6,
-      "y": 58.7,
+      "x": 48.55,
+      "y": 59.07,
       "szer": 18.646,
       "z": 80
     },
