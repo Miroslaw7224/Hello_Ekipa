@@ -132,15 +132,18 @@ export function MisjaApp({
   misje,
   tematy,
   szybko = false,
+  odKroku,
 }: {
   misje: Misja[];
   /** Id bajek każdego tematu; temat bez bajek jest na ekranie wyboru „wkrótce”. */
   tematy: Partial<Record<TematId, string[]>>;
   szybko?: boolean;
+  /** Tylko lokalnie (link z Redakcji): od razu wybór bajki, start od tego kroku (od 0) i włączony DEV. */
+  odKroku?: number;
 }) {
   // Tryb deweloperski: przycisk DEV u góry, tylko lokalnie (DEV_DOSTEPNY); na produkcji go nie ma. Po odświeżeniu strony wyłącza się.
-  const [dev, setDevStan] = useState(false);
-  const devRef = useRef(false);
+  const [dev, setDevStan] = useState(odKroku !== undefined);
+  const devRef = useRef(odKroku !== undefined);
   const ustawDev = (v: boolean) => {
     devRef.current = v;
     setDevStan(v);
@@ -193,7 +196,7 @@ export function MisjaApp({
   };
   const dotyk = useRef<((id: string | null) => void) | null>(null);
   const przerwano = useRef(false);
-  const [faza, setFaza] = useState<"glowna" | "tematy" | "przygody" | "gra">("glowna");
+  const [faza, setFaza] = useState<"glowna" | "tematy" | "przygody" | "gra">(odKroku === undefined ? "glowna" : "przygody");
   const bieg = useRef(0); // numer biegu bajki: skok do kroku albo wyjście do menu unieważnia poprzedni bieg
   const pomijajRef = useRef(true);
   const [pomijaj, setPomijaj] = useState(true);
@@ -292,8 +295,9 @@ export function MisjaApp({
     d.przygotujOdglosy([...Object.values(wybrana.przedmioty), ...wybrana.kroki].flatMap((x) => x.odglos ?? []));
     const moj = ++bieg.current;
     setMisja(wybrana);
-    setStan(stanOdKroku(wybrana, 0));
-    setKrok(0);
+    const od = odKroku ?? 0;
+    setStan(stanOdKroku(wybrana, od));
+    setKrok(od);
     setFaza("gra");
     const io = zbudujIo(d, moj, wybrana); // nie `misja`: stan z setMisja jest tu jeszcze stary
     void Promise.race([
@@ -302,7 +306,7 @@ export function MisjaApp({
     ]).then(() => {
       if (moj !== bieg.current) return;
       setMikOk(d.mikrofonDziala);
-      return uruchomMisje(wybrana, io);
+      return uruchomMisje(wybrana, io, od);
     });
   };
 
