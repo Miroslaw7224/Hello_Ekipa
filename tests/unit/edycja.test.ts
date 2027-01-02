@@ -2,7 +2,7 @@ import { copyFileSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { BladMisji, sprawdzNagrania, wczytajWersje, zapiszKrokiPliku } from "@/contexts/bc_missions/repositories";
+import { BladMisji, plikiNagran, sprawdzNagrania, wczytajWersje, zapiszKrokiPliku } from "@/contexts/bc_missions/repositories";
 import { misjaSchema, widoczneWKrokach } from "@/contexts/bc_missions/schemas";
 import { sprawdzMisje } from "@/contexts/bc_missions/services";
 
@@ -76,5 +76,15 @@ describe("widoczność w krokach i nagrania", () => {
     const n = sprawdzNagrania(m);
     expect(n["pip|pl|Cześć! Jestem Pip!"]).toBe(true);
     expect(n["pip|pl|Tego nagrania nie ma"]).toBe(false);
+    const p = plikiNagran(m);
+    expect(p["pip|pl|Cześć! Jestem Pip!"]).toBe("/glosy/pip/pl-czesc-jestem-pip.mp3");
+    expect(p).not.toHaveProperty(["pip|pl|Tego nagrania nie ma"]);
+  });
+  it("bajka robocza daje adres głosu roboczego", () => {
+    const m = misjaSchema.parse(JSON.parse(readFileSync("content/missions/bajka-cien-dla-trzech.json", "utf8")));
+    const adresy = Object.values(plikiNagran(m));
+    expect(adresy.length).toBeGreaterThan(0);
+    expect(adresy.every((a) => a.startsWith("/glosy-robocze/"))).toBe(true);
+    expect(plikiNagran(m)["mumbo|en|blue"]).toBe("/glosy-robocze/mumbo/blue.mp3");
   });
 });

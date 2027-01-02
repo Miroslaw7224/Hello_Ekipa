@@ -56,6 +56,7 @@ export function NakladkaUwag({
   const [rysowana, setRysowana] = useState<Ramka | null>(null);
   const [komentarz, setKomentarz] = useState("");
   const [komunikat, setKomunikat] = useState("");
+  const [powodBraku, setPowodBraku] = useState("");
   const start = useRef<{ x: number; y: number } | null>(null);
   const strumien = useRef<{ s: MediaStream; v: HTMLVideoElement } | null>(null);
   const stanPauzy = useRef<{ wideo: unknown; kontekst: Record<string, unknown> } | null>(null);
@@ -63,6 +64,7 @@ export function NakladkaUwag({
   /** Klatka bieżącej karty: za pierwszym razem Chrome pyta o zgodę na udostępnienie tej karty. */
   const zrobKadr = async (): Promise<string | null> => {
     try {
+      setPowodBraku("");
       if (!strumien.current || strumien.current.s.getVideoTracks()[0]?.readyState !== "live") {
         const s = await navigator.mediaDevices.getDisplayMedia({ video: { displaySurface: "browser" }, audio: false, preferCurrentTab: true } as DisplayMediaStreamOptions);
         const v = document.createElement("video");
@@ -78,9 +80,18 @@ export function NakladkaUwag({
       c.height = v.videoHeight;
       c.getContext("2d")!.drawImage(v, 0, 0);
       return c.toDataURL("image/png");
-    } catch {
+    } catch (e) {
+      setPowodBraku(e instanceof Error ? e.name : "nieznany błąd");
       return null;
     }
+  };
+
+  /** Nakładka znika na czas zrzutu, żeby nie trafiła na kadr; komentarz i ramki zostają. */
+  const ponowKadr = async () => {
+    setOtwarta(false);
+    const nowy = await zrobKadr();
+    setKadr(nowy);
+    setOtwarta(true);
   };
 
   const otworz = useCallback(async () => {
@@ -210,7 +221,13 @@ export function NakladkaUwag({
         <div key={i} style={{ position: "absolute", left: r.x, top: r.y, width: r.w, height: r.h, border: "3px solid #ff2d2d", pointerEvents: "none", color: "#ff2d2d", fontWeight: 700, fontSize: 22, paddingLeft: 4 }}>{i + 1}</div>
       ))}
       <div data-panel-uwagi style={{ position: "absolute", right: 12, bottom: 12, width: "min(520px, 60vw)", display: "flex", flexDirection: "column", gap: 8, padding: 12, borderRadius: 12, background: "rgba(20,20,26,0.92)", color: "white", cursor: "default" }}>
-        <div style={{ fontSize: "2vmin", opacity: 0.8 }}>Pauza. Obrysuj miejsca myszką ({ramki.length}). {kadr ? "" : "Bez kadru: Chrome nie dał zrzutu karty."}</div>
+        <div style={{ fontSize: "2vmin", opacity: 0.8 }}>Pauza. Obrysuj miejsca myszką ({ramki.length}).</div>
+        {kadr ? null : (
+          <div data-testid="uwaga-bez-kadru" style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", padding: 8, borderRadius: 8, background: "#7a1f1f" }}>
+            <span>Nie ma zrzutu ekranu{powodBraku ? ` (${powodBraku})` : ""}.</span>
+            <button data-testid="uwaga-ponow-kadr" onClick={() => void ponowKadr()} style={{ ...przycisk, background: "#ffd54a", color: "black" }}>Spróbuj jeszcze raz</button>
+          </div>
+        )}
         <textarea data-testid="uwaga-komentarz" autoFocus value={komentarz} onChange={(e) => setKomentarz(e.target.value)} placeholder="Co jest nie tak? (Ctrl+Enter = wyślij)"
           onKeyDown={(e) => { if (e.key === "Enter" && e.ctrlKey) void wyslij(); if (e.key === "Escape") zamknij(); }}
           style={{ minHeight: 90, fontSize: 16, padding: 8, borderRadius: 8, background: "#26262c", color: "white", border: "1px solid #444" }} />

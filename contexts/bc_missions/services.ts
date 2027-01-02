@@ -1,4 +1,4 @@
-import { bezBrakujacychPlikow, BladMisji, brakujaceNagrania, sprawdzNagrania, utworzPlikMisji, wczytajPlikMisji, wczytajWersje, zapiszKrokiPliku, zapiszPozycjePliku } from "./repositories";
+import { bezBrakujacychPlikow, BladMisji, brakujaceNagrania, plikiNagran, sprawdzNagrania, utworzPlikMisji, wczytajPlikMisji, wczytajWersje, zapiszKrokiPliku, zapiszPozycjePliku } from "./repositories";
 import type { MisjaZPliku } from "./models";
 import { czesciRuchu, postacieSceny, skutekWidoczne, widoczneNaStarcie, widoczneWKrokach, zastosujUstawWidoczne, type Edycja, type Misja, type Pozycje, type WidokEdycji } from "./schemas";
 
@@ -72,7 +72,7 @@ export async function zapiszPozycje(id: string, pozycje: Pozycje): Promise<Misja
 export async function pobierzEdycje(id: string): Promise<WidokEdycji> {
   const misja = await wczytajMisje(id);
   const wersja = await wczytajWersje(id);
-  return { misja: misja.tresc, wersja, widoczneWKroku: widoczneWKrokach(misja.tresc), nagrania: sprawdzNagrania(misja.tresc), brakujace: brakujaceNagrania(misja.tresc) };
+  return { misja: misja.tresc, wersja, widoczneWKroku: widoczneWKrokach(misja.tresc), nagrania: sprawdzNagrania(misja.tresc), pliki: plikiNagran(misja.tresc), brakujace: brakujaceNagrania(misja.tresc) };
 }
 
 /** Nowa bajka z Redakcji (tylko tryb deweloperski). */

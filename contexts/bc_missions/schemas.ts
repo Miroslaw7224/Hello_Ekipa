@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { nazwaPliku, sciezkaGlosuZRoli, type Jezyk } from "@/lib/audio/sciezka";
+import { nazwaPliku, sciezkaGlosuRoboczego, sciezkaGlosuZRoli, type Jezyk } from "@/lib/audio/sciezka";
 
 // Bezpieczny dla klienta: UI importuje z kontekstu tylko ten plik.
 export const POZY = ["idle", "happy", "surprised", "oops", "talk", "wave", "scan", "bored", "tasting", "celebrate"] as const;
@@ -181,6 +181,8 @@ export interface WidokEdycji {
   wersja: string;
   widoczneWKroku: string[][];
   nagrania: Record<string, boolean>;
+  /** Klucz jak w `nagrania` → adres mp3 do odsłuchu (także roboczy). */
+  pliki: Record<string, string>;
   brakujace: BrakujaceNagranie[];
 }
 
@@ -253,4 +255,4 @@ export function doDto(model: { tresc: Misja }): MisjaDto {
 }
 
 export const nazwaGlosu = nazwaPliku;
-export { sciezkaGlosuZRoli };
+export { sciezkaGlosuRoboczego, sciezkaGlosuZRoli };

@@ -4,7 +4,7 @@ Stan na 2026-12-20: bajka 1 (pokój Pipa) zakończona i wdrożona. Jak zrobić n
 
 ## Gdzie co leży
 
-- Gra: `src/features/misja/PipKukielka.tsx`, `lib/kukielka/`, `public/postacie/pip-kukielka/`; `?kukielka=0` wraca do klipów wideo.
+- Gra: `src/features/misja/PipKukielka.tsx`, `lib/kukielka/`, `public/postacie/pip-kukielka/`; stare klipy wideo usunięte 2027-01-02.
 - Składanie: `scripts/see-through/kukielka.py KATALOG_WARSTW KATALOG_UST`; usta `usta.py`; czasy i próbny film `nagraj.py`. Uruchamiane z katalogu repo.
 - Obrazki źródłowe: `assets-zrodlowe/pip/rysunki/pip_*.jpg` (2720×1530). Warstwy: `~/tools/animacje-2d/wyniki/2026-12-20-pip-wave/`, usta: `.../2026-12-20-pip-usta/` (poza gitem).
 - Stare wersje: `archiwum/` (tylko lokalnie).

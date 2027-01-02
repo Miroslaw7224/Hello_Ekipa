@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { misjaSchema, sciezkaGlosuZRoli, type BrakujaceNagranie, type Misja, type Pozycje } from "./schemas";
+import { misjaSchema, sciezkaGlosuZRoli, sciezkaGlosuRoboczego, type BrakujaceNagranie, type Misja, type Pozycje } from "./schemas";
 import type { MisjaZPliku } from "./models";
 
 const KATALOG = path.join(process.cwd(), "content", "missions");
@@ -140,6 +140,19 @@ export function sprawdzNagrania(m: Misja, publiczny: string = PUBLICZNY): Record
     }
   }
   for (const rola of ["pip", "mumbo"]) for (const f of [...m.frazy.dobrze, m.frazy.jeszczeRaz, m.frazy.powiedz, m.frazy.probowal]) dodaj(rola, f);
+  return wynik;
+}
+
+/** Adresy istniejących nagrań (te same klucze co w sprawdzNagrania), do odsłuchu w Redakcji; kolejność jak w grze (lib/audio/dzwiek.ts): bajka robocza bierze najpierw głos roboczy. */
+export function plikiNagran(m: Misja, publiczny: string = PUBLICZNY): Record<string, string> {
+  const wynik: Record<string, string> = {};
+  for (const klucz of Object.keys(sprawdzNagrania(m, publiczny))) {
+    const [rola, jez, ...reszta] = klucz.split("|");
+    const pary = [rola, reszta.join("|"), jez as "pl" | "en"] as const;
+    const sciezki = [...(m.glosy === "robocze" ? [sciezkaGlosuRoboczego(...pary)] : []), sciezkaGlosuZRoli(...pary)];
+    const jest = sciezki.find((s) => existsSync(path.join(publiczny, s)));
+    if (jest) wynik[klucz] = jest;
+  }
   return wynik;
 }
 
