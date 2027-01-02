@@ -13,6 +13,7 @@
     "test:run": "vitest run",
     "test:e2e": "playwright test",
     "grafiki": "node scripts/wytnij-grafiki.mjs",
+    "glosy": "tsx scripts/glosy-robocze/generuj.ts && node scripts/czasy-slow.mjs --robocze && tsx scripts/generuj-ruchy.ts --robocze",
     "flux": "node scripts/flux.mjs",
     "zrzuty": "node scripts/zrzuty.mjs"
   },
